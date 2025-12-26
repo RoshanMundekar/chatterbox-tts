@@ -1,0 +1,412 @@
+# utils.py
+
+import os
+import json
+import re
+from datetime import datetime
+from groq import Groq
+
+# Create client once (important for performance)
+client = Groq(api_key=os.getenv("GROQ_API_KEY"))
+
+# LLM output logging file
+LLM_LOG_FILE = "llm_outputs.txt"
+
+
+def log_llm_output(function_name: str, prompt: str, user_input: str, output: str):
+    """
+    Logs LLM outputs to a text file for debugging.
+    Appends timestamp, function name, inputs, and outputs.
+    """
+    timestamp = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+    separator = "="*80
+    
+    with open(LLM_LOG_FILE, "a", encoding="utf-8") as f:
+        f.write(f"\n{separator}\n")
+        f.write(f"TIMESTAMP: {timestamp}\n")
+        f.write(f"FUNCTION: {function_name}\n")
+        f.write(f"{separator}\n\n")
+        
+        f.write(f"SYSTEM PROMPT (first 200 chars):\n")
+        f.write(f"{prompt[:200]}...\n\n")
+        
+        f.write(f"USER INPUT:\n")
+        f.write(f"{user_input}\n\n")
+        
+        f.write(f"LLM OUTPUT:\n")
+        f.write(f"{output}\n")
+        f.write(f"\n{separator}\n\n")
+
+
+def extract_json(text: str):
+    """
+    Extracts JSON from text that might contain markdown code blocks.
+    Handles ```json...``` formatting and plain JSON (objects or arrays).
+    """
+    # Try to find JSON within markdown code blocks (objects or arrays)
+    code_block_pattern = r'```(?:json)?\s*(\{.*?\}|\[.*?\])\s*```'
+    match = re.search(code_block_pattern, text, re.DOTALL)
+    
+    if match:
+        json_str = match.group(1)
+    else:
+        # Try to find JSON object or array directly
+        # Try array first (more specific)
+        array_pattern = r'\[.*\]'
+        match = re.search(array_pattern, text, re.DOTALL)
+        if match:
+            json_str = match.group(0)
+        else:
+            # Try object
+            object_pattern = r'\{.*\}'
+            match = re.search(object_pattern, text, re.DOTALL)
+            if match:
+                json_str = match.group(0)
+            else:
+                json_str = text
+    
+    return json.loads(json_str)
+
+
+def call_llm(prompt: str, user_input: str) -> str:
+    """
+    Calls Groq LLM with a system prompt + user input.
+    Returns raw text output.
+    """
+
+    response = client.chat.completions.create(
+        model="llama-3.1-8b-instant",  # faster model with separate rate limit
+        messages=[
+            {"role": "system", "content": prompt},
+            {"role": "user", "content": user_input},
+        ],
+        temperature=0.2,  # LOW randomness (important)
+    )
+
+    output = response.choices[0].message.content
+    
+    # Log the output to file
+    log_llm_output("call_llm", prompt, user_input, output)
+    
+    return output
+
+
+def call_llm_json(prompt: str, user_input: str) -> str:
+    """
+    Calls Groq LLM with JSON mode enforced and temperature=0 for deterministic output.
+    Use this for structured data generation.
+    """
+    response = client.chat.completions.create(
+        model="llama-3.1-8b-instant",  # faster model with separate rate limit
+        messages=[
+            {"role": "system", "content": prompt},
+            {"role": "user", "content": user_input},
+        ],
+        temperature=0,  # Maximum determinism
+        response_format={"type": "json_object"},
+    )
+
+    output = response.choices[0].message.content
+    
+    # Log the output to file
+    log_llm_output("call_llm_json", prompt, user_input, output)
+    
+    return output
+
+
+def call_llm_text(prompt: str, user_input: str) -> str:
+    """
+    Calls Groq LLM without JSON mode for free-form text output.
+    """
+    response = client.chat.completions.create(
+        model="llama-3.1-8b-instant",  # faster model with separate rate limit
+        messages=[
+            {"role": "system", "content": prompt},
+            {"role": "user", "content": user_input},
+        ],
+        temperature=0.3,
+    )
+
+    output = response.choices[0].message.content
+    
+    # Log the output to file
+    log_llm_output("call_llm_text", prompt, user_input, output)
+    
+    return output
+
+
+def parse_scene_plan(text: str) -> list:
+    """
+    Parses text-based scene plan into a list of scene dictionaries.
+    
+    Updated to handle rich visual elements:
+    - Teaching Goal
+    - Equation (LaTeX)
+    - Diagram description
+    - Code snippet
+    - Animation instructions
+    - Key Points
+    """
+    scenes = []
+    current_scene = {}
+    current_section = None  # Track which section we're in
+    key_points = []
+    
+    lines = text.strip().split('\n')
+    
+    for line in lines:
+        line_stripped = line.strip()
+        
+        if line_stripped.startswith('SCENE '):
+            # Save previous scene if it exists
+            if current_scene:
+                if key_points:
+                    current_scene['key_points'] = key_points
+                scenes.append(current_scene)
+            # Start new scene
+            try:
+                scene_id = int(line_stripped.split('SCENE ')[1])
+                current_scene = {'scene_id': scene_id}
+                key_points = []
+                current_section = None
+            except:
+                current_scene = {'scene_id': len(scenes) + 1}
+        
+        elif line_stripped.startswith('Title:'):
+            current_scene['title'] = line_stripped.split('Title:', 1)[1].strip()
+            current_section = None
+        
+        elif line_stripped.startswith('Duration:'):
+            duration_text = line_stripped.split('Duration:', 1)[1].strip()
+            try:
+                duration = int(''.join(filter(str.isdigit, duration_text)))
+                current_scene['duration_sec'] = duration
+            except:
+                current_scene['duration_sec'] = 20
+            current_section = None
+        
+        elif line_stripped.startswith('Teaching Goal:'):
+            current_scene['teaching_goal'] = line_stripped.split('Teaching Goal:', 1)[1].strip()
+            current_section = None
+        
+        elif line_stripped.startswith('Visual Elements:'):
+            current_section = 'visuals'
+        
+        elif current_section == 'visuals':
+            if line_stripped.startswith('Equation:'):
+                eq = line_stripped.split('Equation:', 1)[1].strip()
+                current_scene['equation'] = None if eq.lower() in ['none', ''] else eq
+            
+            elif line_stripped.startswith('Diagram:'):
+                diag = line_stripped.split('Diagram:', 1)[1].strip()
+                current_scene['diagram'] = None if diag.lower() in ['none', ''] else diag
+            
+            elif line_stripped.startswith('Code:'):
+                code = line_stripped.split('Code:', 1)[1].strip()
+                current_scene['code'] = None if code.lower() in ['none', ''] else code
+            
+            elif line_stripped.startswith('Animation:'):
+                anim = line_stripped.split('Animation:', 1)[1].strip()
+                current_scene['animation'] = anim if anim else None
+            
+            elif line_stripped.startswith('Key Points:'):
+                current_section = 'key_points'
+            
+        elif current_section == 'key_points':
+            if line_stripped.startswith('- '):
+                key_points.append(line_stripped[2:])
+        
+        # Fallback: old format compatibility
+        elif line_stripped.startswith('Description:'):
+            current_scene['description'] = line_stripped.split('Description:', 1)[1].strip()
+            current_section = None
+    
+    # Don't forget the last scene
+    if current_scene:
+        if key_points:
+            current_scene['key_points'] = key_points
+        scenes.append(current_scene)
+    
+    return scenes
+
+
+def generate_manim_code(scene_plan: list, topic: str) -> str:
+    """
+    Generates RICH educational Manim Python code from enhanced scene plan.
+    
+    Handles:
+    - Mathematical equations (MathTex)
+    - Visual diagrams (Shapes, arrows, labels)
+    - Code snippets (Code object with syntax highlighting)
+    - Animations (step-by-step visual processes)
+    - Key points (bullet lists)
+    
+    Args:
+        scene_plan: List of scene dicts from parse_scene_plan()
+        topic: Video topic for class naming
+        
+    Returns:
+        Complete Manim Python script with rich educational content
+    """
+    # Sanitize topic for class name
+    class_name = ''.join(word.capitalize() for word in topic.split()[:3])
+    class_name = ''.join(c for c in class_name if c.isalnum())
+    if not class_name:
+        class_name = "Video"
+    class_name += "Scene"
+    
+    # Start building the script
+    code = f"""from manim import *
+
+class {class_name}(Scene):
+    def construct(self):
+        # Auto-generated educational video from scene plan
+        
+"""
+    
+    # Generate code for each scene
+    for i, scene in enumerate(scene_plan):
+        scene_id = scene.get('scene_id', i + 1)
+        title = scene.get('title', f'Scene {scene_id}')
+        teaching_goal = scene.get('teaching_goal', '')
+        duration = scene.get('duration_sec', 20)
+        
+        equation = scene.get('equation')
+        diagram = scene.get('diagram')
+        code_snippet = scene.get('code')
+        animation_desc = scene.get('animation', '')
+        key_points = scene.get('key_points', [])
+        
+        code += f"        # ===== Scene {scene_id}: {title} =====\n"
+        code += f"        # Teaching Goal: {teaching_goal}\n\n"
+        
+        # 1. Scene Title
+        title_var = f"title_{scene_id}"
+        safe_title = title.replace('"', '\\"')
+        code += f"        {title_var} = Text(\"{safe_title}\", font_size=42)\n"
+        code += f"        {title_var}.to_edge(UP)\n"
+        code += f"        self.play(Write({title_var}), run_time=1.5)\n"
+        code += f"        self.wait(0.5)\n\n"
+        
+        # 2. Equation (if provided)
+        if equation:
+            eq_var = f"eq_{scene_id}"
+            # Clean equation: remove parenthetical descriptions and extra text
+            # Extract only the LaTeX formula (stuff between $ signs or actual LaTeX)
+            clean_eq = equation.strip()
+            
+            # Remove parenthetical descriptions like "(gradient boosting equation)"
+            import re
+            clean_eq = re.sub(r'\s*\([^)]*\)\s*$', '', clean_eq)
+            
+            # If equation has $ signs, extract what's between them
+            if '$' in clean_eq:
+                # Extract content between $ ... $ or $$ ... $$
+                match = re.search(r'\$\$?(.*?)\$\$?', clean_eq)
+                if match:
+                    clean_eq = match.group(1).strip()
+            
+            # Escape for f-string
+            safe_eq = clean_eq.replace('\\', '\\\\').replace('"', '\\"')
+            code += f"        # Mathematical Equation\n"
+            code += f"        {eq_var} = MathTex(r\"{safe_eq}\", font_size=36)\n"
+            code += f"        {eq_var}.next_to({title_var}, DOWN, buff=1)\n"
+            code += f"        self.play(Write({eq_var}), run_time=2)\n"
+            code += f"        self.wait(1.5)\n\n"
+        
+        # 3. Key Points (bullet list)
+        if key_points:
+            code += f"        # Key Teaching Points\n"
+            code += f"        key_points_{scene_id} = VGroup(\n"
+            for point in key_points[:4]:  # Max 4 points to fit on screen
+                safe_point = point.replace('"', '\\"')
+                code += f"            Text(\"• {safe_point}\", font_size=24),\n"
+            code += f"        ).arrange(DOWN, aligned_edge=LEFT, buff=0.3)\n"
+            
+            if equation:
+                code += f"        key_points_{scene_id}.next_to(eq_{scene_id}, DOWN, buff=0.8)\n"
+            else:
+                code += f"        key_points_{scene_id}.next_to({title_var}, DOWN, buff=1)\n"
+            
+            code += f"        self.play(FadeIn(key_points_{scene_id}, shift=RIGHT), run_time=1.5)\n"
+            code += f"        self.wait(2)\n\n"
+        
+        # 4. Code Snippet (if provided)
+        if code_snippet and code_snippet.lower() != 'none':
+            code_var = f"code_{scene_id}"
+            
+            # Clean code snippet
+            clean_code = code_snippet.strip()
+            # Remove backticks (markdown code blocks) if present
+            import re
+            match = re.search(r'```(?:\w+)?\n?(.*?)```', clean_code, re.DOTALL)
+            if match:
+                clean_code = match.group(1).strip()
+            else:
+                clean_code = clean_code.replace('`', '')
+            
+            # Remove parenthetical descriptions at end like "(example code)"
+            clean_code = re.sub(r'\s*\([^)]*\)\s*$', '', clean_code)
+            
+            # Escape for f-string
+            safe_code = clean_code.replace('\\', '\\\\').replace('"', '\\"')
+            
+            code += f"        # Code Example\n"
+            code += f"        {code_var} = Code(\n"
+            code += f"            code_string=\"\"\"{safe_code}\"\"\",\n"
+            code += f"            language=\"python\",\n"
+            code += f"        ).scale(0.7)\n"
+            code += f"        {code_var}.to_edge(DOWN, buff=0.5)\n"
+            code += f"        self.play(FadeIn({code_var}), run_time=1.5)\n"
+            code += f"        self.wait(2)\n\n"
+        
+        # 5. Diagram (simple visual representation)
+        if diagram and diagram.lower() != 'none':
+            diag_var = f"diagram_{scene_id}"
+            code += f"        # Visual Diagram: {diagram[:50]}...\n"
+            code += f"        # Creating simple visual representation\n"
+            code += f"        {diag_var} = VGroup(\n"
+            code += f"            Square(side_length=1.5).set_fill(BLUE, opacity=0.5),\n"
+            code += f"            Arrow(LEFT, RIGHT).shift(DOWN*0.5),\n"
+            code += f"            Square(side_length=1.5).set_fill(GREEN, opacity=0.5).shift(RIGHT*3)\n"
+            code += f"        )\n"
+            code += f"        {diag_var}.shift(DOWN*0.5)\n"
+            code += f"        self.play(Create({diag_var}), run_time=2)\n"
+            code += f"        self.wait(1.5)\n\n"
+         
+        # Wait for remaining duration
+        elements_time = 2 + (2 if equation else 0) + (2 if key_points else 0) + (2 if code_snippet else 0) + (2 if diagram else 0)
+        remaining = max(1, duration - elements_time)
+        code += f"        self.wait({remaining})\n\n"
+        
+        # Clear scene between scenes (except last)
+        if i < len(scene_plan) - 1:
+            code += f"        # Clear screen for next scene\n"
+            code += f"        self.play(*[FadeOut(mob) for mob in self.mobjects], run_time=1)\n"
+            code += f"        self.wait(0.5)\n\n"
+    
+    # Final wait and fade
+    code += "        # End of video\n"
+    code += "        self.wait(2)\n"
+    code += "        self.play(*[FadeOut(mob) for mob in self.mobjects], run_time=1.5)\n"
+    
+    return code
+
+
+def extract_code(text: str) -> str:
+    """
+    Extracts Python code from a string, handling markdown code blocks.
+    """
+    if not text:
+        return ""
+    
+    # Look for markdown code blocks
+    import re
+    pattern = r"```(?:python)?\n(.*?)```"
+    match = re.search(pattern, text, re.DOTALL)
+    if match:
+        return match.group(1).strip()
+        
+    # If no code block, assume the whole text is code (or close to it)
+    # But clean up any leading/trailing backticks just in case
+    return text.strip().replace("`", "")
