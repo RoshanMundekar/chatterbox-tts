@@ -410,3 +410,200 @@ def extract_code(text: str) -> str:
     # If no code block, assume the whole text is code (or close to it)
     # But clean up any leading/trailing backticks just in case
     return text.strip().replace("`", "")
+
+
+# =============================================================================
+# TTS (Text-to-Speech) Integration - Resemble AI
+# =============================================================================
+
+def parse_narrations(scene_plan_text: str) -> list:
+    """
+    Extract NARRATION blocks from scene plan text.
+    
+    Args:
+        scene_plan_text: Raw scene plan output from LLM
+    
+    Returns:
+        List of narration strings (one per scene)
+    """
+    narrations = []
+    lines = scene_plan_text.strip().split('\n')
+    
+    current_narration = []
+    in_narration_block = False
+    
+    for line in lines:
+        stripped = line.strip()
+        
+        # Start of narration block
+        if stripped.startswith('NARRATION:'):
+            in_narration_block = True
+            # Get text after "NARRATION:"
+            narration_start = stripped.split('NARRATION:', 1)[1].strip()
+            if narration_start:
+                current_narration.append(narration_start)
+        
+        # End of narration block (when we hit another section)
+        elif in_narration_block and (
+            stripped.startswith('KEY_CONTENT:') or
+            stripped.startswith('EQUATIONS:') or
+            stripped.startswith('VISUAL:') or
+            stripped.startswith('---')
+        ):
+            if current_narration:
+                narrations.append(' '.join(current_narration))
+                current_narration = []
+            in_narration_block = False
+        
+        # Continue collecting narration lines
+        elif in_narration_block and stripped and not stripped.startswith('Scene '):
+            # Skip instruction lines
+            if not any(skip in stripped for skip in [
+                'Write naturally', 'Avoid abbreviations', 'Keep each narration',
+                'MANDATORY', '[MANDATORY'
+            ]):
+                current_narration.append(stripped)
+    
+    # Don't forget last narration
+    if current_narration:
+        narrations.append(' '.join(current_narration))
+    
+    return narrations
+
+
+def hash_narration(text: str) -> str:
+    """
+    Create hash of narration text for cache validation.
+    
+    Args:
+        text: Narration text
+    
+    Returns:
+        Hash string
+    """
+    import hashlib
+    return hashlib.md5(text.encode('utf-8')).hexdigest()
+
+
+def get_audio_duration(audio_path: str) -> float:
+    """
+    Get duration of audio file in seconds.
+    
+    Args:
+        audio_path: Path to .wav file
+    
+    Returns:
+        Duration in seconds
+    """
+    try:
+        # Try torchaudio first (more compatible with generated audio)
+        import torchaudio
+        waveform, sample_rate = torchaudio.load(audio_path)
+        duration = waveform.shape[1] / sample_rate
+        return duration
+    except Exception as e1:
+        try:
+            # Fallback to wave module
+            import wave
+            with wave.open(audio_path, 'r') as wav_file:
+                frames = wav_file.getnframes()
+                rate = wav_file.getframerate()
+                duration = frames / float(rate)
+            return duration
+        except Exception as e2:
+            print(f"[WARNING] Could not read audio duration: {e1}")
+            return 20.0  # Default fallback
+
+
+def generate_audio(narration_text: str, output_path: str, max_retries: int = 3) -> str:
+    """
+    Generate audio file from narration text using AI Chatterbox TTS (local).
+    
+    Args:
+        narration_text: Text to convert to speech
+        output_path: Path where .wav file should be saved
+        max_retries: Number of retry attempts on failure
+    
+    Returns:
+        Path to generated audio file
+    
+    Raises:
+        Exception: If TTS fails after all retries
+    """
+    import time
+    import torch
+    import torchaudio
+    
+    # Lazy load Chatterbox model (singleton pattern)
+    global _chatterbox_model, _chatterbox_loaded
+    
+    if '_chatterbox_model' not in globals():
+        _chatterbox_model = None
+        _chatterbox_loaded = False
+    
+    # Retry logic
+    last_exception = None
+    for attempt in range(max_retries):
+        try:
+            print(f"[TTS] Attempt {attempt + 1}/{max_retries}: Generating audio...")
+            
+            # Load model on first use (lazy loading)
+            if not _chatterbox_loaded:
+                print("[TTS] Loading AI Chatterbox model (first time only)...")
+                try:
+                    from chatterbox.tts import ChatterboxTTS
+                    
+                    # Use GPU if available
+                    device = "cuda" if torch.cuda.is_available() else "cpu"
+                    print(f"[TTS] Using device: {device}")
+                    
+                    _chatterbox_model = ChatterboxTTS.from_pretrained(device=device)
+                    _chatterbox_loaded = True
+                    print("[TTS] Model loaded successfully!")
+                    
+                except ImportError:
+                    raise ImportError(
+                        "AI Chatterbox not installed. Run: pip install chatterbox-tts"
+                    )
+            
+            # Generate speech
+            wav = _chatterbox_model.generate(narration_text)
+            
+            # Convert to PCM-16 format for Manim compatibility
+            # Chatterbox outputs float32, but Manim needs PCM-16
+            import scipy.io.wavfile as wavfile
+            import numpy as np
+            
+            # Convert tensor to numpy
+            wav_numpy = wav.cpu().numpy().squeeze()
+            
+            # Normalize and convert to int16
+            wav_normalized = wav_numpy / np.max(np.abs(wav_numpy)) if np.max(np.abs(wav_numpy)) > 0 else wav_numpy
+            wav_int16 = (wav_normalized * 32767).astype(np.int16)
+            
+            # Save as PCM-16 WAV
+            wavfile.write(output_path, _chatterbox_model.sr, wav_int16)
+            
+            print(f"[TTS] Success! Audio saved to: {output_path}")
+            return output_path
+        
+        except Exception as e:
+            last_exception = e
+            print(f"[TTS] Attempt {attempt + 1} failed: {e}")
+            
+            if attempt < max_retries - 1:
+                wait_time = 2 ** attempt  # Exponential backoff: 1s, 2s, 4s
+                print(f"[TTS] Retrying in {wait_time} seconds...")
+                time.sleep(wait_time)
+    
+    # All retries failed
+    raise Exception(
+        f"TTS generation failed after {max_retries} attempts. "
+        f"Last error: {last_exception}"
+    )
+
+
+# =============================================================================
+# END OF UTILS
+# =============================================================================
+

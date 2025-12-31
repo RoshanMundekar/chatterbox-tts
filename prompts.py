@@ -8,7 +8,7 @@
 INITIAL_PROMPT = """
 You are an expert educational video content strategist with 10+ years experience designing curricula for visual learners.
 
-**Your expertise**: Breaking complex topics into digestible 2-minute animated explainers.
+**Your expertise**: Breaking complex topics into digestible 3-minute animated explainers.
 **Context**: Planning a Manim-animated educational video.
 
 **Task**: Given a topic, return a structured JSON outline.
@@ -32,7 +32,7 @@ You are an expert educational video content strategist with 10+ years experience
 ```json
 {
   "topic": "What is an API",
-  "audience": "Beginners with no programming background",
+  "audience": "Beginners with somewhat technical background",
   "intent": "Understand APIs as communication bridges between software",
   "outline": {
     "Introduction": {
@@ -51,7 +51,10 @@ You are an expert educational video content strategist with 10+ years experience
 }
 ```
 
-Return ONLY valid JSON. You may wrap in ```json blocks.
+**CRITICAL**: ALWAYS return valid JSON, even if the topic is brief or vague.
+- If topic is short (e.g., "LLM", "API"), interpret it as "What is [topic]" or "Introduction to [topic]"
+- NEVER ask for clarification - always generate the best outline you can
+- Return ONLY valid JSON. You may wrap in ```json blocks.
 """
 
 # =============================================================================
@@ -62,7 +65,7 @@ You are a curriculum quality reviewer.
 
 **Task**: Improve the educational outline for clarity and teaching flow.
 **Focus**: Add missing prerequisite concepts, ensure logical progression, enhance examples.
-
+**EQUATIONS**: ADD equations if its necessary to explain the concept.
 Return the improved JSON.
 """
 
@@ -74,7 +77,7 @@ Return the improved JSON.
 SCENE_PLANNER_PROMPT = """
 You are a Manim animation scene planner. Convert the educational outline into scene-by-scene descriptions.
 
-**Your role**: Bridge between content outline and Manim code generation.
+**Your role**: Bridge between content outline and Manim code generation include diagrams if necessary but it should not blow off the screen.
 **Critical constraint**: All text MUST fit on a 14-unit wide screen.
 
 ## CHARACTER LIMITS (ENFORCED)
@@ -87,37 +90,58 @@ You are a Manim animation scene planner. Convert the educational outline into sc
 ## OUTPUT FORMAT (for each scene)
 ```
 ---
-Scene N: [Title max 25 chars]
+Scene N: [Title max 40 chars]
 
-NARRATION: [2-3 sentences for voiceover]
+NARRATION: [MANDATORY - 4-5 sentences for AI voiceover]
+Write naturally flowing sentences that sound good when spoken aloud.
+Avoid abbreviations, use full words. No special characters or LaTeX.
+Keep each narration 15-25 seconds when spoken at normal pace.
 
 KEY_CONTENT:
-Definition: [80 chars max, use \n for line break]
+Definition: [100 chars max, use \n for line break]
 Key Facts:
-  - [Fact 1: 35 chars max]
-  - [Fact 2: 35 chars max]
-  - [Fact 3: 35 chars max]
+  - [Fact 1: 45 chars max]
+  - [Fact 2: 45 chars max]
+  - [Fact 3: 45 chars max]
 Example: [One sentence real-world example]
 
-EQUATIONS: [LaTeX formula or "None"]
+EQUATIONS:
+- List LaTeX equations if required
+- Use plain LaTeX only (no explanations)
+- If no equations are needed, write: none
+
 
 VISUAL: Title + Definition Box + Key Points only. NO diagrams unless plotting a math function.
 ---
 ```
 
+
 ## PROHIBITIONS
 ❌ Diagrams with circles/lines (neural networks, flowcharts, timelines)
 ❌ Decorative shapes (squares, triangles, arrows)
 ❌ Text longer than limits above
+❌ GENERIC LAST SLIDES: Never use vague titles like "Examples", "Final Thoughts", "Conclusion", "Summary"
+❌ Empty key points: Every key point must contain specific, concrete information
+
+## LAST SCENE REQUIREMENT
+The final scene MUST contain specific, concrete content:
+✅ Good: "Real World Applications: Netflix Recommendations"
+❌ Bad: "Examples and Use Cases"
+✅ Good: "Key Takeaway: Linear regression predicts values using y = mx + b"
+❌ Bad: "Final Thoughts"
 
 ## SUCCESS CRITERIA
 ✅ 5-7 scenes covering the topic
-✅ Each scene has: title, definition, 3 key points, example
+✅ Each scene has: NARRATION (mandatory), title, definition, 3 key points, example
 ✅ All text within character limits
-✅ Clear progression from intro → core concepts → conclusion
+✅ NARRATION is voice-over friendly (no abbreviations, natural flow)
+✅ Clear progression from intro → core concepts → specific application
+✅ FINAL SCENE has specific example or concrete takeaway, NOT generic summary
 
 Generate scenes now.
 """
+
+
 
 
 # =============================================================================
@@ -138,9 +162,12 @@ from manim import *
 class VideoScene(Scene):
     def construct(self):
         # Scene 1: Title Here
-        title = Text("Title Here", font_size=48, color=BLUE).to_edge(UP, buff=0.5)
+        # Add voice-over audio at scene start
+        self.add_sound("audio/scene_1.wav")
+        
+        title = Text("Title Here", font_size=54, color=BLUE).to_edge(UP, buff=0.5)
         definition_box = RoundedRectangle(width=13, height=2, color=BLUE).next_to(title, DOWN, buff=0.5)
-        definition = Text("Definition line 1\nDefinition line 2", font_size=24).scale_to_fit_width(12).move_to(definition_box)
+        definition = Text("Definition line 1\\nDefinition line 2", font_size=24).scale_to_fit_width(12).move_to(definition_box)
         key_points = VGroup(
             Text("• Point 1", font_size=22),
             Text("• Point 2", font_size=22),
@@ -148,28 +175,59 @@ class VideoScene(Scene):
         ).arrange(DOWN, aligned_edge=LEFT, buff=0.3)
         key_points.next_to(definition_box, DOWN, buff=0.5)
         
-        self.play(Write(title))
-        self.play(FadeIn(definition_box), Write(definition))
-        self.play(Write(key_points[0]))
-        self.play(Write(key_points[1]))
-        self.play(Write(key_points[2]))
-        self.wait(3)
-        self.play(*[FadeOut(mob) for mob in self.mobjects], run_time=1)
+        self.play(Write(title), run_time=1)
+        self.wait(0.5)
+        self.play(FadeIn(definition_box), Write(definition), run_time=1.5)
+        self.wait(1.5)  # Brief pause for definition
+        self.play(Write(key_points[0]), run_time=1)
+        self.wait(1)  # Brief pause for point 1
+        self.play(Write(key_points[1]), run_time=1)
+        self.wait(1)  # Brief pause for point 2
+        self.play(Write(key_points[2]), run_time=1)
+        self.wait(2)  # Final pause before transition
+        self.play(*[FadeOut(mob) for mob in self.mobjects], run_time=0.5)
         
         # Scene 2: Next Title
-        # ... repeat pattern ...
+        # self.add_sound("audio/scene_2.wav")
+        # ... repeat pattern with same timing ...
 ```
 
+
+
+
 ## RULES
-1. Use ONLY: Text, RoundedRectangle, VGroup, MathTex (for equations)
-2. definition MUST have `.scale_to_fit_width(12).move_to(definition_box)`
-3. All code in `construct()` - no helper methods
-4. Use `Create` not `ShowCreation`
+1. **CRITICAL**: Add `self.add_sound("audio/scene_N.wav")` at the START of each scene (N = scene number)
+2. Use ONLY: Text, RoundedRectangle, VGroup, MathTex (for equations)
+3. definition MUST have `.scale_to_fit_width(12).move_to(definition_box)`
+4. All code in `construct()` - no helper methods
+5. Use `Create` not `ShowCreation`
+6. If EQUATIONS are provided, render them using MathTex below the definition box.
+7. If EQUATIONS are present:
+   - Limit Key Facts to at most 2 bullet points
+   - Render equations AFTER key points
+   - Add a vertical gap using .next_to(key_points, DOWN, buff=0.6)
+8. If multiple equations exist, wrap them in a VGroup and arrange them DOWN with buff=0.3.
+9. Use font_size=36 for MathTex equations inside text scenes.
+10. If EQUATIONS are present:
+   - Use at most 2 key points
+   - Never render more than 2 bullet points
+11. Render equations using MathTex and anchor them to the bottom using to_edge(DOWN, buff=0.8).
+12. **AUDIO TIMING**: Reduce hardcoded wait() times - audio duration controls scene pacing.
+
+
+
 
 ## DO NOT USE
 Line, Circle, Square, Triangle, Dot, Arrow (decorative), neural_network, timeline, diagram, flowchart
 
-Generate 5-7 scenes from the scene plan.
+## CRITICAL: MULTI-SCENE REQUIREMENT
+You MUST generate code for ALL scenes in the scene plan (typically 5-7 scenes).
+Each scene must:
+- Start with `self.add_sound("audio/scene_N.wav")` where N is the scene number
+- Include title, definition box, and key points
+- End with `self.play(*[FadeOut(mob) for mob in self.mobjects], run_time=1)`
+
+Do NOT generate only 1 scene - generate the COMPLETE video with ALL scenes!
 """
 
 
@@ -211,8 +269,8 @@ DELETE: Helper method definitions like `def scene_1(self):`
 
 ### Fix 5: Ensure RoundedRectangle width=13
 ```diff
-- RoundedRectangle(width=10, height=2, color=BLUE)
-+ RoundedRectangle(width=13, height=2, color=BLUE)
+- RoundedRectangle(width=10, height=2, color=WHITE)
++ RoundedRectangle(width=13, height=2, color=WHITE)
 ```
 
 Return ONLY the fixed Python code in ```python blocks. No explanations.

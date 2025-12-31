@@ -4,6 +4,7 @@ from pocketflow import Node
 from utils import call_llm, extract_json, call_llm_json, call_llm_text, parse_scene_plan, generate_manim_code, extract_code
 from prompts import INITIAL_PROMPT, VALIDATOR_PROMPT, SCENE_PLANNER_PROMPT, MANIM_CODER_PROMPT, CODE_VALIDATOR_PROMPT
 import json
+import os
 
 
 
@@ -52,7 +53,7 @@ class InitialLLMNode(BaseAppNode):
 class ScenePlannerNode(BaseAppNode):
     def __init__(self):
         super().__init__()
-        self.next(ReviewNode(), "next")
+        self.next(VoiceOverNode(), "next")  # Changed from ReviewNode
 
     def exec(self, shared):
         draft = shared["draft_output"]
@@ -65,9 +66,95 @@ class ScenePlannerNode(BaseAppNode):
 
         # Store as plain text (no JSON parsing - it's narrative format)
         shared["scene_plan"] = raw_output
-        print("[ScenePlannerNode] Scene plan generated via LLM")
+        
+        # Parse narrations for TTS
+        from utils import parse_narrations
+        narrations = parse_narrations(raw_output)
+        shared["narrations"] = narrations
+        
+        print(f"[ScenePlannerNode] Scene plan generated via LLM")
+        print(f"[ScenePlannerNode] Parsed {len(narrations)} narration blocks")
         return "next"
 
+
+class VoiceOverNode(BaseAppNode):
+    """
+    Generate voice-over audio files from scene narrations using TTS.
+    Caches audio files to avoid regeneration unless narration text changes.
+    """
+    def __init__(self):
+        super().__init__()
+        self.next(ReviewNode(), "next")
+    
+    def exec(self, shared):
+        from utils import generate_audio, hash_narration
+        
+        narrations = shared.get("narrations", [])
+        
+        if not narrations:
+            print("[VoiceOverNode] WARNING: No narrations found! Skipping TTS generation.")
+            shared["voice_over_files"] = []
+            return "next"
+        
+        # Create audio directory
+        audio_dir = "audio"
+        os.makedirs(audio_dir, exist_ok=True)
+        
+        audio_files = []
+        
+        print(f"\n{'='*70}")
+        print("🎙️  VOICE-OVER GENERATION")
+        print(f"{'='*70}")
+        print(f"Generating {len(narrations)} audio files using Resemble AI TTS...\n")
+        
+        for i, narration in enumerate(narrations, 1):
+            audio_path = os.path.join(audio_dir, f"scene_{i}.wav")
+            cache_file = os.path.join(audio_dir, f".cache_scene_{i}.txt")
+            
+            narration_hash = hash_narration(narration)
+            
+            # Check if audio already exists and narration hasn't changed
+            if os.path.exists(audio_path) and os.path.exists(cache_file):
+                with open(cache_file, 'r', encoding='utf-8') as f:
+                    cached_hash = f.read().strip()
+                
+                if cached_hash == narration_hash:
+                    print(f"✅ Scene {i}: Using cached audio ({audio_path})")
+                    audio_files.append(audio_path)
+                    continue
+                else:
+                    print(f"🔄 Scene {i}: Narration changed, regenerating audio...")
+            else:
+                print(f"🎤 Scene {i}: Generating new audio...")
+            
+            # Display narration text
+            print(f"   Text: \"{narration[:80]}{'...' if len(narration) > 80 else ''}\"")
+            
+            try:
+                # Generate audio with retry logic
+                generate_audio(narration, audio_path, max_retries=3)
+                
+                # Save cache
+                with open(cache_file, 'w', encoding='utf-8') as f:
+                    f.write(narration_hash)
+                
+                audio_files.append(audio_path)
+                print(f"   ✓ Saved to: {audio_path}\n")
+                
+            except Exception as e:
+                print(f"   ✗ ERROR: {e}\n")
+                # Continue with other scenes even if one fails
+                audio_files.append(None)
+        
+        shared["voice_over_files"] = audio_files
+        
+        # Summary
+        successful = sum(1 for f in audio_files if f is not None)
+        print(f"{'='*70}")
+        print(f"Voice-over generation complete: {successful}/{len(narrations)} files generated")
+        print(f"{'='*70}\n")
+        
+        return "next"
 
 
 class ReviewNode(BaseAppNode):
@@ -162,6 +249,68 @@ Apply the user's feedback while maintaining all previous content structure.
         print("\n" + "="*70)
 
 
+def sync_audio_with_video(code: str, audio_files: list) -> str:
+    """
+    Synchronize scene durations with audio durations.
+    Adds appropriate wait() times before FadeOut to match audio length.
+    """
+    import re
+    from utils import get_audio_duration
+    
+    if not audio_files:
+        print("[AudioSync] No audio files provided, skipping sync")
+        return code
+    
+    # Get durations for all audio files
+    audio_durations = []
+    for audio_path in audio_files:
+        if audio_path and os.path.exists(audio_path):
+            duration = get_audio_duration(audio_path)
+            audio_durations.append(duration)
+            print(f"[AudioSync] {audio_path}: {duration:.1f}s")
+        else:
+            audio_durations.append(15.0)
+    
+    lines = code.split('\n')
+    new_lines = []
+    current_scene = 0
+    animation_time = 0.0
+    
+    for line in lines:
+        # Detect scene start
+        if 'self.add_sound(' in line and 'scene_' in line:
+            match = re.search(r'scene_(\d+)', line)
+            if match:
+                current_scene = int(match.group(1))
+                animation_time = 0.0
+        
+        # Track animation durations
+        run_time_match = re.search(r'run_time\s*=\s*([\d.]+)', line)
+        if run_time_match:
+            animation_time += float(run_time_match.group(1))
+        
+        # Track wait times
+        wait_match = re.search(r'self\.wait\(([\d.]+)\)', line)
+        if wait_match:
+            wait_time = float(wait_match.group(1))
+            animation_time += wait_time
+        
+        # Before FadeOut, add sync wait if needed
+        if 'FadeOut' in line and 'self.mobjects' in line:
+            if current_scene > 0 and current_scene <= len(audio_durations):
+                audio_duration = audio_durations[current_scene - 1]
+                extra_wait = max(0.5, audio_duration - animation_time + 0.5)
+                
+                if extra_wait > 0.5:
+                    indent = len(line) - len(line.lstrip())
+                    wait_line = ' ' * indent + f'self.wait({extra_wait:.1f})  # Sync: audio={audio_duration:.1f}s'
+                    new_lines.append(wait_line)
+                    print(f"[AudioSync] Scene {current_scene}: +{extra_wait:.1f}s wait")
+        
+        new_lines.append(line)
+    
+    return '\n'.join(new_lines)
+
 
 def fix_text_overflow(code):
     """
@@ -169,6 +318,82 @@ def fix_text_overflow(code):
     and AGGRESSIVELY REMOVE all useless visual elements.
     """
     import re
+    
+    # =========================================================
+    # CRITICAL: Convert Unicode to LaTeX commands in MathTex
+    # LLM sometimes outputs Unicode (β, ε) instead of LaTeX (\beta, \epsilon)
+    # =========================================================
+    
+    # Unicode to LaTeX mapping for common Greek letters and math symbols
+    unicode_to_latex = {
+        'α': r'\alpha',
+        'β': r'\beta',
+        'γ': r'\gamma',
+        'δ': r'\delta',
+        'ε': r'\epsilon',
+        'ζ': r'\zeta',
+        'η': r'\eta',
+        'θ': r'\theta',
+        'λ': r'\lambda',
+        'μ': r'\mu',
+        'π': r'\pi',
+        'ρ': r'\rho',
+        'σ': r'\sigma',
+        'τ': r'\tau',
+        'φ': r'\phi',
+        'χ': r'\chi',
+        'ψ': r'\psi',
+        'ω': r'\omega',
+        'Γ': r'\Gamma',
+        'Δ': r'\Delta',
+        'Θ': r'\Theta',
+        'Λ': r'\Lambda',
+        'Σ': r'\Sigma',
+        'Φ': r'\Phi',
+        'Ψ': r'\Psi',
+        'Ω': r'\Omega',
+        '²': r'^2',
+        '³': r'^3',
+        '±': r'\pm',
+        '×': r'\times',
+        '÷': r'\div',
+        '≠': r'\neq',
+        '≤': r'\leq',
+        '≥': r'\geq',
+        '∞': r'\infty',
+        '∑': r'\sum',
+        '∏': r'\prod',
+        '∫': r'\int',
+        '√': r'\sqrt',
+        '∂': r'\partial',
+        '∇': r'\nabla',
+        'ŷ': r'\hat{y}',
+        'ȳ': r'\bar{y}',
+        'x̂': r'\hat{x}',
+        'x̄': r'\bar{x}',
+    }
+    
+    
+    # Find all MathTex strings and replace Unicode with LaTeX
+    def replace_unicode_in_mathtex(match):
+        mathtex_content = match.group(1)
+        for unicode_char, latex_cmd in unicode_to_latex.items():
+            mathtex_content = mathtex_content.replace(unicode_char, latex_cmd)
+        return f'MathTex(r"{mathtex_content}"'
+    
+    # Pattern to match MathTex("...") or MathTex(r"...") content - more robust
+    # This handles both regular strings and raw strings
+    code = re.sub(r'MathTex\(r?"([^"]*)"', replace_unicode_in_mathtex, code)
+    
+    # Also handle single quotes in case LLM uses them
+    def replace_unicode_in_mathtex_single(match):
+        mathtex_content = match.group(1)
+        for unicode_char, latex_cmd in unicode_to_latex.items():
+            mathtex_content = mathtex_content.replace(unicode_char, latex_cmd)
+        return f"MathTex(r'{mathtex_content}'"
+    
+    code = re.sub(r"MathTex\(r?'([^']*)'", replace_unicode_in_mathtex_single, code)
+    
     
     # Fix definition boxes: ensure width=13
     code = re.sub(
@@ -182,8 +407,61 @@ def fix_text_overflow(code):
     replacement = r'\1.scale_to_fit_width(12).move_to(definition_box)'
     code = re.sub(pattern, replacement, code)
     
+    # =========================================================
+    # FIX TEXT OVERFLOW: Ensure all text fits within frame
+    # =========================================================
+    
+    # Fix titles: ensure they fit within frame (max width 13)
+    code = re.sub(
+        r'(title[_\d]*\s*=\s*Text\([^)]+\))\.to_edge\(UP',
+        r'\1.scale_to_fit_width(13).to_edge(UP',
+        code
+    )
+    
+    # Fix key_points: reduce font size to prevent overflow
+    code = re.sub(
+        r'Text\("•[^"]+",\s*font_size=22\)',
+        lambda m: m.group(0).replace('font_size=22', 'font_size=18'),
+        code
+    )
+    code = re.sub(
+        r'Text\("•[^"]+",\s*font_size=24\)',
+        lambda m: m.group(0).replace('font_size=24', 'font_size=18'),
+        code
+    )
+    
+    # Fix example text: ensure it fits within frame
+    code = re.sub(
+        r'(example[_\d]*\s*=\s*Text\([^)]+\))\.next_to',
+        r'\1.scale_to_fit_width(12).next_to',
+        code
+    )
+    
+    # Fix MathTex equations: reduce font size and add scaling
+    code = re.sub(
+        r'MathTex\(([^)]+),\s*font_size=36\)',
+        r'MathTex(\1, font_size=30)',
+        code
+    )
+    
+    # Ensure equations have scale if they're at the bottom
+    code = re.sub(
+        r'(MathTex\([^)]+\))\.to_edge\(DOWN',
+        r'\1.scale_to_fit_width(12).to_edge(DOWN',
+        code
+    )
+    
+    # NOTE: Removed .next_to() scaling for MathTex as it breaks VGroup structures
+    # The font_size reduction to 30 should be sufficient
+    
     # Fix wrong scale_to_fit_width sizes
-    code = re.sub(r'\.scale_to_fit_width\(\d+\)', '.scale_to_fit_width(12)', code)
+    code = re.sub(
+    r'^\s*self\.play\(Create\((?!key_points|definition|title|definition_box|eq_group|eq|equation|MathTex)[^)]+\)\)'
+,
+    '',
+    code,
+    flags=re.MULTILINE
+)
     
     # =========================================================
     # AGGRESSIVELY REMOVE ALL USELESS VISUAL ELEMENTS
@@ -256,6 +534,27 @@ def fix_text_overflow(code):
     code = re.sub(r',\s*\)', ')', code)
     
     # =========================================================
+    # FIX VGROUP SELF-REFERENCE BUG
+    # LLM sometimes generates equations[0] inside the VGroup definition
+    # BEFORE equations is defined, causing UnboundLocalError
+    # =========================================================
+    
+    # Pattern: MathTex(...).next_to(equations[0], ...) inside VGroup
+    # Fix: Remove the .next_to(equations[0]...) and use arrange instead
+    code = re.sub(
+        r'(MathTex\([^)]+\)[^,\n]*?)\.next_to\(equations\[\d+\][^)]*\)',
+        r'\1',
+        code
+    )
+    
+    # Also fix any VGroup with internal next_to referencing itself
+    code = re.sub(
+        r'\.next_to\((equations|eq_group|formula)\[\d+\][^)]*\)',
+        '',
+        code
+    )
+    
+    # =========================================================
     # CRITICAL: Ensure import and class name are correct
     # (LLM sometimes forgets these)
     # =========================================================
@@ -264,8 +563,9 @@ def fix_text_overflow(code):
     if 'from manim import' not in code:
         code = 'from manim import *\n\n' + code
     
-    # Fix class name to VideoScene (LLM sometimes uses Scene1, Scene2, etc.)
-    code = re.sub(r'class\s+Scene\d*\s*\(Scene\)', 'class VideoScene(Scene)', code)
+    # Fix ALL class names to VideoScene (LLM uses Scene1, NLP_Scene_1, ML_Scene_2, etc.)
+    # Match any class that extends Scene
+    code = re.sub(r'class\s+\w+\s*\(Scene\)', 'class VideoScene(Scene)', code)
     
     # =========================================================
     # CRITICAL: Merge multiple VideoScene classes into one
@@ -293,6 +593,17 @@ def fix_text_overflow(code):
             
             # Remove any trailing class definition remnants
             body = re.sub(r'\n\s*class\s+.*$', '', body, flags=re.DOTALL)
+            
+            # Normalize indentation: ensure each line has 8-space indent
+            normalized_lines = []
+            for line in body.split('\n'):
+                stripped = line.lstrip()
+                if stripped:  # Non-empty line
+                    normalized_lines.append('        ' + stripped)
+                else:
+                    normalized_lines.append('')  # Keep blank lines
+            
+            body = '\n'.join(normalized_lines)
             
             # Add scene comment
             construct_bodies.append(f'\n        # ===== Scene {i + 1} =====\n{body}')
@@ -355,6 +666,11 @@ class ManimCoderNode(BaseAppNode):
         print("[ManimCoderNode] Step 3: Applying regex cleanup...")
         manim_code = fix_text_overflow(validated_code)
         
+        # Step 4: Sync audio durations with scene timing
+        print("[ManimCoderNode] Step 4: Syncing audio with video timing...")
+        audio_files = shared.get("voice_over_files", [])
+        manim_code = sync_audio_with_video(manim_code, audio_files)
+        
         # Print the generated code to terminal for debugging
         print("\n" + "="*70)
         print("FINAL MANIM CODE")
@@ -374,7 +690,6 @@ class ManimCoderNode(BaseAppNode):
         print(f"[ManimCoderNode] Generated {lines} lines of Manim code")
         print(f"[ManimCoderNode] Saved to {output_filename}")
         return "next"
-
 
 
 class OutputNode(BaseAppNode):
@@ -444,7 +759,7 @@ class OutputNode(BaseAppNode):
             print(f"Lines: {lines}")
             print(f"Size: {len(manim_code)} characters")
             print("\nTo render:")
-            print(f"  manim -pql {output_file}")
+            print(f"  manim -pql --media_dir ./medias -o video {output_file}")
             print("="*60 + "\n")
         
         return None
