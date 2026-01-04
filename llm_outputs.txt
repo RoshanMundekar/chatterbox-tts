@@ -13446,3 +13446,967 @@ class VideoScene(Scene):
 
 ================================================================================
 
+
+================================================================================
+TIMESTAMP: 2026-01-04 15:53:39
+FUNCTION: call_llm
+================================================================================
+
+SYSTEM PROMPT (first 200 chars):
+
+You are an expert educational video content strategist with 10+ years experience designing curricula for visual learners.
+
+**Your expertise**: Breaking complex topics into digestible 3-minute animate...
+
+USER INPUT:
+what is python
+
+LLM OUTPUT:
+```json
+{
+  "topic": "What is Python",
+  "audience": "Beginners with little to no programming background",
+  "intent": "Understand Python as a high-level programming language",
+  "outline": {
+    "Introduction": {
+      "description": "Define Python and its purpose",
+      "subtopics": ["Python as a general-purpose language", "Used for web development, data analysis, and more"]
+    },
+    "Key Features": {
+      "description": "Highlight Python's unique characteristics",
+      "subtopics": ["Easy to read and write", "Indentation-based syntax", "Dynamic typing"]
+    },
+    "Use Cases": {
+      "description": "Show examples of Python in real-world applications",
+      "subtopics": ["Web development with Django and Flask", "Data analysis with Pandas and NumPy", "Artificial intelligence and machine learning"]
+    },
+    "Getting Started": {
+      "description": "Provide a starting point for beginners",
+      "subtopics": ["Install Python and a code editor", "Basic syntax and data types", "First Python program"]
+    }
+  }
+}
+```
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2026-01-04 15:53:41
+FUNCTION: call_llm
+================================================================================
+
+SYSTEM PROMPT (first 200 chars):
+
+You are a Manim animation scene planner. Convert the educational outline into scene-by-scene descriptions.
+
+**Your role**: Bridge between content outline and Manim code generation include diagrams if...
+
+USER INPUT:
+{
+  "topic": "What is Python",
+  "audience": "Beginners with little to no programming background",
+  "intent": "Understand Python as a high-level programming language",
+  "outline": {
+    "Introduction": {
+      "description": "Define Python and its purpose",
+      "subtopics": [
+        "Python as a general-purpose language",
+        "Used for web development, data analysis, and more"
+      ]
+    },
+    "Key Features": {
+      "description": "Highlight Python's unique characteristics",
+      "subtopics": [
+        "Easy to read and write",
+        "Indentation-based syntax",
+        "Dynamic typing"
+      ]
+    },
+    "Use Cases": {
+      "description": "Show examples of Python in real-world applications",
+      "subtopics": [
+        "Web development with Django and Flask",
+        "Data analysis with Pandas and NumPy",
+        "Artificial intelligence and machine learning"
+      ]
+    },
+    "Getting Started": {
+      "description": "Provide a starting point for beginners",
+      "subtopics": [
+        "Install Python and a code editor",
+        "Basic syntax and data types",
+        "First Python program"
+      ]
+    }
+  }
+}
+
+LLM OUTPUT:
+Here are the scene-by-scene descriptions for the Manim animation:
+
+---
+Scene 1: What is Python
+
+NARRATION: Welcome to this introduction to Python, a high-level programming language that's easy to learn and fun to use. Python is a general-purpose language, meaning it can be used for a wide range of applications, from web development to data analysis. In this video, we'll explore what Python is, its key features, and how it's used in real-world applications.
+
+KEY_CONTENT:
+Definition: Python is a high-level, interpreted programming language that is easy to read and write.
+Key Facts:
+  - Easy to read and write due to its simple syntax.
+  - Uses indentation to define code blocks.
+  - Dynamically typed, meaning you don't need to declare variable types before using them.
+Example: Python is often used for web development, data analysis, and artificial intelligence.
+
+EQUATIONS: none
+
+VISUAL: Title "What is Python" + Definition Box + Key Points (Easy to read and write, Indentation-based syntax, Dynamic typing)
+
+---
+Scene 2: Python as a General-Purpose Language
+
+NARRATION: So, what makes Python a general-purpose language? Python can be used for a wide range of applications, from web development to data analysis. Its simplicity and flexibility make it an ideal choice for beginners and experienced programmers alike.
+
+KEY_CONTENT:
+Definition: Python is a general-purpose language that can be used for various applications, including web development, data analysis, and more.
+Key Facts:
+  - Used for web development with frameworks like Django and Flask.
+  - Used for data analysis with libraries like Pandas and NumPy.
+  - Used for artificial intelligence and machine learning with libraries like TensorFlow and Keras.
+Example: Python is used by many companies, including Google, Amazon, and Facebook.
+
+EQUATIONS: none
+
+VISUAL: Title "Python as a General-Purpose Language" + Definition Box + Key Points (Used for web development, Used for data analysis, Used for artificial intelligence)
+
+---
+Scene 3: Key Features of Python
+
+NARRATION: So, what makes Python so special? Let's take a closer look at its key features. Python is known for its easy-to-read syntax, indentation-based code blocks, and dynamic typing.
+
+KEY_CONTENT:
+Definition: Python's key features include easy-to-read syntax, indentation-based code blocks, and dynamic typing.
+Key Facts:
+  - Easy-to-read syntax makes it easy to understand and write code.
+  - Indentation-based code blocks make it easy to organize code.
+  - Dynamic typing means you don't need to declare variable types before using them.
+Example: Python's syntax is similar to natural language, making it easy to read and write.
+
+EQUATIONS: none
+
+VISUAL: Title "Key Features of Python" + Definition Box + Key Points (Easy-to-read syntax, Indentation-based code blocks, Dynamic typing)
+
+---
+Scene 4: Use Cases for Python
+
+NARRATION: So, how is Python used in real-world applications? Let's take a look at some examples. Python is used for web development, data analysis, artificial intelligence, and more.
+
+KEY_CONTENT:
+Definition: Python is used in various real-world applications, including web development, data analysis, artificial intelligence, and more.
+Key Facts:
+  - Used for web development with frameworks like Django and Flask.
+  - Used for data analysis with libraries like Pandas and NumPy.
+  - Used for artificial intelligence and machine learning with libraries like TensorFlow and Keras.
+Example: Python is used by many companies, including Google, Amazon, and Facebook.
+
+EQUATIONS: none
+
+VISUAL: Title "Use Cases for Python" + Definition Box + Key Points (Used for web development, Used for data analysis, Used for artificial intelligence)
+
+---
+Scene 5: Getting Started with Python
+
+NARRATION: So, you want to learn Python? Let's get started! First, you'll need to install Python and a code editor. Then, you'll need to learn the basics of Python syntax and data types.
+
+KEY_CONTENT:
+Definition: To get started with Python, you'll need to install Python and a code editor, and learn the basics of Python syntax and data types.
+Key Facts:
+  - Install Python and a code editor, such as PyCharm or Visual Studio Code.
+  - Learn the basics of Python syntax and data types, such as variables, loops, and functions.
+  - Write your first Python program to practice what you've learned.
+Example: Start with simple programs, such as calculators or quizzes, to practice your skills.
+
+EQUATIONS: none
+
+VISUAL: Title "Getting Started with Python" + Definition Box + Key Points (Install Python and a code editor, Learn the basics of Python syntax and data types, Write your first Python program)
+
+---
+Scene 6: Real-World Applications of Python
+
+NARRATION: So, what can you do with Python? Let's take a look at some real-world applications. Python is used for web development, data analysis, artificial intelligence, and more.
+
+KEY_CONTENT:
+Definition: Python is used in various real-world applications, including web development, data analysis, artificial intelligence, and more.
+Key Facts:
+  - Used for web development with frameworks like Django and Flask.
+  - Used for data analysis with libraries like Pandas and NumPy.
+  - Used for artificial intelligence and machine learning with libraries like TensorFlow and Keras.
+Example: Python is used by many companies, including Google, Amazon, and Facebook.
+
+EQUATIONS: none
+
+VISUAL: Title "Real-World Applications of Python" + Definition Box + Key Points (Used for web development, Used for data analysis, Used for artificial intelligence)
+
+---
+Scene 7: Key Takeaway
+
+NARRATION: So, what's the key takeaway from this video? Python is a high-level programming language that's easy to learn and fun to use. It's used for a wide range of applications, from web development to data analysis. With its simplicity and flexibility, Python is an ideal choice for beginners and experienced programmers alike.
+
+KEY_CONTENT:
+Definition: Python is a high-level programming language that's easy to learn and fun to use.
+Key Facts:
+  - Easy to read and write due to its simple syntax.
+  - Used for various applications, including web development, data analysis, and artificial intelligence.
+  - Ideal choice for beginners and experienced programmers alike.
+Example: Start with simple programs, such as calculators or quizzes, to practice your skills.
+
+EQUATIONS: none
+
+VISUAL: Title "Key Takeaway" + Definition Box + Key Points (Easy to learn and fun to use, Used for various applications, Ideal choice for beginners and experienced programmers alike)
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2026-01-04 15:54:02
+FUNCTION: call_llm_text
+================================================================================
+
+SYSTEM PROMPT (first 200 chars):
+
+You are a Manim code generator. Convert scene descriptions into working Python code.
+
+**Success Definition**: Generate code that renders a clean educational video with readable text.
+
+## EXACT TEMPLA...
+
+USER INPUT:
+Scene Plan:
+Here are the scene-by-scene descriptions for the Manim animation:
+
+---
+Scene 1: What is Python
+
+NARRATION: Welcome to this introduction to Python, a high-level programming language that's easy to learn and fun to use. Python is a general-purpose language, meaning it can be used for a wide range of applications, from web development to data analysis. In this video, we'll explore what Python is, its key features, and how it's used in real-world applications.
+
+KEY_CONTENT:
+Definition: Python is a high-level, interpreted programming language that is easy to read and write.
+Key Facts:
+  - Easy to read and write due to its simple syntax.
+  - Uses indentation to define code blocks.
+  - Dynamically typed, meaning you don't need to declare variable types before using them.
+Example: Python is often used for web development, data analysis, and artificial intelligence.
+
+EQUATIONS: none
+
+VISUAL: Title "What is Python" + Definition Box + Key Points (Easy to read and write, Indentation-based syntax, Dynamic typing)
+
+---
+Scene 2: Python as a General-Purpose Language
+
+NARRATION: So, what makes Python a general-purpose language? Python can be used for a wide range of applications, from web development to data analysis. Its simplicity and flexibility make it an ideal choice for beginners and experienced programmers alike.
+
+KEY_CONTENT:
+Definition: Python is a general-purpose language that can be used for various applications, including web development, data analysis, and more.
+Key Facts:
+  - Used for web development with frameworks like Django and Flask.
+  - Used for data analysis with libraries like Pandas and NumPy.
+  - Used for artificial intelligence and machine learning with libraries like TensorFlow and Keras.
+Example: Python is used by many companies, including Google, Amazon, and Facebook.
+
+EQUATIONS: none
+
+VISUAL: Title "Python as a General-Purpose Language" + Definition Box + Key Points (Used for web development, Used for data analysis, Used for artificial intelligence)
+
+---
+Scene 3: Key Features of Python
+
+NARRATION: So, what makes Python so special? Let's take a closer look at its key features. Python is known for its easy-to-read syntax, indentation-based code blocks, and dynamic typing.
+
+KEY_CONTENT:
+Definition: Python's key features include easy-to-read syntax, indentation-based code blocks, and dynamic typing.
+Key Facts:
+  - Easy-to-read syntax makes it easy to understand and write code.
+  - Indentation-based code blocks make it easy to organize code.
+  - Dynamic typing means you don't need to declare variable types before using them.
+Example: Python's syntax is similar to natural language, making it easy to read and write.
+
+EQUATIONS: none
+
+VISUAL: Title "Key Features of Python" + Definition Box + Key Points (Easy-to-read syntax, Indentation-based code blocks, Dynamic typing)
+
+---
+Scene 4: Use Cases for Python
+
+NARRATION: So, how is Python used in real-world applications? Let's take a look at some examples. Python is used for web development, data analysis, artificial intelligence, and more.
+
+KEY_CONTENT:
+Definition: Python is used in various real-world applications, including web development, data analysis, artificial intelligence, and more.
+Key Facts:
+  - Used for web development with frameworks like Django and Flask.
+  - Used for data analysis with libraries like Pandas and NumPy.
+  - Used for artificial intelligence and machine learning with libraries like TensorFlow and Keras.
+Example: Python is used by many companies, including Google, Amazon, and Facebook.
+
+EQUATIONS: none
+
+VISUAL: Title "Use Cases for Python" + Definition Box + Key Points (Used for web development, Used for data analysis, Used for artificial intelligence)
+
+---
+Scene 5: Getting Started with Python
+
+NARRATION: So, you want to learn Python? Let's get started! First, you'll need to install Python and a code editor. Then, you'll need to learn the basics of Python syntax and data types.
+
+KEY_CONTENT:
+Definition: To get started with Python, you'll need to install Python and a code editor, and learn the basics of Python syntax and data types.
+Key Facts:
+  - Install Python and a code editor, such as PyCharm or Visual Studio Code.
+  - Learn the basics of Python syntax and data types, such as variables, loops, and functions.
+  - Write your first Python program to practice what you've learned.
+Example: Start with simple programs, such as calculators or quizzes, to practice your skills.
+
+EQUATIONS: none
+
+VISUAL: Title "Getting Started with Python" + Definition Box + Key Points (Install Python and a code editor, Learn the basics of Python syntax and data types, Write your first Python program)
+
+---
+Scene 6: Real-World Applications of Python
+
+NARRATION: So, what can you do with Python? Let's take a look at some real-world applications. Python is used for web development, data analysis, artificial intelligence, and more.
+
+KEY_CONTENT:
+Definition: Python is used in various real-world applications, including web development, data analysis, artificial intelligence, and more.
+Key Facts:
+  - Used for web development with frameworks like Django and Flask.
+  - Used for data analysis with libraries like Pandas and NumPy.
+  - Used for artificial intelligence and machine learning with libraries like TensorFlow and Keras.
+Example: Python is used by many companies, including Google, Amazon, and Facebook.
+
+EQUATIONS: none
+
+VISUAL: Title "Real-World Applications of Python" + Definition Box + Key Points (Used for web development, Used for data analysis, Used for artificial intelligence)
+
+---
+Scene 7: Key Takeaway
+
+NARRATION: So, what's the key takeaway from this video? Python is a high-level programming language that's easy to learn and fun to use. It's used for a wide range of applications, from web development to data analysis. With its simplicity and flexibility, Python is an ideal choice for beginners and experienced programmers alike.
+
+KEY_CONTENT:
+Definition: Python is a high-level programming language that's easy to learn and fun to use.
+Key Facts:
+  - Easy to read and write due to its simple syntax.
+  - Used for various applications, including web development, data analysis, and artificial intelligence.
+  - Ideal choice for beginners and experienced programmers alike.
+Example: Start with simple programs, such as calculators or quizzes, to practice your skills.
+
+EQUATIONS: none
+
+VISUAL: Title "Key Takeaway" + Definition Box + Key Points (Easy to learn and fun to use, Used for various applications, Ideal choice for beginners and experienced programmers alike)
+
+LLM OUTPUT:
+Here is the Manim code for the provided scene plan:
+
+```python
+from manim import *
+
+class VideoScene(Scene):
+    def construct(self):
+        # Scene 1: What is Python
+        self.add_sound("audio/scene_1.wav")
+        title = Text("What is Python", font_size=54, color="#7c3aed").to_edge(UP, buff=0.5)
+        definition_box = RoundedRectangle(width=13, height=2, color="#7c3aed").next_to(title, DOWN, buff=0.5)
+        definition = Text("Python is a high-level, interpreted programming language that is easy to read and write.", font_size=24).scale_to_fit_width(12).move_to(definition_box)
+        key_points = VGroup(
+            Text("• Easy to read and write due to its simple syntax.", font_size=22),
+            Text("• Uses indentation to define code blocks.", font_size=22),
+            Text("• Dynamically typed, meaning you don't need to declare variable types before using them.", font_size=22)
+        ).arrange(DOWN, aligned_edge=LEFT, buff=0.3)
+        key_points.next_to(definition_box, DOWN, buff=0.5)
+        
+        self.play(Write(title), run_time=1)
+        self.wait(0.5)
+        self.play(FadeIn(definition_box), Write(definition), run_time=1.5)
+        self.wait(1.5)  # Brief pause for definition
+        self.play(Write(key_points[0]), run_time=1)
+        self.wait(1)  # Brief pause for point 1
+        self.play(Write(key_points[1]), run_time=1)
+        self.wait(1)  # Brief pause for point 2
+        self.play(Write(key_points[2]), run_time=1)
+        self.wait(2)  # Final pause before transition
+        self.play(*[FadeOut(mob) for mob in self.mobjects], run_time=0.5)
+        
+        # Scene 2: Python as a General-Purpose Language
+        self.add_sound("audio/scene_2.wav")
+        title = Text("Python as a General-Purpose Language", font_size=54, color="#7c3aed").to_edge(UP, buff=0.5)
+        definition_box = RoundedRectangle(width=13, height=2, color="#7c3aed").next_to(title, DOWN, buff=0.5)
+        definition = Text("Python is a general-purpose language that can be used for various applications, including web development, data analysis, and more.", font_size=24).scale_to_fit_width(12).move_to(definition_box)
+        key_points = VGroup(
+            Text("• Used for web development with frameworks like Django and Flask.", font_size=22),
+            Text("• Used for data analysis with libraries like Pandas and NumPy.", font_size=22),
+            Text("• Used for artificial intelligence and machine learning with libraries like TensorFlow and Keras.", font_size=22)
+        ).arrange(DOWN, aligned_edge=LEFT, buff=0.3)
+        key_points.next_to(definition_box, DOWN, buff=0.5)
+        
+        self.play(Write(title), run_time=1)
+        self.wait(0.5)
+        self.play(FadeIn(definition_box), Write(definition), run_time=1.5)
+        self.wait(1.5)  # Brief pause for definition
+        self.play(Write(key_points[0]), run_time=1)
+        self.wait(1)  # Brief pause for point 1
+        self.play(Write(key_points[1]), run_time=1)
+        self.wait(1)  # Brief pause for point 2
+        self.play(Write(key_points[2]), run_time=1)
+        self.wait(2)  # Final pause before transition
+        self.play(*[FadeOut(mob) for mob in self.mobjects], run_time=0.5)
+        
+        # Scene 3: Key Features of Python
+        self.add_sound("audio/scene_3.wav")
+        title = Text("Key Features of Python", font_size=54, color="#7c3aed").to_edge(UP, buff=0.5)
+        definition_box = RoundedRectangle(width=13, height=2, color="#7c3aed").next_to(title, DOWN, buff=0.5)
+        definition = Text("Python's key features include easy-to-read syntax, indentation-based code blocks, and dynamic typing.", font_size=24).scale_to_fit_width(12).move_to(definition_box)
+        key_points = VGroup(
+            Text("• Easy-to-read syntax makes it easy to understand and write code.", font_size=22),
+            Text("• Indentation-based code blocks make it easy to organize code.", font_size=22),
+            Text("• Dynamic typing means you don't need to declare variable types before using them.", font_size=22)
+        ).arrange(DOWN, aligned_edge=LEFT, buff=0.3)
+        key_points.next_to(definition_box, DOWN, buff=0.5)
+        
+        self.play(Write(title), run_time=1)
+        self.wait(0.5)
+        self.play(FadeIn(definition_box), Write(definition), run_time=1.5)
+        self.wait(1.5)  # Brief pause for definition
+        self.play(Write(key_points[0]), run_time=1)
+        self.wait(1)  # Brief pause for point 1
+        self.play(Write(key_points[1]), run_time=1)
+        self.wait(1)  # Brief pause for point 2
+        self.play(Write(key_points[2]), run_time=1)
+        self.wait(2)  # Final pause before transition
+        self.play(*[FadeOut(mob) for mob in self.mobjects], run_time=0.5)
+        
+        # Scene 4: Use Cases for Python
+        self.add_sound("audio/scene_4.wav")
+        title = Text("Use Cases for Python", font_size=54, color="#7c3aed").to_edge(UP, buff=0.5)
+        definition_box = RoundedRectangle(width=13, height=2, color="#7c3aed").next_to(title, DOWN, buff=0.5)
+        definition = Text("Python is used in various real-world applications, including web development, data analysis, artificial intelligence, and more.", font_size=24).scale_to_fit_width(12).move_to(definition_box)
+        key_points = VGroup(
+            Text("• Used for web development with frameworks like Django and Flask.", font_size=22),
+            Text("• Used for data analysis with libraries like Pandas and NumPy.", font_size=22),
+            Text("• Used for artificial intelligence and machine learning with libraries like TensorFlow and Keras.", font_size=22)
+        ).arrange(DOWN, aligned_edge=LEFT, buff=0.3)
+        key_points.next_to(definition_box, DOWN, buff=0.5)
+        
+        self.play(Write(title), run_time=1)
+        self.wait(0.5)
+        self.play(FadeIn(definition_box), Write(definition), run_time=1.5)
+        self.wait(1.5)  # Brief pause for definition
+        self.play(Write(key_points[0]), run_time=1)
+        self.wait(1)  # Brief pause for point 1
+        self.play(Write(key_points[1]), run_time=1)
+        self.wait(1)  # Brief pause for point 2
+        self.play(Write(key_points[2]), run_time=1)
+        self.wait(2)  # Final pause before transition
+        self.play(*[FadeOut(mob) for mob in self.mobjects], run_time=0.5)
+        
+        # Scene 5: Getting Started with Python
+        self.add_sound("audio/scene_5.wav")
+        title = Text("Getting Started with Python", font_size=54, color="#7c3aed").to_edge(UP, buff=0.5)
+        definition_box = RoundedRectangle(width=13, height=2, color="#7c3aed").next_to(title, DOWN, buff=0.5)
+        definition = Text("To get started with Python, you'll need to install Python and a code editor, and learn the basics of Python syntax and data types.", font_size=24).scale_to_fit_width(12).move_to(definition_box)
+        key_points = VGroup(
+            Text("• Install Python and a code editor, such as PyCharm or Visual Studio Code.", font_size=22),
+            Text("• Learn the basics of Python syntax and data types, such as variables, loops, and functions.", font_size=22),
+            Text("• Write your first Python program to practice what you've learned.", font_size=22)
+        ).arrange(DOWN, aligned_edge=LEFT, buff=0.3)
+        key_points.next_to(definition_box, DOWN, buff=0.5)
+        
+        self.play(Write(title), run_time=1)
+        self.wait(0.5)
+        self.play(FadeIn(definition_box), Write(definition), run_time=1.5)
+        self.wait(1.5)  # Brief pause for definition
+        self.play(Write(key_points[0]), run_time=1)
+        self.wait(1)  # Brief pause for point 1
+        self.play(Write(key_points[1]), run_time=1)
+        self.wait(1)  # Brief pause for point 2
+        self.play(Write(key_points[2]), run_time=1)
+        self.wait(2)  # Final pause before transition
+        self.play(*[FadeOut(mob) for mob in self.mobjects], run_time=0.5)
+        
+        # Scene 6: Real-World Applications of Python
+        self.add_sound("audio/scene_6.wav")
+        title = Text("Real-World Applications of Python", font_size=54, color="#7c3aed").to_edge(UP, buff=0.5)
+        definition_box = RoundedRectangle(width=13, height=2, color="#7c3aed").next_to(title, DOWN, buff=0.5)
+        definition = Text("Python is used in various real-world applications, including web development, data analysis, artificial intelligence, and more.", font_size=24).scale_to_fit_width(12).move_to(definition_box)
+        key_points = VGroup(
+            Text("• Used for web development with frameworks like Django and Flask.", font_size=22),
+            Text("• Used for data analysis with libraries like Pandas and NumPy.", font_size=22),
+            Text("• Used for artificial intelligence and machine learning with libraries like TensorFlow and Keras.", font_size=22)
+        ).arrange(DOWN, aligned_edge=LEFT, buff=0.3)
+        key_points.next_to(definition_box, DOWN, buff=0.5)
+        
+        self.play(Write(title), run_time=1)
+        self.wait(0.5)
+        self.play(FadeIn(definition_box), Write(definition), run_time=1.5)
+        self.wait(1.5)  # Brief pause for definition
+        self.play(Write(key_points[0]), run_time=1)
+        self.wait(1)  # Brief pause for point 1
+        self.play(Write(key_points[1]), run_time=1)
+        self.wait(1)  # Brief pause for point 2
+        self.play(Write(key_points[2]), run_time=1)
+        self.wait(2)  # Final pause before transition
+        self.play(*[FadeOut(mob) for mob in self.mobjects], run_time=0.5)
+        
+        # Scene 7: Key Takeaway
+        self.add_sound("audio/scene_7.wav")
+        title = Text("Key Takeaway", font_size=54, color="#7c3aed").to_edge(UP, buff=0.5)
+        definition_box = RoundedRectangle(width=13, height=2, color="#7c3aed").next_to(title, DOWN, buff=0.5)
+        definition = Text("Python is a high-level programming language that's easy to learn and fun to use.", font_size=24).scale_to_fit_width(12).move_to(definition_box)
+        key_points = VGroup(
+            Text("• Easy to learn and fun to use.", font_size=22),
+            Text("• Used for various applications, including web development, data analysis, and artificial intelligence.", font_size=22),
+            Text("• Ideal choice for beginners and experienced programmers alike.", font_size=22)
+        ).arrange(DOWN, aligned_edge=LEFT, buff=0.3)
+        key_points.next_to(definition_box, DOWN, buff=0.5)
+        
+        self.play(Write(title), run_time=1)
+        self.wait(0.5)
+        self.play(FadeIn(definition_box), Write(definition), run_time=1.5)
+        self.wait(1.5)  # Brief pause for definition
+        self.play(Write(key_points[0]), run_time=1)
+        self.wait(1)  # Brief pause for point 1
+        self.play(Write(key_points[1]), run_time=1)
+        self.wait(1)  # Brief pause for point 2
+        self.play(Write(key_points[2]), run_time=1)
+        self.wait(2)  # Final pause before transition
+        self.play(*[FadeOut(mob) for mob in self.mobjects], run_time=0.5)
+```
+
+This code generates the Manim animation for the provided scene plan. Each scene starts with a sound effect, followed by the title, definition box, and key points. The animation ends with a fade-out of all the objects on the screen.
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2026-01-04 15:58:47
+FUNCTION: call_llm
+================================================================================
+
+SYSTEM PROMPT (first 200 chars):
+
+You are an expert educational video content strategist with 10+ years experience designing curricula for visual learners.
+
+**Your expertise**: Breaking complex topics into digestible 3-minute animate...
+
+USER INPUT:
+shivaji maharaj
+
+LLM OUTPUT:
+```json
+{
+  "topic": "Introduction to Shivaji Maharaj",
+  "audience": "General audience with some knowledge of Indian history",
+  "intent": "Understand the life and significance of Shivaji Maharaj",
+  "outline": {
+    "Early Life": {
+      "description": "Shivaji's birth, family, and upbringing",
+      "subtopics": ["Birth and family background", "Influence of his mother Jijabai", "Early education and training"]
+    },
+    "Rise to Power": {
+      "description": "Shivaji's conquests and establishment of the Maratha Empire",
+      "subtopics": ["Initial successes and alliances", "Conquest of territories from Mughals and Bijapur", "Establishment of the Maratha Empire"]
+    },
+    "Military Strategies and Tactics": {
+      "description": "Shivaji's innovative military approaches",
+      "subtopics": ["Guerrilla warfare and hit-and-run tactics", "Use of cavalry and infantry", "Innovative use of fortifications"]
+    },
+    "Legacy and Impact": {
+      "description": "Shivaji's lasting influence on Indian history and culture",
+      "subtopics": ["Unification of India and resistance to Mughal rule", "Promotion of Hinduism and Marathi culture", "Inspiration to future Indian leaders"]
+    }
+  }
+}
+```
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2026-01-04 15:58:49
+FUNCTION: call_llm
+================================================================================
+
+SYSTEM PROMPT (first 200 chars):
+
+You are a Manim animation scene planner. Convert the educational outline into scene-by-scene descriptions.
+
+**Your role**: Bridge between content outline and Manim code generation include diagrams if...
+
+USER INPUT:
+{
+  "topic": "Introduction to Shivaji Maharaj",
+  "audience": "General audience with some knowledge of Indian history",
+  "intent": "Understand the life and significance of Shivaji Maharaj",
+  "outline": {
+    "Early Life": {
+      "description": "Shivaji's birth, family, and upbringing",
+      "subtopics": [
+        "Birth and family background",
+        "Influence of his mother Jijabai",
+        "Early education and training"
+      ]
+    },
+    "Rise to Power": {
+      "description": "Shivaji's conquests and establishment of the Maratha Empire",
+      "subtopics": [
+        "Initial successes and alliances",
+        "Conquest of territories from Mughals and Bijapur",
+        "Establishment of the Maratha Empire"
+      ]
+    },
+    "Military Strategies and Tactics": {
+      "description": "Shivaji's innovative military approaches",
+      "subtopics": [
+        "Guerrilla warfare and hit-and-run tactics",
+        "Use of cavalry and infantry",
+        "Innovative use of fortifications"
+      ]
+    },
+    "Legacy and Impact": {
+      "description": "Shivaji's lasting influence on Indian history and culture",
+      "subtopics": [
+        "Unification of India and resistance to Mughal rule",
+        "Promotion of Hinduism and Marathi culture",
+        "Inspiration to future Indian leaders"
+      ]
+    }
+  }
+}
+
+LLM OUTPUT:
+Here are the scene-by-scene descriptions based on the provided outline:
+
+---
+Scene 1: Who was Shivaji Maharaj
+
+NARRATION: Shivaji Maharaj was a 17th-century Indian king and warrior who played a crucial role in Indian history. Born in 1630, he was the son of Shahaji Bhonsle, a Maratha general, and Jijabai, a devout Hindu woman. Shivaji's early life was shaped by his mother's influence and his education in martial arts and politics.
+
+KEY_CONTENT:
+Definition: Shivaji Maharaj was a Maratha king who united India and resisted Mughal rule.
+Key Facts:
+  - Born in 1630 in Shivneri Fort, Maharashtra.
+  - Son of Shahaji Bhonsle and Jijabai, a devout Hindu woman.
+  - Influenced by his mother's strong character and education in martial arts and politics.
+Example: Shivaji's early life was marked by his mother's guidance and his own determination to become a great leader.
+
+EQUATIONS: none
+
+VISUAL: Title + Definition Box + Key Points. A simple diagram showing Shivaji's family background and early life.
+
+---
+Scene 2: Rise to Power
+
+NARRATION: Shivaji's rise to power began with his initial successes and alliances. He formed strategic partnerships with other Maratha leaders and expanded his territory through conquests. His military strategies and tactics were innovative and effective, allowing him to establish the Maratha Empire.
+
+KEY_CONTENT:
+Definition: Shivaji's rise to power was marked by his initial successes and alliances.
+Key Facts:
+  - Formed alliances with other Maratha leaders to expand his territory.
+  - Conquered territories from Mughals and Bijapur through innovative military strategies.
+  - Established the Maratha Empire, which became a major power in India.
+Example: Shivaji's ability to form alliances and expand his territory quickly made him a formidable leader.
+
+EQUATIONS: none
+
+VISUAL: Title + Definition Box + Key Points. A simple diagram showing Shivaji's conquests and alliances.
+
+---
+Scene 3: Military Strategies and Tactics
+
+NARRATION: Shivaji was a skilled military leader who developed innovative strategies and tactics. He used guerrilla warfare and hit-and-run tactics to outmaneuver his enemies. He also made effective use of cavalry and infantry, and developed innovative fortifications to protect his territories.
+
+KEY_CONTENT:
+Definition: Shivaji's military strategies and tactics were innovative and effective.
+Key Facts:
+  - Used guerrilla warfare and hit-and-run tactics to outmaneuver his enemies.
+  - Made effective use of cavalry and infantry in his battles.
+  - Developed innovative fortifications to protect his territories.
+Example: Shivaji's military strategies and tactics allowed him to defeat larger and more powerful armies.
+
+EQUATIONS: none
+
+VISUAL: Title + Definition Box + Key Points. A simple diagram showing Shivaji's military strategies and tactics.
+
+---
+Scene 4: Legacy and Impact
+
+NARRATION: Shivaji's legacy and impact on Indian history and culture are significant. He unified India and resisted Mughal rule, promoting Hinduism and Marathi culture. He also inspired future Indian leaders, including the great Indian emperor, Chhatrapati Sambhaji.
+
+KEY_CONTENT:
+Definition: Shivaji's legacy and impact on Indian history and culture are significant.
+Key Facts:
+  - Unified India and resisted Mughal rule.
+  - Promoted Hinduism and Marathi culture.
+  - Inspired future Indian leaders, including Chhatrapati Sambhaji.
+Example: Shivaji's legacy continues to inspire Indians today, and his impact on Indian history and culture is still felt.
+
+EQUATIONS: none
+
+VISUAL: Title + Definition Box + Key Points. A simple diagram showing Shivaji's legacy and impact.
+
+---
+Scene 5: Real World Applications - Shivaji's Influence on Indian Nationalism
+
+NARRATION: Shivaji's legacy continues to inspire Indian nationalism today. His resistance to Mughal rule and his promotion of Hinduism and Marathi culture have made him a symbol of Indian pride and identity. His influence can be seen in the Indian national movement, which sought to free India from British rule.
+
+KEY_CONTENT:
+Definition: Shivaji's legacy continues to inspire Indian nationalism today.
+Key Facts:
+  - Shivaji's resistance to Mughal rule inspired the Indian national movement.
+  - His promotion of Hinduism and Marathi culture continues to shape Indian identity.
+  - Shivaji's legacy is still celebrated in India today.
+Example: Shivaji's influence on Indian nationalism is a testament to his enduring legacy.
+
+EQUATIONS: none
+
+VISUAL: Title + Definition Box + Key Points. A simple diagram showing Shivaji's influence on Indian nationalism.
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2026-01-04 15:59:05
+FUNCTION: call_llm_text
+================================================================================
+
+SYSTEM PROMPT (first 200 chars):
+
+You are a Manim code generator. Convert scene descriptions into working Python code.
+
+**Success Definition**: Generate code that renders a clean educational video with readable text.
+
+## EXACT TEMPLA...
+
+USER INPUT:
+Scene Plan:
+Here are the scene-by-scene descriptions based on the provided outline:
+
+---
+Scene 1: Who was Shivaji Maharaj
+
+NARRATION: Shivaji Maharaj was a 17th-century Indian king and warrior who played a crucial role in Indian history. Born in 1630, he was the son of Shahaji Bhonsle, a Maratha general, and Jijabai, a devout Hindu woman. Shivaji's early life was shaped by his mother's influence and his education in martial arts and politics.
+
+KEY_CONTENT:
+Definition: Shivaji Maharaj was a Maratha king who united India and resisted Mughal rule.
+Key Facts:
+  - Born in 1630 in Shivneri Fort, Maharashtra.
+  - Son of Shahaji Bhonsle and Jijabai, a devout Hindu woman.
+  - Influenced by his mother's strong character and education in martial arts and politics.
+Example: Shivaji's early life was marked by his mother's guidance and his own determination to become a great leader.
+
+EQUATIONS: none
+
+VISUAL: Title + Definition Box + Key Points. A simple diagram showing Shivaji's family background and early life.
+
+---
+Scene 2: Rise to Power
+
+NARRATION: Shivaji's rise to power began with his initial successes and alliances. He formed strategic partnerships with other Maratha leaders and expanded his territory through conquests. His military strategies and tactics were innovative and effective, allowing him to establish the Maratha Empire.
+
+KEY_CONTENT:
+Definition: Shivaji's rise to power was marked by his initial successes and alliances.
+Key Facts:
+  - Formed alliances with other Maratha leaders to expand his territory.
+  - Conquered territories from Mughals and Bijapur through innovative military strategies.
+  - Established the Maratha Empire, which became a major power in India.
+Example: Shivaji's ability to form alliances and expand his territory quickly made him a formidable leader.
+
+EQUATIONS: none
+
+VISUAL: Title + Definition Box + Key Points. A simple diagram showing Shivaji's conquests and alliances.
+
+---
+Scene 3: Military Strategies and Tactics
+
+NARRATION: Shivaji was a skilled military leader who developed innovative strategies and tactics. He used guerrilla warfare and hit-and-run tactics to outmaneuver his enemies. He also made effective use of cavalry and infantry, and developed innovative fortifications to protect his territories.
+
+KEY_CONTENT:
+Definition: Shivaji's military strategies and tactics were innovative and effective.
+Key Facts:
+  - Used guerrilla warfare and hit-and-run tactics to outmaneuver his enemies.
+  - Made effective use of cavalry and infantry in his battles.
+  - Developed innovative fortifications to protect his territories.
+Example: Shivaji's military strategies and tactics allowed him to defeat larger and more powerful armies.
+
+EQUATIONS: none
+
+VISUAL: Title + Definition Box + Key Points. A simple diagram showing Shivaji's military strategies and tactics.
+
+---
+Scene 4: Legacy and Impact
+
+NARRATION: Shivaji's legacy and impact on Indian history and culture are significant. He unified India and resisted Mughal rule, promoting Hinduism and Marathi culture. He also inspired future Indian leaders, including the great Indian emperor, Chhatrapati Sambhaji.
+
+KEY_CONTENT:
+Definition: Shivaji's legacy and impact on Indian history and culture are significant.
+Key Facts:
+  - Unified India and resisted Mughal rule.
+  - Promoted Hinduism and Marathi culture.
+  - Inspired future Indian leaders, including Chhatrapati Sambhaji.
+Example: Shivaji's legacy continues to inspire Indians today, and his impact on Indian history and culture is still felt.
+
+EQUATIONS: none
+
+VISUAL: Title + Definition Box + Key Points. A simple diagram showing Shivaji's legacy and impact.
+
+---
+Scene 5: Real World Applications - Shivaji's Influence on Indian Nationalism
+
+NARRATION: Shivaji's legacy continues to inspire Indian nationalism today. His resistance to Mughal rule and his promotion of Hinduism and Marathi culture have made him a symbol of Indian pride and identity. His influence can be seen in the Indian national movement, which sought to free India from British rule.
+
+KEY_CONTENT:
+Definition: Shivaji's legacy continues to inspire Indian nationalism today.
+Key Facts:
+  - Shivaji's resistance to Mughal rule inspired the Indian national movement.
+  - His promotion of Hinduism and Marathi culture continues to shape Indian identity.
+  - Shivaji's legacy is still celebrated in India today.
+Example: Shivaji's influence on Indian nationalism is a testament to his enduring legacy.
+
+EQUATIONS: none
+
+VISUAL: Title + Definition Box + Key Points. A simple diagram showing Shivaji's influence on Indian nationalism.
+
+LLM OUTPUT:
+Here is the Manim code for the 5-scene video:
+
+```python
+from manim import *
+
+class ShivajiMaharaj(Scene):
+    def construct(self):
+        # Scene 1: Who was Shivaji Maharaj
+        self.add_sound("audio/scene_1.wav")
+        
+        title = Text("Who was Shivaji Maharaj?", font_size=54, color="#7c3aed").to_edge(UP, buff=0.5)
+        definition_box = RoundedRectangle(width=13, height=2, color="#7c3aed").next_to(title, DOWN, buff=0.5)
+        definition = Text("Shivaji Maharaj was a Maratha king who united India and resisted Mughal rule.", font_size=24).scale_to_fit_width(12).move_to(definition_box)
+        key_points = VGroup(
+            Text("• Born in 1630 in Shivneri Fort, Maharashtra.", font_size=22),
+            Text("• Son of Shahaji Bhonsle and Jijabai, a devout Hindu woman.", font_size=22),
+            Text("• Influenced by his mother's strong character and education in martial arts and politics.", font_size=22)
+        ).arrange(DOWN, aligned_edge=LEFT, buff=0.3)
+        key_points.next_to(definition_box, DOWN, buff=0.5)
+        
+        self.play(Write(title), run_time=1)
+        self.wait(0.5)
+        self.play(FadeIn(definition_box), Write(definition), run_time=1.5)
+        self.wait(1.5)  
+        self.play(Write(key_points[0]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[1]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[2]), run_time=1)
+        self.wait(2)  
+        self.play(*[FadeOut(mob) for mob in self.mobjects], run_time=0.5)
+        
+        # Scene 2: Rise to Power
+        self.add_sound("audio/scene_2.wav")
+        
+        title = Text("Rise to Power", font_size=54, color="#7c3aed").to_edge(UP, buff=0.5)
+        definition_box = RoundedRectangle(width=13, height=2, color="#7c3aed").next_to(title, DOWN, buff=0.5)
+        definition = Text("Shivaji's rise to power was marked by his initial successes and alliances.", font_size=24).scale_to_fit_width(12).move_to(definition_box)
+        key_points = VGroup(
+            Text("• Formed alliances with other Maratha leaders to expand his territory.", font_size=22),
+            Text("• Conquered territories from Mughals and Bijapur through innovative military strategies.", font_size=22),
+            Text("• Established the Maratha Empire, which became a major power in India.", font_size=22)
+        ).arrange(DOWN, aligned_edge=LEFT, buff=0.3)
+        key_points.next_to(definition_box, DOWN, buff=0.5)
+        
+        self.play(Write(title), run_time=1)
+        self.wait(0.5)
+        self.play(FadeIn(definition_box), Write(definition), run_time=1.5)
+        self.wait(1.5)  
+        self.play(Write(key_points[0]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[1]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[2]), run_time=1)
+        self.wait(2)  
+        self.play(*[FadeOut(mob) for mob in self.mobjects], run_time=0.5)
+        
+        # Scene 3: Military Strategies and Tactics
+        self.add_sound("audio/scene_3.wav")
+        
+        title = Text("Military Strategies and Tactics", font_size=54, color="#7c3aed").to_edge(UP, buff=0.5)
+        definition_box = RoundedRectangle(width=13, height=2, color="#7c3aed").next_to(title, DOWN, buff=0.5)
+        definition = Text("Shivaji's military strategies and tactics were innovative and effective.", font_size=24).scale_to_fit_width(12).move_to(definition_box)
+        key_points = VGroup(
+            Text("• Used guerrilla warfare and hit-and-run tactics to outmaneuver his enemies.", font_size=22),
+            Text("• Made effective use of cavalry and infantry in his battles.", font_size=22),
+            Text("• Developed innovative fortifications to protect his territories.", font_size=22)
+        ).arrange(DOWN, aligned_edge=LEFT, buff=0.3)
+        key_points.next_to(definition_box, DOWN, buff=0.5)
+        
+        self.play(Write(title), run_time=1)
+        self.wait(0.5)
+        self.play(FadeIn(definition_box), Write(definition), run_time=1.5)
+        self.wait(1.5)  
+        self.play(Write(key_points[0]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[1]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[2]), run_time=1)
+        self.wait(2)  
+        self.play(*[FadeOut(mob) for mob in self.mobjects], run_time=0.5)
+        
+        # Scene 4: Legacy and Impact
+        self.add_sound("audio/scene_4.wav")
+        
+        title = Text("Legacy and Impact", font_size=54, color="#7c3aed").to_edge(UP, buff=0.5)
+        definition_box = RoundedRectangle(width=13, height=2, color="#7c3aed").next_to(title, DOWN, buff=0.5)
+        definition = Text("Shivaji's legacy and impact on Indian history and culture are significant.", font_size=24).scale_to_fit_width(12).move_to(definition_box)
+        key_points = VGroup(
+            Text("• Unified India and resisted Mughal rule.", font_size=22),
+            Text("• Promoted Hinduism and Marathi culture.", font_size=22),
+            Text("• Inspired future Indian leaders, including Chhatrapati Sambhaji.", font_size=22)
+        ).arrange(DOWN, aligned_edge=LEFT, buff=0.3)
+        key_points.next_to(definition_box, DOWN, buff=0.5)
+        
+        self.play(Write(title), run_time=1)
+        self.wait(0.5)
+        self.play(FadeIn(definition_box), Write(definition), run_time=1.5)
+        self.wait(1.5)  
+        self.play(Write(key_points[0]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[1]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[2]), run_time=1)
+        self.wait(2)  
+        self.play(*[FadeOut(mob) for mob in self.mobjects], run_time=0.5)
+        
+        # Scene 5: Real World Applications - Shivaji's Influence on Indian Nationalism
+        self.add_sound("audio/scene_5.wav")
+        
+        title = Text("Real World Applications - Shivaji's Influence on Indian Nationalism", font_size=54, color="#7c3aed").to_edge(UP, buff=0.5)
+        definition_box = RoundedRectangle(width=13, height=2, color="#7c3aed").next_to(title, DOWN, buff=0.5)
+        definition = Text("Shivaji's legacy continues to inspire Indian nationalism today.", font_size=24).scale_to_fit_width(12).move_to(definition_box)
+        key_points = VGroup(
+            Text("• Shivaji's resistance to Mughal rule inspired the Indian national movement.", font_size=22),
+            Text("• His promotion of Hinduism and Marathi culture continues to shape Indian identity.", font_size=22),
+            Text("• Shivaji's legacy is still celebrated in India today.", font_size=22)
+        ).arrange(DOWN, aligned_edge=LEFT, buff=0.3)
+        key_points.next_to(definition_box, DOWN, buff=0.5)
+        
+        self.play(Write(title), run_time=1)
+        self.wait(0.5)
+        self.play(FadeIn(definition_box), Write(definition), run_time=1.5)
+        self.wait(1.5)  
+        self.play(Write(key_points[0]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[1]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[2]), run_time=1)
+        self.wait(2)  
+        self.play(*[FadeOut(mob) for mob in self.mobjects], run_time=0.5)
+```
+
+================================================================================
+

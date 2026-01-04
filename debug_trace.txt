@@ -3510,3 +3510,588 @@ MANIM SCENE PLAN============================================================
 ============================================================
 GENERATED MANIM CODE============================================================File: generated_video.pyLines: 147Size: 8232 characters
 To render:  manim -pql --media_dir ./medias -o video generated_video.py============================================================
+
+==================================================
+NEW RUN: what is python
+==================================================
+[UserInputNode] User query: what is python[InitialLLMNode] Draft generated via LLM[ScenePlannerNode] Scene plan generated via LLM[ScenePlannerNode] Parsed 7 narration blocks
+======================================================================🎙️  VOICE-OVER GENERATION======================================================================Generating 7 audio files using Resemble AI TTS...
+🔄 Scene 1: Narration changed, regenerating audio...   Text: "Welcome to this introduction to Python, a high-level programming language that's..."[TTS] Generating audio for: audio\scene_1.wav[TTS] Using Google TTS (gTTS)...[TTS] Success! Saved to audio\scene_1.wav   ✓ Saved to: audio\scene_1.wav
+🔄 Scene 2: Narration changed, regenerating audio...   Text: "So, what makes Python a general-purpose language? Python can be used for a wide ..."[TTS] Generating audio for: audio\scene_2.wav[TTS] Using Google TTS (gTTS)...[TTS] Success! Saved to audio\scene_2.wav   ✓ Saved to: audio\scene_2.wav
+🔄 Scene 3: Narration changed, regenerating audio...   Text: "So, what makes Python so special? Let's take a closer look at its key features. ..."[TTS] Generating audio for: audio\scene_3.wav[TTS] Using Google TTS (gTTS)...[TTS] Success! Saved to audio\scene_3.wav   ✓ Saved to: audio\scene_3.wav
+🔄 Scene 4: Narration changed, regenerating audio...   Text: "So, how is Python used in real-world applications? Let's take a look at some exa..."[TTS] Generating audio for: audio\scene_4.wav[TTS] Using Google TTS (gTTS)...[TTS] Success! Saved to audio\scene_4.wav   ✓ Saved to: audio\scene_4.wav
+🔄 Scene 5: Narration changed, regenerating audio...   Text: "So, you want to learn Python? Let's get started! First, you'll need to install P..."[TTS] Generating audio for: audio\scene_5.wav[TTS] Using Google TTS (gTTS)...[TTS] Success! Saved to audio\scene_5.wav   ✓ Saved to: audio\scene_5.wav
+🔄 Scene 6: Narration changed, regenerating audio...   Text: "So, what can you do with Python? Let's take a look at some real-world applicatio..."[TTS] Generating audio for: audio\scene_6.wav[TTS] Using Google TTS (gTTS)...[TTS] Success! Saved to audio\scene_6.wav   ✓ Saved to: audio\scene_6.wav
+🔄 Scene 7: Narration changed, regenerating audio...   Text: "So, what's the key takeaway from this video? Python is a high-level programming ..."[TTS] Generating audio for: audio\scene_7.wav[TTS] Using Google TTS (gTTS)...[TTS] Success! Saved to audio\scene_7.wav   ✓ Saved to: audio\scene_7.wav
+======================================================================Voice-over generation complete: 7/7 files generated======================================================================
+
+======================================================================📋 SCENE PLAN REVIEW======================================================================Here are the scene-by-scene descriptions for the Manim animation:
+
+---
+Scene 1: What is Python
+
+NARRATION: Welcome to this introduction to Python, a high-level programming language that's easy to learn and fun to use. Python is a general-purpose language, meaning it can be used for a wide range of applications, from web development to data analysis. In this video, we'll explore what Python is, its key features, and how it's used in real-world applications.
+
+KEY_CONTENT:
+Definition: Python is a high-level, interpreted programming language that is easy to read and write.
+Key Facts:
+  - Easy to read and write due to its simple syntax.
+  - Uses indentation to define code blocks.
+  - Dynamically typed, meaning you don't need to declare variable types before using them.
+Example: Python is often used for web development, data analysis, and artificial intelligence.
+
+EQUATIONS: none
+
+VISUAL: Title "What is Python" + Definition Box + Key Points (Easy to read and write, Indentation-based syntax, Dynamic typing)
+
+---
+Scene 2: Python as a General-Purpose Language
+
+NARRATION: So, what makes Python a general-purpose language? Python can be used for a wide range of applications, from web development to data analysis. Its simplicity and flexibility make it an ideal choice for beginners and experienced programmers alike.
+
+KEY_CONTENT:
+Definition: Python is a general-purpose language that can be used for various applications, including web development, data analysis, and more.
+Key Facts:
+  - Used for web development with frameworks like Django and Flask.
+  - Used for data analysis with libraries like Pandas and NumPy.
+  - Used for artificial intelligence and machine learning with libraries like TensorFlow and Keras.
+Example: Python is used by many companies, including Google, Amazon, and Facebook.
+
+EQUATIONS: none
+
+VISUAL: Title "Python as a General-Purpose Language" + Definition Box + Key Points (Used for web development, Used for data analysis, Used for artificial intelligence)
+
+---
+Scene 3: Key Features of Python
+
+NARRATION: So, what makes Python so special? Let's take a closer look at its key features. Python is known for its easy-to-read syntax, indentation-based code blocks, and dynamic typing.
+
+KEY_CONTENT:
+Definition: Python's key features include easy-to-read syntax, indentation-based code blocks, and dynamic typing.
+Key Facts:
+  - Easy-to-read syntax makes it easy to understand and write code.
+  - Indentation-based code blocks make it easy to organize code.
+  - Dynamic typing means you don't need to declare variable types before using them.
+Example: Python's syntax is similar to natural language, making it easy to read and write.
+
+EQUATIONS: none
+
+VISUAL: Title "Key Features of Python" + Definition Box + Key Points (Easy-to-read syntax, Indentation-based code blocks, Dynamic typing)
+
+---
+Scene 4: Use Cases for Python
+
+NARRATION: So, how is Python used in real-world applications? Let's take a look at some examples. Python is used for web development, data analysis, artificial intelligence, and more.
+
+KEY_CONTENT:
+Definition: Python is used in various real-world applications, including web development, data analysis, artificial intelligence, and more.
+Key Facts:
+  - Used for web development with frameworks like Django and Flask.
+  - Used for data analysis with libraries like Pandas and NumPy.
+  - Used for artificial intelligence and machine learning with libraries like TensorFlow and Keras.
+Example: Python is used by many companies, including Google, Amazon, and Facebook.
+
+EQUATIONS: none
+
+VISUAL: Title "Use Cases for Python" + Definition Box + Key Points (Used for web development, Used for data analysis, Used for artificial intelligence)
+
+---
+Scene 5: Getting Started with Python
+
+NARRATION: So, you want to learn Python? Let's get started! First, you'll need to install Python and a code editor. Then, you'll need to learn the basics of Python syntax and data types.
+
+KEY_CONTENT:
+Definition: To get started with Python, you'll need to install Python and a code editor, and learn the basics of Python syntax and data types.
+Key Facts:
+  - Install Python and a code editor, such as PyCharm or Visual Studio Code.
+  - Learn the basics of Python syntax and data types, such as variables, loops, and functions.
+  - Write your first Python program to practice what you've learned.
+Example: Start with simple programs, such as calculators or quizzes, to practice your skills.
+
+EQUATIONS: none
+
+VISUAL: Title "Getting Started with Python" + Definition Box + Key Points (Install Python and a code editor, Learn the basics of Python syntax and data types, Write your first Python program)
+
+---
+Scene 6: Real-World Applications of Python
+
+NARRATION: So, what can you do with Python? Let's take a look at some real-world applications. Python is used for web development, data analysis, artificial intelligence, and more.
+
+KEY_CONTENT:
+Definition: Python is used in various real-world applications, including web development, data analysis, artificial intelligence, and more.
+Key Facts:
+  - Used for web development with frameworks like Django and Flask.
+  - Used for data analysis with libraries like Pandas and NumPy.
+  - Used for artificial intelligence and machine learning with libraries like TensorFlow and Keras.
+Example: Python is used by many companies, including Google, Amazon, and Facebook.
+
+EQUATIONS: none
+
+VISUAL: Title "Real-World Applications of Python" + Definition Box + Key Points (Used for web development, Used for data analysis, Used for artificial intelligence)
+
+---
+Scene 7: Key Takeaway
+
+NARRATION: So, what's the key takeaway from this video? Python is a high-level programming language that's easy to learn and fun to use. It's used for a wide range of applications, from web development to data analysis. With its simplicity and flexibility, Python is an ideal choice for beginners and experienced programmers alike.
+
+KEY_CONTENT:
+Definition: Python is a high-level programming language that's easy to learn and fun to use.
+Key Facts:
+  - Easy to read and write due to its simple syntax.
+  - Used for various applications, including web development, data analysis, and artificial intelligence.
+  - Ideal choice for beginners and experienced programmers alike.
+Example: Start with simple programs, such as calculators or quizzes, to practice your skills.
+
+EQUATIONS: none
+
+VISUAL: Title "Key Takeaway" + Definition Box + Key Points (Easy to learn and fun to use, Used for various applications, Ideal choice for beginners and experienced programmers alike)
+======================================================================
+⚡ [ReviewNode] Auto-approving plan (Web Mode)
+✅ [ReviewNode] Plan approved by user[ManimCoderNode] Step 1: Generating Manim code via LLM...[ManimCoderNode] Initial code: 171 lines[ManimCoderNode] Step 2: Validating and fixing code via LLM...[ManimCoderNode] Syntax check passed on attempt 1[ManimCoderNode] Validated code: 171 lines[ManimCoderNode] Step 3: Applying regex cleanup...[ManimCoderNode] Step 4: Syncing audio with video timing...[AudioSync] audio\scene_1.wav: 27.2s[AudioSync] audio\scene_2.wav: 19.4s[AudioSync] audio\scene_3.wav: 14.4s[AudioSync] audio\scene_4.wav: 14.8s[AudioSync] audio\scene_5.wav: 14.8s[AudioSync] audio\scene_6.wav: 14.0s[AudioSync] audio\scene_7.wav: 23.9s[AudioSync] Scene 1: +15.7s wait[AudioSync] Scene 2: +7.9s wait[AudioSync] Scene 3: +2.9s wait[AudioSync] Scene 4: +3.3s wait[AudioSync] Scene 5: +3.3s wait[AudioSync] Scene 6: +2.5s wait[AudioSync] Scene 7: +12.4s wait
+======================================================================FINAL MANIM CODE======================================================================from manim import *
+
+class VideoScene(Scene):
+    def construct(self):
+        # Scene 1: What is Python
+        self.add_sound("audio/scene_1.wav")
+        title = Text("What is Python", font_size=54, color="#7c3aed").scale_to_fit_width(13).to_edge(UP, buff=0.5)
+        definition_box = RoundedRectangle(width=13, height=2, color="#7c3aed").next_to(title, DOWN, buff=0.5)
+        definition = Text("Python is a high-level, interpreted programming language that is easy to read and write.", font_size=24).scale_to_fit_width(12).move_to(definition_box)
+        key_points = VGroup(
+            Text("• Easy to read and write due to its simple syntax.", font_size=18),
+            Text("• Uses indentation to define code blocks.", font_size=18),
+            Text("• Dynamically typed, meaning you don't need to declare variable types before using them.", font_size=18)
+        ).arrange(DOWN, aligned_edge=LEFT, buff=0.3)
+        key_points.next_to(definition_box, DOWN, buff=0.5)
+        
+        self.play(Write(title), run_time=1)
+        self.wait(0.5)
+        self.play(FadeIn(definition_box), Write(definition), run_time=1.5)
+        self.wait(1.5)  # Brief pause for definition
+        self.play(Write(key_points[0]), run_time=1)
+        self.wait(1)  # Brief pause for point 1
+        self.play(Write(key_points[1]), run_time=1)
+        self.wait(1)  # Brief pause for point 2
+        self.play(Write(key_points[2]), run_time=1)
+        self.wait(2)  # Final pause before transition
+        self.wait(15.7)  # Sync: audio=27.2s
+        self.play(*[FadeOut(mob) for mob in self.mobjects], run_time=0.5)
+        
+        # Scene 2: Python as a General-Purpose Language
+        self.add_sound("audio/scene_2.wav")
+        title = Text("Python as a General-Purpose Language", font_size=54, color="#7c3aed").scale_to_fit_width(13).to_edge(UP, buff=0.5)
+        definition_box = RoundedRectangle(width=13, height=2, color="#7c3aed").next_to(title, DOWN, buff=0.5)
+        definition = Text("Python is a general-purpose language that can be used for various applications, including web development, data analysis, and more.", font_size=24).scale_to_fit_width(12).move_to(definition_box)
+        key_points = VGroup(
+            Text("• Used for web development with frameworks like Django and Flask.", font_size=18),
+            Text("• Used for data analysis with libraries like Pandas and NumPy.", font_size=18),
+            Text("• Used for artificial intelligence and machine learning with libraries like TensorFlow and Keras.", font_size=18)
+        ).arrange(DOWN, aligned_edge=LEFT, buff=0.3)
+        key_points.next_to(definition_box, DOWN, buff=0.5)
+        
+        self.play(Write(title), run_time=1)
+        self.wait(0.5)
+        self.play(FadeIn(definition_box), Write(definition), run_time=1.5)
+        self.wait(1.5)  # Brief pause for definition
+        self.play(Write(key_points[0]), run_time=1)
+        self.wait(1)  # Brief pause for point 1
+        self.play(Write(key_points[1]), run_time=1)
+        self.wait(1)  # Brief pause for point 2
+        self.play(Write(key_points[2]), run_time=1)
+        self.wait(2)  # Final pause before transition
+        self.wait(7.9)  # Sync: audio=19.4s
+        self.play(*[FadeOut(mob) for mob in self.mobjects], run_time=0.5)
+        
+        # Scene 3: Key Features of Python
+        self.add_sound("audio/scene_3.wav")
+        title = Text("Key Features of Python", font_size=54, color="#7c3aed").scale_to_fit_width(13).to_edge(UP, buff=0.5)
+        definition_box = RoundedRectangle(width=13, height=2, color="#7c3aed").next_to(title, DOWN, buff=0.5)
+        definition = Text("Python's key features include easy-to-read syntax, indentation-based code blocks, and dynamic typing.", font_size=24).scale_to_fit_width(12).move_to(definition_box)
+        key_points = VGroup(
+            Text("• Easy-to-read syntax makes it easy to understand and write code.", font_size=18),
+            Text("• Indentation-based code blocks make it easy to organize code.", font_size=18),
+            Text("• Dynamic typing means you don't need to declare variable types before using them.", font_size=18)
+        ).arrange(DOWN, aligned_edge=LEFT, buff=0.3)
+        key_points.next_to(definition_box, DOWN, buff=0.5)
+        
+        self.play(Write(title), run_time=1)
+        self.wait(0.5)
+        self.play(FadeIn(definition_box), Write(definition), run_time=1.5)
+        self.wait(1.5)  # Brief pause for definition
+        self.play(Write(key_points[0]), run_time=1)
+        self.wait(1)  # Brief pause for point 1
+        self.play(Write(key_points[1]), run_time=1)
+        self.wait(1)  # Brief pause for point 2
+        self.play(Write(key_points[2]), run_time=1)
+        self.wait(2)  # Final pause before transition
+        self.wait(2.9)  # Sync: audio=14.4s
+        self.play(*[FadeOut(mob) for mob in self.mobjects], run_time=0.5)
+        
+        # Scene 4: Use Cases for Python
+        self.add_sound("audio/scene_4.wav")
+        title = Text("Use Cases for Python", font_size=54, color="#7c3aed").scale_to_fit_width(13).to_edge(UP, buff=0.5)
+        definition_box = RoundedRectangle(width=13, height=2, color="#7c3aed").next_to(title, DOWN, buff=0.5)
+        definition = Text("Python is used in various real-world applications, including web development, data analysis, artificial intelligence, and more.", font_size=24).scale_to_fit_width(12).move_to(definition_box)
+        key_points = VGroup(
+            Text("• Used for web development with frameworks like Django and Flask.", font_size=18),
+            Text("• Used for data analysis with libraries like Pandas and NumPy.", font_size=18),
+            Text("• Used for artificial intelligence and machine learning with libraries like TensorFlow and Keras.", font_size=18)
+        ).arrange(DOWN, aligned_edge=LEFT, buff=0.3)
+        key_points.next_to(definition_box, DOWN, buff=0.5)
+        
+        self.play(Write(title), run_time=1)
+        self.wait(0.5)
+        self.play(FadeIn(definition_box), Write(definition), run_time=1.5)
+        self.wait(1.5)  # Brief pause for definition
+        self.play(Write(key_points[0]), run_time=1)
+        self.wait(1)  # Brief pause for point 1
+        self.play(Write(key_points[1]), run_time=1)
+        self.wait(1)  # Brief pause for point 2
+        self.play(Write(key_points[2]), run_time=1)
+        self.wait(2)  # Final pause before transition
+        self.wait(3.3)  # Sync: audio=14.8s
+        self.play(*[FadeOut(mob) for mob in self.mobjects], run_time=0.5)
+        
+        # Scene 5: Getting Started with Python
+        self.add_sound("audio/scene_5.wav")
+        title = Text("Getting Started with Python", font_size=54, color="#7c3aed").scale_to_fit_width(13).to_edge(UP, buff=0.5)
+        definition_box = RoundedRectangle(width=13, height=2, color="#7c3aed").next_to(title, DOWN, buff=0.5)
+        definition = Text("To get started with Python, you'll need to install Python and a code editor, and learn the basics of Python syntax and data types.", font_size=24).scale_to_fit_width(12).move_to(definition_box)
+        key_points = VGroup(
+            Text("• Install Python and a code editor, such as PyCharm or Visual Studio Code.", font_size=18),
+            Text("• Learn the basics of Python syntax and data types, such as variables, loops, and functions.", font_size=18),
+            Text("• Write your first Python program to practice what you've learned.", font_size=18)
+        ).arrange(DOWN, aligned_edge=LEFT, buff=0.3)
+        key_points.next_to(definition_box, DOWN, buff=0.5)
+        
+        self.play(Write(title), run_time=1)
+        self.wait(0.5)
+        self.play(FadeIn(definition_box), Write(definition), run_time=1.5)
+        self.wait(1.5)  # Brief pause for definition
+        self.play(Write(key_points[0]), run_time=1)
+        self.wait(1)  # Brief pause for point 1
+        self.play(Write(key_points[1]), run_time=1)
+        self.wait(1)  # Brief pause for point 2
+        self.play(Write(key_points[2]), run_time=1)
+        self.wait(2)  # Final pause before transition
+        self.wait(3.3)  # Sync: audio=14.8s
+        self.play(*[FadeOut(mob) for mob in self.mobjects], run_time=0.5)
+        
+        # Scene 6: Real-World Applications of Python
+        self.add_sound("audio/scene_6.wav")
+        title = Text("Real-World Applications of Python", font_size=54, color="#7c3aed").scale_to_fit_width(13).to_edge(UP, buff=0.5)
+        definition_box = RoundedRectangle(width=13, height=2, color="#7c3aed").next_to(title, DOWN, buff=0.5)
+        definition = Text("Python is used in various real-world applications, including web development, data analysis, artificial intelligence, and more.", font_size=24).scale_to_fit_width(12).move_to(definition_box)
+        key_points = VGroup(
+            Text("• Used for web development with frameworks like Django and Flask.", font_size=18),
+            Text("• Used for data analysis with libraries like Pandas and NumPy.", font_size=18),
+            Text("• Used for artificial intelligence and machine learning with libraries like TensorFlow and Keras.", font_size=18)
+        ).arrange(DOWN, aligned_edge=LEFT, buff=0.3)
+        key_points.next_to(definition_box, DOWN, buff=0.5)
+        
+        self.play(Write(title), run_time=1)
+        self.wait(0.5)
+        self.play(FadeIn(definition_box), Write(definition), run_time=1.5)
+        self.wait(1.5)  # Brief pause for definition
+        self.play(Write(key_points[0]), run_time=1)
+        self.wait(1)  # Brief pause for point 1
+        self.play(Write(key_points[1]), run_time=1)
+        self.wait(1)  # Brief pause for point 2
+        self.play(Write(key_points[2]), run_time=1)
+        self.wait(2)  # Final pause before transition
+        self.wait(2.5)  # Sync: audio=14.0s
+        self.play(*[FadeOut(mob) for mob in self.mobjects], run_time=0.5)
+        
+        # Scene 7: Key Takeaway
+        self.add_sound("audio/scene_7.wav")
+        title = Text("Key Takeaway", font_size=54, color="#7c3aed").scale_to_fit_width(13).to_edge(UP, buff=0.5)
+        definition_box = RoundedRectangle(width=13, height=2, color="#7c3aed").next_to(title, DOWN, buff=0.5)
+        definition = Text("Python is a high-level programming language that's easy to learn and fun to use.", font_size=24).scale_to_fit_width(12).move_to(definition_box)
+        key_points = VGroup(
+            Text("• Easy to learn and fun to use.", font_size=18),
+            Text("• Used for various applications, including web development, data analysis, and artificial intelligence.", font_size=18),
+            Text("• Ideal choice for beginners and experienced programmers alike.", font_size=18)
+        ).arrange(DOWN, aligned_edge=LEFT, buff=0.3)
+        key_points.next_to(definition_box, DOWN, buff=0.5)
+        
+        self.play(Write(title), run_time=1)
+        self.wait(0.5)
+        self.play(FadeIn(definition_box), Write(definition), run_time=1.5)
+        self.wait(1.5)  # Brief pause for definition
+        self.play(Write(key_points[0]), run_time=1)
+        self.wait(1)  # Brief pause for point 1
+        self.play(Write(key_points[1]), run_time=1)
+        self.wait(1)  # Brief pause for point 2
+        self.play(Write(key_points[2]), run_time=1)
+        self.wait(2)  # Final pause before transition
+        self.wait(12.4)  # Sync: audio=23.9s
+        self.play(*[FadeOut(mob) for mob in self.mobjects], run_time=0.5)======================================================================
+[ManimCoderNode] Generated 178 lines of Manim code[ManimCoderNode] Saved to generated_video.py✅ Injected FFmpeg path: C:\Users\Admin\anaconda3\envs\tts\Lib\site-packages\static_ffmpeg\bin\win32
+======================================================================🎥RENDERING VIDEO======================================================================Running command: C:\Users\Admin\anaconda3\envs\tts\python.exe -m manim -ql --media_dir ./medias -o generated_video generated_video.py VideoScene[Manim] Manim Community v0.19.1[Manim] Animation 0: Write(Text('What is Python')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] [01/04/26 15:54:06] INFO     Animation 0 : Partial     scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\1584[Manim] 795214_1332456838_2231324[Manim] 57.mp4'[Manim] INFO     Animation 1 : Partial     scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2341082278_1701675[Manim] 638.mp4'[Manim] Animation 2: FadeIn(RoundedRectangle), etc.:   0%|          | 0/23 [00:00<?, ?it/s][Manim] Animation 2: FadeIn(RoundedRectangle), etc.:  30%|###       | 7/23 [00:00<00:00, 62.28it/s][Manim] Animation 2: FadeIn(RoundedRectangle), etc.:  61%|######    | 14/23 [00:00<00:00, 43.95it/s][Manim] Animation 2: FadeIn(RoundedRectangle), etc.:  83%|########2 | 19/23 [00:00<00:00, 41.20it/s][Manim] [01/04/26 15:54:08] INFO     Animation 2 : Partial     scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2706517873_9111692[Manim] 65.mp4'[Manim] INFO     Animation 3 : Partial     scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4249682336_2963037[Manim] 663.mp4'[Manim] Animation 4: Write(Text('� Easy to read and write due to its simple syntax.')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 4: Write(Text('� Easy to read and write due to its simple syntax.')):  67%|######6   | 10/15 [00:00<00:00, 90.48it/s][Manim] [01/04/26 15:54:10] INFO     Animation 4 : Partial     scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2893463257_2173804[Manim] 035.mp4'[Manim] [01/04/26 15:54:11] INFO     Animation 5 : Partial     scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4071516364_3592812[Manim] 249.mp4'[Manim] Animation 6: Write(Text('� Uses indentation to define code blocks.')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 6: Write(Text('� Uses indentation to define code blocks.')):  73%|#######3  | 11/15 [00:00<00:00, 99.14it/s][Manim] [01/04/26 15:54:12] INFO     Animation 6 : Partial     scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_1833157812_2155105[Manim] 29.mp4'[Manim] [01/04/26 15:54:13] INFO     Animation 7 : Partial     scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4071516364_3782582[Manim] 633.mp4'[Manim] Animation 8: Write(Text("� Dynamically typed, meaning you don't need to declare variable types before using them.")):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 8: Write(Text("� Dynamically typed, meaning you don't need to declare variable types before using them.")):  47%|####6     | 7/15 [00:00<00:00, 57.98it/s][Manim] Animation 8: Write(Text("� Dynamically typed, meaning you don't need to declare variable types before using them.")):  87%|########6 | 13/15 [00:00<00:00, 48.31it/s][Manim] [01/04/26 15:54:15] INFO     Animation 8 : Partial     scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2102398029_3579883[Manim] 382.mp4'[Manim] [01/04/26 15:54:17] INFO     Animation 9 : Partial     scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4247107814_3599785[Manim] 941.mp4'[Manim] [01/04/26 15:54:19] INFO     Animation 10 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2030618198_2278410[Manim] 349.mp4'[Manim] Animation 11: FadeOut(Text('What is Python')), etc.:   0%|          | 0/8 [00:00<?, ?it/s][Manim] Animation 11: FadeOut(Text('What is Python')), etc.:  25%|##5       | 2/8 [00:00<00:00, 13.05it/s][Manim] Animation 11: FadeOut(Text('What is Python')), etc.:  50%|#####     | 4/8 [00:00<00:00, 12.93it/s][Manim] Animation 11: FadeOut(Text('What is Python')), etc.:  75%|#######5  | 6/8 [00:00<00:00, 12.89it/s][Manim] Animation 11: FadeOut(Text('What is Python')), etc.: 100%|##########| 8/8 [00:00<00:00, 12.87it/s][Manim] [01/04/26 15:54:22] INFO     Animation 11 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_1555848889_3871525[Manim] 137.mp4'[Manim] Animation 12: Write(Text('Python as a General-Purpose Language')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 12: Write(Text('Python as a General-Purpose Language')):  73%|#######3  | 11/15 [00:00<00:00, 101.43it/s][Manim] [01/04/26 15:54:24] INFO     Animation 12 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4101375474_2231324[Manim] 57.mp4'[Manim] INFO     Animation 13 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2341082278_2573176[Manim] 222.mp4'[Manim] Animation 14: FadeIn(RoundedRectangle), etc.:   0%|          | 0/23 [00:00<?, ?it/s][Manim] Animation 14: FadeIn(RoundedRectangle), etc.:  22%|##1       | 5/23 [00:00<00:00, 44.99it/s][Manim] Animation 14: FadeIn(RoundedRectangle), etc.:  43%|####3     | 10/23 [00:00<00:00, 38.85it/s][Manim] Animation 14: FadeIn(RoundedRectangle), etc.:  61%|######    | 14/23 [00:00<00:00, 35.14it/s][Manim] Animation 14: FadeIn(RoundedRectangle), etc.:  78%|#######8  | 18/23 [00:00<00:00, 31.57it/s][Manim] Animation 14: FadeIn(RoundedRectangle), etc.:  96%|#########5| 22/23 [00:00<00:00, 29.05it/s][Manim] [01/04/26 15:54:27] INFO     Animation 14 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_713630935_33061149[Manim] .mp4'[Manim] [01/04/26 15:54:28] INFO     Animation 15 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4249682336_4023869[Manim] 114.mp4'[Manim] Animation 16: Write(Text('� Used for web development with frameworks like Django and Flask.')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 16: Write(Text('� Used for web development with frameworks like Django and Flask.')):  53%|#####3    | 8/15 [00:00<00:00, 75.46it/s][Manim] [01/04/26 15:54:30] INFO     Animation 16 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2610833497_1076909[Manim] 280.mp4'[Manim] [01/04/26 15:54:31] INFO     Animation 17 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4071516364_4283203[Manim] 400.mp4'[Manim] Animation 18: Write(Text('� Used for data analysis with libraries like Pandas and NumPy.')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 18: Write(Text('� Used for data analysis with libraries like Pandas and NumPy.')):  53%|#####3    | 8/15 [00:00<00:00, 74.90it/s][Manim] [01/04/26 15:54:33] INFO     Animation 18 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_1289359317_3210148[Manim] 269.mp4'[Manim] [01/04/26 15:54:35] INFO     Animation 19 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4071516364_1238448[Manim] 56.mp4'[Manim] Animation 20: Write(Text('� Used for artificial intelligence and machine learning with libraries like TensorFlow and Keras.')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 20: Write(Text('� Used for artificial intelligence and machine learning with libraries like TensorFlow and Keras.')):  40%|####      | 6/15 [00:00<00:00, 56.39it/s][Manim] Animation 20: Write(Text('� Used for artificial intelligence and machine learning with libraries like TensorFlow and Keras.')):  80%|########  | 12/15 [00:00<00:00, 44.76it/s][Manim] [01/04/26 15:54:38] INFO     Animation 20 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_3727065341_3866484[Manim] 096.mp4'[Manim] [01/04/26 15:54:39] INFO     Animation 21 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4247107814_7292727[Manim] 56.mp4'[Manim] [01/04/26 15:54:42] INFO     Animation 22 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_1528382091_3766366[Manim] 442.mp4'[Manim] Animation 23: FadeOut(Text('Python as a General-Purpose Language')), etc.:   0%|          | 0/8 [00:00<?, ?it/s][Manim] Animation 23: FadeOut(Text('Python as a General-Purpose Language')), etc.:  12%|#2        | 1/8 [00:00<00:00,  9.33it/s][Manim] Animation 23: FadeOut(Text('Python as a General-Purpose Language')), etc.:  25%|##5       | 2/8 [00:00<00:00,  9.08it/s][Manim] Animation 23: FadeOut(Text('Python as a General-Purpose Language')), etc.:  38%|###7      | 3/8 [00:00<00:00,  9.08it/s][Manim] Animation 23: FadeOut(Text('Python as a General-Purpose Language')), etc.:  50%|#####     | 4/8 [00:00<00:00,  9.07it/s][Manim] Animation 23: FadeOut(Text('Python as a General-Purpose Language')), etc.:  62%|######2   | 5/8 [00:00<00:00,  9.07it/s][Manim] Animation 23: FadeOut(Text('Python as a General-Purpose Language')), etc.:  75%|#######5  | 6/8 [00:00<00:00,  9.08it/s][Manim] Animation 23: FadeOut(Text('Python as a General-Purpose Language')), etc.:  88%|########7 | 7/8 [00:00<00:00,  9.05it/s][Manim] Animation 23: FadeOut(Text('Python as a General-Purpose Language')), etc.: 100%|##########| 8/8 [00:00<00:00,  9.06it/s][Manim] [01/04/26 15:54:46] INFO     Animation 23 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4223531819_2033484[Manim] 131.mp4'[Manim] Animation 24: Write(Text('Key Features of Python')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 24: Write(Text('Key Features of Python')):  93%|#########3| 14/15 [00:00<00:00, 137.07it/s][Manim] [01/04/26 15:54:48] INFO     Animation 24 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_3299341914_2231324[Manim] 57.mp4'[Manim] INFO     Animation 25 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2341082278_2437428[Manim] 510.mp4'[Manim] Animation 26: FadeIn(RoundedRectangle), etc.:   0%|          | 0/23 [00:00<?, ?it/s][Manim] Animation 26: FadeIn(RoundedRectangle), etc.:  26%|##6       | 6/23 [00:00<00:00, 54.08it/s][Manim] Animation 26: FadeIn(RoundedRectangle), etc.:  52%|#####2    | 12/23 [00:00<00:00, 46.68it/s][Manim] Animation 26: FadeIn(RoundedRectangle), etc.:  74%|#######3  | 17/23 [00:00<00:00, 41.73it/s][Manim] Animation 26: FadeIn(RoundedRectangle), etc.:  96%|#########5| 22/23 [00:00<00:00, 37.86it/s][Manim] [01/04/26 15:54:50] INFO     Animation 26 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_3742510801_3778610[Manim] 104.mp4'[Manim] [01/04/26 15:54:51] INFO     Animation 27 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4249682336_2046384[Manim] 48.mp4'[Manim] Animation 28: Write(Text('� Easy-to-read syntax makes it easy to understand and write code.')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 28: Write(Text('� Easy-to-read syntax makes it easy to understand and write code.')):  53%|#####3    | 8/15 [00:00<00:00, 73.03it/s][Manim] [01/04/26 15:54:53] INFO     Animation 28 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_1552472583_3263341[Manim] 630.mp4'[Manim] [01/04/26 15:54:54] INFO     Animation 29 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4071516364_2932850[Manim] 865.mp4'[Manim] Animation 30: Write(Text('� Indentation-based code blocks make it easy to organize code.')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 30: Write(Text('� Indentation-based code blocks make it easy to organize code.')):  53%|#####3    | 8/15 [00:00<00:00, 76.48it/s][Manim] [01/04/26 15:54:55] INFO     Animation 30 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_204288692_31461905[Manim] 84.mp4'[Manim] [01/04/26 15:54:57] INFO     Animation 31 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4071516364_3987281[Manim] 729.mp4'[Manim] Animation 32: Write(Text("� Dynamic typing means you don't need to declare variable types before using them.")):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 32: Write(Text("� Dynamic typing means you don't need to declare variable types before using them.")):  47%|####6     | 7/15 [00:00<00:00, 60.26it/s][Manim] Animation 32: Write(Text("� Dynamic typing means you don't need to declare variable types before using them.")):  93%|#########3| 14/15 [00:00<00:00, 49.51it/s][Manim] [01/04/26 15:54:59] INFO     Animation 32 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_88065944_398083412[Manim] 7.mp4'[Manim] [01/04/26 15:55:01] INFO     Animation 33 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4247107814_3130199[Manim] 431.mp4'[Manim] [01/04/26 15:55:02] INFO     Animation 34 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_766707156_11960463[Manim] 75.mp4'[Manim] Animation 35: FadeOut(Text('Key Features of Python')), etc.:   0%|          | 0/8 [00:00<?, ?it/s][Manim] Animation 35: FadeOut(Text('Key Features of Python')), etc.:  25%|##5       | 2/8 [00:00<00:00, 10.61it/s][Manim] Animation 35: FadeOut(Text('Key Features of Python')), etc.:  50%|#####     | 4/8 [00:00<00:00, 10.74it/s][Manim] Animation 35: FadeOut(Text('Key Features of Python')), etc.:  75%|#######5  | 6/8 [00:00<00:00, 10.74it/s][Manim] Animation 35: FadeOut(Text('Key Features of Python')), etc.: 100%|##########| 8/8 [00:00<00:00, 10.77it/s][Manim] [01/04/26 15:55:06] INFO     Animation 35 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_3205789998_4290760[Manim] 551.mp4'[Manim] Animation 36: Write(Text('Use Cases for Python')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 36: Write(Text('Use Cases for Python')):  93%|#########3| 14/15 [00:00<00:00, 137.86it/s][Manim] [01/04/26 15:55:08] INFO     Animation 36 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_3064565060_2231324[Manim] 57.mp4'[Manim] INFO     Animation 37 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2341082278_6077716[Manim] 56.mp4'[Manim] Animation 38: FadeIn(RoundedRectangle), etc.:   0%|          | 0/23 [00:00<?, ?it/s][Manim] Animation 38: FadeIn(RoundedRectangle), etc.:  22%|##1       | 5/23 [00:00<00:00, 46.98it/s][Manim] Animation 38: FadeIn(RoundedRectangle), etc.:  43%|####3     | 10/23 [00:00<00:00, 41.01it/s][Manim] Animation 38: FadeIn(RoundedRectangle), etc.:  65%|######5   | 15/23 [00:00<00:00, 36.26it/s][Manim] Animation 38: FadeIn(RoundedRectangle), etc.:  83%|########2 | 19/23 [00:00<00:00, 32.81it/s][Manim] Animation 38: FadeIn(RoundedRectangle), etc.: 100%|##########| 23/23 [00:00<00:00, 30.48it/s][Manim] [01/04/26 15:55:11] INFO     Animation 38 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_1986012044_3942564[Manim] 147.mp4'[Manim] INFO     Animation 39 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4249682336_1454734[Manim] 613.mp4'[Manim] Animation 40: Write(Text('� Used for web development with frameworks like Django and Flask.')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 40: Write(Text('� Used for web development with frameworks like Django and Flask.')):  53%|#####3    | 8/15 [00:00<00:00, 74.50it/s][Manim] [01/04/26 15:55:13] INFO     Animation 40 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_3378959993_1198069[Manim] 971.mp4'[Manim] [01/04/26 15:55:14] INFO     Animation 41 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4071516364_3284485[Manim] 919.mp4'[Manim] Animation 42: Write(Text('� Used for data analysis with libraries like Pandas and NumPy.')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 42: Write(Text('� Used for data analysis with libraries like Pandas and NumPy.')):  53%|#####3    | 8/15 [00:00<00:00, 75.97it/s][Manim] [01/04/26 15:55:16] INFO     Animation 42 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_731561343_18011000[Manim] 41.mp4'[Manim] [01/04/26 15:55:18] INFO     Animation 43 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4071516364_3671860[Manim] 703.mp4'[Manim] Animation 44: Write(Text('� Used for artificial intelligence and machine learning with libraries like TensorFlow and Keras.')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 44: Write(Text('� Used for artificial intelligence and machine learning with libraries like TensorFlow and Keras.')):  40%|####      | 6/15 [00:00<00:00, 55.90it/s][Manim] Animation 44: Write(Text('� Used for artificial intelligence and machine learning with libraries like TensorFlow and Keras.')):  80%|########  | 12/15 [00:00<00:00, 45.63it/s][Manim] [01/04/26 15:55:21] INFO     Animation 44 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_3436464975_1726092[Manim] 39.mp4'[Manim] [01/04/26 15:55:22] INFO     Animation 45 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4247107814_1007337[Manim] 273.mp4'[Manim] [01/04/26 15:55:24] INFO     Animation 46 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_890811923_37140582[Manim] 34.mp4'[Manim] Animation 47: FadeOut(Text('Use Cases for Python')), etc.:   0%|          | 0/8 [00:00<?, ?it/s][Manim] Animation 47: FadeOut(Text('Use Cases for Python')), etc.:  12%|#2        | 1/8 [00:00<00:00,  9.86it/s][Manim] Animation 47: FadeOut(Text('Use Cases for Python')), etc.:  25%|##5       | 2/8 [00:00<00:00,  9.70it/s][Manim] Animation 47: FadeOut(Text('Use Cases for Python')), etc.:  38%|###7      | 3/8 [00:00<00:00,  9.70it/s][Manim] Animation 47: FadeOut(Text('Use Cases for Python')), etc.:  50%|#####     | 4/8 [00:00<00:00,  9.71it/s][Manim] Animation 47: FadeOut(Text('Use Cases for Python')), etc.:  62%|######2   | 5/8 [00:00<00:00,  9.67it/s][Manim] Animation 47: FadeOut(Text('Use Cases for Python')), etc.:  75%|#######5  | 6/8 [00:00<00:00,  9.66it/s][Manim] Animation 47: FadeOut(Text('Use Cases for Python')), etc.:  88%|########7 | 7/8 [00:00<00:00,  9.69it/s][Manim] Animation 47: FadeOut(Text('Use Cases for Python')), etc.: 100%|##########| 8/8 [00:00<00:00,  9.71it/s][Manim] [01/04/26 15:55:29] INFO     Animation 47 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_1568830189_1390611[Manim] 343.mp4'[Manim] Animation 48: Write(Text('Getting Started with Python')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 48: Write(Text('Getting Started with Python')):  80%|########  | 12/15 [00:00<00:00, 117.35it/s][Manim] [01/04/26 15:55:31] INFO     Animation 48 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2110392041_2231324[Manim] 57.mp4'[Manim] INFO     Animation 49 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2341082278_2480190[Manim] 639.mp4'[Manim] Animation 50: FadeIn(RoundedRectangle), etc.:   0%|          | 0/23 [00:00<?, ?it/s][Manim] Animation 50: FadeIn(RoundedRectangle), etc.:  22%|##1       | 5/23 [00:00<00:00, 44.76it/s][Manim] Animation 50: FadeIn(RoundedRectangle), etc.:  43%|####3     | 10/23 [00:00<00:00, 35.81it/s][Manim] Animation 50: FadeIn(RoundedRectangle), etc.:  61%|######    | 14/23 [00:00<00:00, 30.94it/s][Manim] Animation 50: FadeIn(RoundedRectangle), etc.:  78%|#######8  | 18/23 [00:00<00:00, 29.59it/s][Manim] Animation 50: FadeIn(RoundedRectangle), etc.:  96%|#########5| 22/23 [00:00<00:00, 27.56it/s][Manim] [01/04/26 15:55:33] INFO     Animation 50 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_1312325873_2577124[Manim] 224.mp4'[Manim] [01/04/26 15:55:34] INFO     Animation 51 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4249682336_9148991[Manim] 72.mp4'[Manim] Animation 52: Write(Text('� Install Python and a code editor, such as PyCharm or Visual Studio Code.')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 52: Write(Text('� Install Python and a code editor, such as PyCharm or Visual Studio Code.')):  47%|####6     | 7/15 [00:00<00:00, 66.45it/s][Manim] Animation 52: Write(Text('� Install Python and a code editor, such as PyCharm or Visual Studio Code.')):  93%|#########3| 14/15 [00:00<00:00, 53.44it/s][Manim] [01/04/26 15:55:36] INFO     Animation 52 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2739422248_2789393[Manim] 897.mp4'[Manim] [01/04/26 15:55:37] INFO     Animation 53 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4071516364_3159110[Manim] 193.mp4'[Manim] Animation 54: Write(Text('� Learn the basics of Python syntax and data types, such as variables, loops, and functions.')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 54: Write(Text('� Learn the basics of Python syntax and data types, such as variables, loops, and functions.')):  40%|####      | 6/15 [00:00<00:00, 56.92it/s][Manim] Animation 54: Write(Text('� Learn the basics of Python syntax and data types, such as variables, loops, and functions.')):  80%|########  | 12/15 [00:00<00:00, 45.41it/s][Manim] [01/04/26 15:55:40] INFO     Animation 54 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_341934053_22157169[Manim] 45.mp4'[Manim] [01/04/26 15:55:42] INFO     Animation 55 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4071516364_2074605[Manim] 728.mp4'[Manim] Animation 56: Write(Text("� Write your first Python program to practice what you've learned.")):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 56: Write(Text("� Write your first Python program to practice what you've learned.")):  47%|####6     | 7/15 [00:00<00:00, 68.34it/s][Manim] Animation 56: Write(Text("� Write your first Python program to practice what you've learned.")):  93%|#########3| 14/15 [00:00<00:00, 53.65it/s][Manim] [01/04/26 15:55:44] INFO     Animation 56 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2956608110_2700251[Manim] 339.mp4'[Manim] [01/04/26 15:55:47] INFO     Animation 57 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4247107814_3998559[Manim] 607.mp4'[Manim] [01/04/26 15:55:48] INFO     Animation 58 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_890811923_31264677[Manim] 16.mp4'[Manim] Animation 59: FadeOut(Text('Getting Started with Python')), etc.:   0%|          | 0/8 [00:00<?, ?it/s][Manim] Animation 59: FadeOut(Text('Getting Started with Python')), etc.:  25%|##5       | 2/8 [00:00<00:00,  9.84it/s][Manim] Animation 59: FadeOut(Text('Getting Started with Python')), etc.:  38%|###7      | 3/8 [00:00<00:00,  9.83it/s][Manim] Animation 59: FadeOut(Text('Getting Started with Python')), etc.:  50%|#####     | 4/8 [00:00<00:00,  9.78it/s][Manim] Animation 59: FadeOut(Text('Getting Started with Python')), etc.:  62%|######2   | 5/8 [00:00<00:00,  9.76it/s][Manim] Animation 59: FadeOut(Text('Getting Started with Python')), etc.:  75%|#######5  | 6/8 [00:00<00:00,  9.75it/s][Manim] Animation 59: FadeOut(Text('Getting Started with Python')), etc.:  88%|########7 | 7/8 [00:00<00:00,  9.76it/s][Manim] Animation 59: FadeOut(Text('Getting Started with Python')), etc.: 100%|##########| 8/8 [00:00<00:00,  9.67it/s][Manim] [01/04/26 15:55:53] INFO     Animation 59 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4019345098_1864684[Manim] 836.mp4'[Manim] Animation 60: Write(Text('Real-World Applications of Python')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 60: Write(Text('Real-World Applications of Python')):  73%|#######3  | 11/15 [00:00<00:00, 109.96it/s][Manim] [01/04/26 15:55:55] INFO     Animation 60 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_635429936_22313245[Manim] 7.mp4'[Manim] INFO     Animation 61 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2341082278_3828929[Manim] 67.mp4'[Manim] Animation 62: FadeIn(RoundedRectangle), etc.:   0%|          | 0/23 [00:00<?, ?it/s][Manim] Animation 62: FadeIn(RoundedRectangle), etc.:  22%|##1       | 5/23 [00:00<00:00, 45.66it/s][Manim] Animation 62: FadeIn(RoundedRectangle), etc.:  43%|####3     | 10/23 [00:00<00:00, 40.29it/s][Manim] Animation 62: FadeIn(RoundedRectangle), etc.:  65%|######5   | 15/23 [00:00<00:00, 35.23it/s][Manim] Animation 62: FadeIn(RoundedRectangle), etc.:  83%|########2 | 19/23 [00:00<00:00, 32.16it/s][Manim] Animation 62: FadeIn(RoundedRectangle), etc.: 100%|##########| 23/23 [00:00<00:00, 30.15it/s][Manim] [01/04/26 15:55:58] INFO     Animation 62 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_1155554142_4176690[Manim] 731.mp4'[Manim] INFO     Animation 63 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4249682336_3770247[Manim] 161.mp4'[Manim] Animation 64: Write(Text('� Used for web development with frameworks like Django and Flask.')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 64: Write(Text('� Used for web development with frameworks like Django and Flask.')):  53%|#####3    | 8/15 [00:00<00:00, 75.01it/s][Manim] [01/04/26 15:56:00] INFO     Animation 64 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2798381961_2665937[Manim] 076.mp4'[Manim] [01/04/26 15:56:01] INFO     Animation 65 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4071516364_1019423[Manim] 511.mp4'[Manim] Animation 66: Write(Text('� Used for data analysis with libraries like Pandas and NumPy.')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 66: Write(Text('� Used for data analysis with libraries like Pandas and NumPy.')):  53%|#####3    | 8/15 [00:00<00:00, 76.31it/s][Manim] [01/04/26 15:56:03] INFO     Animation 66 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2085842716_1868903[Manim] 029.mp4'[Manim] [01/04/26 15:56:05] INFO     Animation 67 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4071516364_6322075[Manim] 51.mp4'[Manim] Animation 68: Write(Text('� Used for artificial intelligence and machine learning with libraries like TensorFlow and Keras.')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 68: Write(Text('� Used for artificial intelligence and machine learning with libraries like TensorFlow and Keras.')):  40%|####      | 6/15 [00:00<00:00, 55.14it/s][Manim] Animation 68: Write(Text('� Used for artificial intelligence and machine learning with libraries like TensorFlow and Keras.')):  80%|########  | 12/15 [00:00<00:00, 45.19it/s][Manim] [01/04/26 15:56:08] INFO     Animation 68 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_760507588_23299146[Manim] 14.mp4'[Manim] [01/04/26 15:56:10] INFO     Animation 69 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4247107814_4057133[Manim] 328.mp4'[Manim] [01/04/26 15:56:11] INFO     Animation 70 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_1711554218_2660431[Manim] 840.mp4'[Manim] Animation 71: FadeOut(Text('Real-World Applications of Python')), etc.:   0%|          | 0/8 [00:00<?, ?it/s][Manim] Animation 71: FadeOut(Text('Real-World Applications of Python')), etc.:  12%|#2        | 1/8 [00:00<00:00,  9.68it/s][Manim] Animation 71: FadeOut(Text('Real-World Applications of Python')), etc.:  25%|##5       | 2/8 [00:00<00:00,  9.40it/s][Manim] Animation 71: FadeOut(Text('Real-World Applications of Python')), etc.:  38%|###7      | 3/8 [00:00<00:00,  9.38it/s][Manim] Animation 71: FadeOut(Text('Real-World Applications of Python')), etc.:  50%|#####     | 4/8 [00:00<00:00,  9.39it/s][Manim] Animation 71: FadeOut(Text('Real-World Applications of Python')), etc.:  62%|######2   | 5/8 [00:00<00:00,  9.41it/s][Manim] Animation 71: FadeOut(Text('Real-World Applications of Python')), etc.:  75%|#######5  | 6/8 [00:00<00:00,  9.43it/s][Manim] Animation 71: FadeOut(Text('Real-World Applications of Python')), etc.:  88%|########7 | 7/8 [00:00<00:00,  9.39it/s][Manim] Animation 71: FadeOut(Text('Real-World Applications of Python')), etc.: 100%|##########| 8/8 [00:00<00:00,  9.39it/s][Manim] [01/04/26 15:56:16] INFO     Animation 71 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_3003862992_3685866[Manim] 846.mp4'[Manim] Animation 72: Write(Text('Key Takeaway')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] [01/04/26 15:56:17] INFO     Animation 72 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_1070507365_2231324[Manim] 57.mp4'[Manim] [01/04/26 15:56:18] INFO     Animation 73 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2341082278_1027560[Manim] 801.mp4'[Manim] Animation 74: FadeIn(RoundedRectangle), etc.:   0%|          | 0/23 [00:00<?, ?it/s][Manim] Animation 74: FadeIn(RoundedRectangle), etc.:  30%|###       | 7/23 [00:00<00:00, 66.42it/s][Manim] Animation 74: FadeIn(RoundedRectangle), etc.:  61%|######    | 14/23 [00:00<00:00, 54.58it/s][Manim] Animation 74: FadeIn(RoundedRectangle), etc.:  87%|########6 | 20/23 [00:00<00:00, 47.33it/s][Manim] [01/04/26 15:56:19] INFO     Animation 74 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2140920241_7581984[Manim] 46.mp4'[Manim] [01/04/26 15:56:20] INFO     Animation 75 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4249682336_2214174[Manim] 341.mp4'[Manim] Animation 76: Write(Text('� Easy to learn and fun to use.')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 76: Write(Text('� Easy to learn and fun to use.')):  87%|########6 | 13/15 [00:00<00:00, 121.33it/s][Manim] [01/04/26 15:56:21] INFO     Animation 76 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_188030886_21404389[Manim] 55.mp4'[Manim] INFO     Animation 77 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4071516364_2155361[Manim] 409.mp4'[Manim] Animation 78: Write(Text('� Used for various applications, including web development, data analysis, and artificial intelligence.')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 78: Write(Text('� Used for various applications, including web development, data analysis, and artificial intelligence.')):  40%|####      | 6/15 [00:00<00:00, 51.95it/s][Manim] Animation 78: Write(Text('� Used for various applications, including web development, data analysis, and artificial intelligence.')):  80%|########  | 12/15 [00:00<00:00, 41.61it/s][Manim] [01/04/26 15:56:24] INFO     Animation 78 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2779475625_2084514[Manim] 48.mp4'[Manim] [01/04/26 15:56:25] INFO     Animation 79 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4071516364_3967562[Manim] 229.mp4'[Manim] Animation 80: Write(Text('� Ideal choice for beginners and experienced programmers alike.')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 80: Write(Text('� Ideal choice for beginners and experienced programmers alike.')):  53%|#####3    | 8/15 [00:00<00:00, 73.60it/s][Manim] [01/04/26 15:56:27] INFO     Animation 80 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_1167624785_3266773[Manim] 903.mp4'[Manim] [01/04/26 15:56:28] INFO     Animation 81 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4247107814_1622246[Manim] 735.mp4'[Manim] [01/04/26 15:56:30] INFO     Animation 82 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_1914141137_3344861[Manim] 409.mp4'[Manim] Animation 83: FadeOut(Text('Key Takeaway')), etc.:   0%|          | 0/8 [00:00<?, ?it/s][Manim] Animation 83: FadeOut(Text('Key Takeaway')), etc.:  25%|##5       | 2/8 [00:00<00:00, 12.27it/s][Manim] Animation 83: FadeOut(Text('Key Takeaway')), etc.:  50%|#####     | 4/8 [00:00<00:00, 12.13it/s][Manim] Animation 83: FadeOut(Text('Key Takeaway')), etc.:  75%|#######5  | 6/8 [00:00<00:00, 12.16it/s][Manim] Animation 83: FadeOut(Text('Key Takeaway')), etc.: 100%|##########| 8/8 [00:00<00:00, 12.17it/s][Manim] [01/04/26 15:56:34] INFO     Animation 83 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_1500602001_2937621[Manim] 190.mp4'[Manim] INFO     Combining to Movie file.  scene_file_writer.py:740[Manim] [01/04/26 15:56:38] WARNING  Some options were not     scene_file_writer.py:802[Manim] used: {'shortest': '1',[Manim] 'metadata':[Manim] 'comment=Rendered with[Manim] Manim Community v0.19.1'}[Manim] INFO                               scene_file_writer.py:887[Manim] File ready at[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\generated_[Manim] video.mp4'[Manim] INFO     Rendered VideoScene                   scene.py:279[Manim] Played 84 animations
+✅ Rendering successful!
+============================================================VIDEO CONTENT PLAN============================================================
+TOPIC: What is Python
+TARGET AUDIENCE: Beginners with little to no programming background
+INTENT: Understand Python as a high-level programming language
+CONTENT OUTLINE:------------------------------------------------------------
+Introduction  > Define Python and its purpose    - Python as a general-purpose language    - Used for web development, data analysis, and more
+Key Features  > Highlight Python's unique characteristics    - Easy to read and write    - Indentation-based syntax    - Dynamic typing
+Use Cases  > Show examples of Python in real-world applications    - Web development with Django and Flask    - Data analysis with Pandas and NumPy    - Artificial intelligence and machine learning
+Getting Started  > Provide a starting point for beginners    - Install Python and a code editor    - Basic syntax and data types    - First Python program
+============================================================
+MANIM SCENE PLAN============================================================
+============================================================
+GENERATED MANIM CODE============================================================File: generated_video.pyLines: 178Size: 11421 characters
+To render:  manim -pql --media_dir ./medias -o video generated_video.py============================================================
+
+==================================================
+NEW RUN: shivaji maharaj
+==================================================
+[UserInputNode] User query: shivaji maharaj[InitialLLMNode] Draft generated via LLM[ScenePlannerNode] Scene plan generated via LLM[ScenePlannerNode] Parsed 5 narration blocks
+======================================================================🎙️  VOICE-OVER GENERATION======================================================================Generating 5 audio files using Resemble AI TTS...
+🔄 Scene 1: Narration changed, regenerating audio...   Text: "Shivaji Maharaj was a 17th-century Indian king and warrior who played a crucial ..."[TTS] Generating audio for: audio\scene_1.wav[TTS] Using Google TTS (gTTS)...[TTS] Success! Saved to audio\scene_1.wav   ✓ Saved to: audio\scene_1.wav
+🔄 Scene 2: Narration changed, regenerating audio...   Text: "Shivaji's rise to power began with his initial successes and alliances. He forme..."[TTS] Generating audio for: audio\scene_2.wav[TTS] Using Google TTS (gTTS)...[TTS] Success! Saved to audio\scene_2.wav   ✓ Saved to: audio\scene_2.wav
+🔄 Scene 3: Narration changed, regenerating audio...   Text: "Shivaji was a skilled military leader who developed innovative strategies and ta..."[TTS] Generating audio for: audio\scene_3.wav[TTS] Using Google TTS (gTTS)...[TTS] Success! Saved to audio\scene_3.wav   ✓ Saved to: audio\scene_3.wav
+🔄 Scene 4: Narration changed, regenerating audio...   Text: "Shivaji's legacy and impact on Indian history and culture are significant. He un..."[TTS] Generating audio for: audio\scene_4.wav[TTS] Using Google TTS (gTTS)...[TTS] Success! Saved to audio\scene_4.wav   ✓ Saved to: audio\scene_4.wav
+🔄 Scene 5: Narration changed, regenerating audio...   Text: "Shivaji's legacy continues to inspire Indian nationalism today. His resistance t..."[TTS] Generating audio for: audio\scene_5.wav[TTS] Using Google TTS (gTTS)...[TTS] Success! Saved to audio\scene_5.wav   ✓ Saved to: audio\scene_5.wav
+======================================================================Voice-over generation complete: 5/5 files generated======================================================================
+
+======================================================================📋 SCENE PLAN REVIEW======================================================================Here are the scene-by-scene descriptions based on the provided outline:
+
+---
+Scene 1: Who was Shivaji Maharaj
+
+NARRATION: Shivaji Maharaj was a 17th-century Indian king and warrior who played a crucial role in Indian history. Born in 1630, he was the son of Shahaji Bhonsle, a Maratha general, and Jijabai, a devout Hindu woman. Shivaji's early life was shaped by his mother's influence and his education in martial arts and politics.
+
+KEY_CONTENT:
+Definition: Shivaji Maharaj was a Maratha king who united India and resisted Mughal rule.
+Key Facts:
+  - Born in 1630 in Shivneri Fort, Maharashtra.
+  - Son of Shahaji Bhonsle and Jijabai, a devout Hindu woman.
+  - Influenced by his mother's strong character and education in martial arts and politics.
+Example: Shivaji's early life was marked by his mother's guidance and his own determination to become a great leader.
+
+EQUATIONS: none
+
+VISUAL: Title + Definition Box + Key Points. A simple diagram showing Shivaji's family background and early life.
+
+---
+Scene 2: Rise to Power
+
+NARRATION: Shivaji's rise to power began with his initial successes and alliances. He formed strategic partnerships with other Maratha leaders and expanded his territory through conquests. His military strategies and tactics were innovative and effective, allowing him to establish the Maratha Empire.
+
+KEY_CONTENT:
+Definition: Shivaji's rise to power was marked by his initial successes and alliances.
+Key Facts:
+  - Formed alliances with other Maratha leaders to expand his territory.
+  - Conquered territories from Mughals and Bijapur through innovative military strategies.
+  - Established the Maratha Empire, which became a major power in India.
+Example: Shivaji's ability to form alliances and expand his territory quickly made him a formidable leader.
+
+EQUATIONS: none
+
+VISUAL: Title + Definition Box + Key Points. A simple diagram showing Shivaji's conquests and alliances.
+
+---
+Scene 3: Military Strategies and Tactics
+
+NARRATION: Shivaji was a skilled military leader who developed innovative strategies and tactics. He used guerrilla warfare and hit-and-run tactics to outmaneuver his enemies. He also made effective use of cavalry and infantry, and developed innovative fortifications to protect his territories.
+
+KEY_CONTENT:
+Definition: Shivaji's military strategies and tactics were innovative and effective.
+Key Facts:
+  - Used guerrilla warfare and hit-and-run tactics to outmaneuver his enemies.
+  - Made effective use of cavalry and infantry in his battles.
+  - Developed innovative fortifications to protect his territories.
+Example: Shivaji's military strategies and tactics allowed him to defeat larger and more powerful armies.
+
+EQUATIONS: none
+
+VISUAL: Title + Definition Box + Key Points. A simple diagram showing Shivaji's military strategies and tactics.
+
+---
+Scene 4: Legacy and Impact
+
+NARRATION: Shivaji's legacy and impact on Indian history and culture are significant. He unified India and resisted Mughal rule, promoting Hinduism and Marathi culture. He also inspired future Indian leaders, including the great Indian emperor, Chhatrapati Sambhaji.
+
+KEY_CONTENT:
+Definition: Shivaji's legacy and impact on Indian history and culture are significant.
+Key Facts:
+  - Unified India and resisted Mughal rule.
+  - Promoted Hinduism and Marathi culture.
+  - Inspired future Indian leaders, including Chhatrapati Sambhaji.
+Example: Shivaji's legacy continues to inspire Indians today, and his impact on Indian history and culture is still felt.
+
+EQUATIONS: none
+
+VISUAL: Title + Definition Box + Key Points. A simple diagram showing Shivaji's legacy and impact.
+
+---
+Scene 5: Real World Applications - Shivaji's Influence on Indian Nationalism
+
+NARRATION: Shivaji's legacy continues to inspire Indian nationalism today. His resistance to Mughal rule and his promotion of Hinduism and Marathi culture have made him a symbol of Indian pride and identity. His influence can be seen in the Indian national movement, which sought to free India from British rule.
+
+KEY_CONTENT:
+Definition: Shivaji's legacy continues to inspire Indian nationalism today.
+Key Facts:
+  - Shivaji's resistance to Mughal rule inspired the Indian national movement.
+  - His promotion of Hinduism and Marathi culture continues to shape Indian identity.
+  - Shivaji's legacy is still celebrated in India today.
+Example: Shivaji's influence on Indian nationalism is a testament to his enduring legacy.
+
+EQUATIONS: none
+
+VISUAL: Title + Definition Box + Key Points. A simple diagram showing Shivaji's influence on Indian nationalism.
+======================================================================
+⚡ [ReviewNode] Auto-approving plan (Web Mode)
+✅ [ReviewNode] Plan approved by user[ManimCoderNode] Step 1: Generating Manim code via LLM...[ManimCoderNode] Initial code: 128 lines[ManimCoderNode] Step 2: Validating and fixing code via LLM...[ManimCoderNode] Syntax check passed on attempt 1[ManimCoderNode] Validated code: 128 lines[ManimCoderNode] Step 3: Applying regex cleanup...[ManimCoderNode] Step 4: Syncing audio with video timing...[AudioSync] audio\scene_1.wav: 25.9s[AudioSync] audio\scene_2.wav: 21.0s[AudioSync] audio\scene_3.wav: 20.8s[AudioSync] audio\scene_4.wav: 19.9s[AudioSync] audio\scene_5.wav: 21.9s[AudioSync] Scene 1: +14.4s wait[AudioSync] Scene 2: +9.5s wait[AudioSync] Scene 3: +9.3s wait[AudioSync] Scene 4: +8.4s wait[AudioSync] Scene 5: +10.4s wait
+======================================================================FINAL MANIM CODE======================================================================from manim import *
+
+class VideoScene(Scene):
+    def construct(self):
+        # Scene 1: Who was Shivaji Maharaj
+        self.add_sound("audio/scene_1.wav")
+        
+        title = Text("Who was Shivaji Maharaj?", font_size=54, color="#7c3aed").scale_to_fit_width(13).to_edge(UP, buff=0.5)
+        definition_box = RoundedRectangle(width=13, height=2, color="#7c3aed").next_to(title, DOWN, buff=0.5)
+        definition = Text("Shivaji Maharaj was a Maratha king who united India and resisted Mughal rule.", font_size=24).scale_to_fit_width(12).move_to(definition_box)
+        key_points = VGroup(
+            Text("• Born in 1630 in Shivneri Fort, Maharashtra.", font_size=18),
+            Text("• Son of Shahaji Bhonsle and Jijabai, a devout Hindu woman.", font_size=18),
+            Text("• Influenced by his mother's strong character and education in martial arts and politics.", font_size=18)
+        ).arrange(DOWN, aligned_edge=LEFT, buff=0.3)
+        key_points.next_to(definition_box, DOWN, buff=0.5)
+        
+        self.play(Write(title), run_time=1)
+        self.wait(0.5)
+        self.play(FadeIn(definition_box), Write(definition), run_time=1.5)
+        self.wait(1.5)  
+        self.play(Write(key_points[0]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[1]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[2]), run_time=1)
+        self.wait(2)  
+        self.wait(14.4)  # Sync: audio=25.9s
+        self.play(*[FadeOut(mob) for mob in self.mobjects], run_time=0.5)
+        
+        # Scene 2: Rise to Power
+        self.add_sound("audio/scene_2.wav")
+        
+        title = Text("Rise to Power", font_size=54, color="#7c3aed").scale_to_fit_width(13).to_edge(UP, buff=0.5)
+        definition_box = RoundedRectangle(width=13, height=2, color="#7c3aed").next_to(title, DOWN, buff=0.5)
+        definition = Text("Shivaji's rise to power was marked by his initial successes and alliances.", font_size=24).scale_to_fit_width(12).move_to(definition_box)
+        key_points = VGroup(
+            Text("• Formed alliances with other Maratha leaders to expand his territory.", font_size=18),
+            Text("• Conquered territories from Mughals and Bijapur through innovative military strategies.", font_size=18),
+            Text("• Established the Maratha Empire, which became a major power in India.", font_size=18)
+        ).arrange(DOWN, aligned_edge=LEFT, buff=0.3)
+        key_points.next_to(definition_box, DOWN, buff=0.5)
+        
+        self.play(Write(title), run_time=1)
+        self.wait(0.5)
+        self.play(FadeIn(definition_box), Write(definition), run_time=1.5)
+        self.wait(1.5)  
+        self.play(Write(key_points[0]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[1]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[2]), run_time=1)
+        self.wait(2)  
+        self.wait(9.5)  # Sync: audio=21.0s
+        self.play(*[FadeOut(mob) for mob in self.mobjects], run_time=0.5)
+        
+        # Scene 3: Military Strategies and Tactics
+        self.add_sound("audio/scene_3.wav")
+        
+        title = Text("Military Strategies and Tactics", font_size=54, color="#7c3aed").scale_to_fit_width(13).to_edge(UP, buff=0.5)
+        definition_box = RoundedRectangle(width=13, height=2, color="#7c3aed").next_to(title, DOWN, buff=0.5)
+        definition = Text("Shivaji's military strategies and tactics were innovative and effective.", font_size=24).scale_to_fit_width(12).move_to(definition_box)
+        key_points = VGroup(
+            Text("• Used guerrilla warfare and hit-and-run tactics to outmaneuver his enemies.", font_size=18),
+            Text("• Made effective use of cavalry and infantry in his battles.", font_size=18),
+            Text("• Developed innovative fortifications to protect his territories.", font_size=18)
+        ).arrange(DOWN, aligned_edge=LEFT, buff=0.3)
+        key_points.next_to(definition_box, DOWN, buff=0.5)
+        
+        self.play(Write(title), run_time=1)
+        self.wait(0.5)
+        self.play(FadeIn(definition_box), Write(definition), run_time=1.5)
+        self.wait(1.5)  
+        self.play(Write(key_points[0]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[1]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[2]), run_time=1)
+        self.wait(2)  
+        self.wait(9.3)  # Sync: audio=20.8s
+        self.play(*[FadeOut(mob) for mob in self.mobjects], run_time=0.5)
+        
+        # Scene 4: Legacy and Impact
+        self.add_sound("audio/scene_4.wav")
+        
+        title = Text("Legacy and Impact", font_size=54, color="#7c3aed").scale_to_fit_width(13).to_edge(UP, buff=0.5)
+        definition_box = RoundedRectangle(width=13, height=2, color="#7c3aed").next_to(title, DOWN, buff=0.5)
+        definition = Text("Shivaji's legacy and impact on Indian history and culture are significant.", font_size=24).scale_to_fit_width(12).move_to(definition_box)
+        key_points = VGroup(
+            Text("• Unified India and resisted Mughal rule.", font_size=18),
+            Text("• Promoted Hinduism and Marathi culture.", font_size=18),
+            Text("• Inspired future Indian leaders, including Chhatrapati Sambhaji.", font_size=18)
+        ).arrange(DOWN, aligned_edge=LEFT, buff=0.3)
+        key_points.next_to(definition_box, DOWN, buff=0.5)
+        
+        self.play(Write(title), run_time=1)
+        self.wait(0.5)
+        self.play(FadeIn(definition_box), Write(definition), run_time=1.5)
+        self.wait(1.5)  
+        self.play(Write(key_points[0]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[1]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[2]), run_time=1)
+        self.wait(2)  
+        self.wait(8.4)  # Sync: audio=19.9s
+        self.play(*[FadeOut(mob) for mob in self.mobjects], run_time=0.5)
+        
+        # Scene 5: Real World Applications - Shivaji's Influence on Indian Nationalism
+        self.add_sound("audio/scene_5.wav")
+        
+        title = Text("Real World Applications - Shivaji's Influence on Indian Nationalism", font_size=54, color="#7c3aed").scale_to_fit_width(13).to_edge(UP, buff=0.5)
+        definition_box = RoundedRectangle(width=13, height=2, color="#7c3aed").next_to(title, DOWN, buff=0.5)
+        definition = Text("Shivaji's legacy continues to inspire Indian nationalism today.", font_size=24).scale_to_fit_width(12).move_to(definition_box)
+        key_points = VGroup(
+            Text("• Shivaji's resistance to Mughal rule inspired the Indian national movement.", font_size=18),
+            Text("• His promotion of Hinduism and Marathi culture continues to shape Indian identity.", font_size=18),
+            Text("• Shivaji's legacy is still celebrated in India today.", font_size=18)
+        ).arrange(DOWN, aligned_edge=LEFT, buff=0.3)
+        key_points.next_to(definition_box, DOWN, buff=0.5)
+        
+        self.play(Write(title), run_time=1)
+        self.wait(0.5)
+        self.play(FadeIn(definition_box), Write(definition), run_time=1.5)
+        self.wait(1.5)  
+        self.play(Write(key_points[0]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[1]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[2]), run_time=1)
+        self.wait(2)  
+        self.wait(10.4)  # Sync: audio=21.9s
+        self.play(*[FadeOut(mob) for mob in self.mobjects], run_time=0.5)======================================================================
+[ManimCoderNode] Generated 133 lines of Manim code[ManimCoderNode] Saved to generated_video.py✅ Injected FFmpeg path: C:\Users\Admin\anaconda3\envs\tts\Lib\site-packages\static_ffmpeg\bin\win32
+======================================================================🎥RENDERING VIDEO======================================================================Running command: C:\Users\Admin\anaconda3\envs\tts\python.exe -m manim -ql --media_dir ./medias -o generated_video generated_video.py VideoScene[Manim] Manim Community v0.19.1[Manim] Animation 0: Write(Text('Who was Shivaji Maharaj?')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 0: Write(Text('Who was Shivaji Maharaj?')):  87%|########6 | 13/15 [00:00<00:00, 118.83it/s][Manim] [01/04/26 15:59:09] INFO     Animation 0 : Partial     scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\1584[Manim] 795214_54035681_223132457[Manim] .mp4'[Manim] INFO     Animation 1 : Partial     scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2341082278_1740153[Manim] 246.mp4'[Manim] Animation 2: FadeIn(RoundedRectangle), etc.:   0%|          | 0/23 [00:00<?, ?it/s][Manim] Animation 2: FadeIn(RoundedRectangle), etc.:  26%|##6       | 6/23 [00:00<00:00, 54.18it/s][Manim] Animation 2: FadeIn(RoundedRectangle), etc.:  52%|#####2    | 12/23 [00:00<00:00, 47.06it/s][Manim] Animation 2: FadeIn(RoundedRectangle), etc.:  74%|#######3  | 17/23 [00:00<00:00, 35.15it/s][Manim] Animation 2: FadeIn(RoundedRectangle), etc.:  91%|#########1| 21/23 [00:00<00:00, 34.13it/s][Manim] [01/04/26 15:59:11] INFO     Animation 2 : Partial     scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_1146959753_2472432[Manim] 48.mp4'[Manim] [01/04/26 15:59:12] INFO     Animation 3 : Partial     scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4249682336_4060584[Manim] 150.mp4'[Manim] Animation 4: Write(Text('� Born in 1630 in Shivneri Fort, Maharashtra.')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 4: Write(Text('� Born in 1630 in Shivneri Fort, Maharashtra.')):  67%|######6   | 10/15 [00:00<00:00, 93.07it/s][Manim] [01/04/26 15:59:13] INFO     Animation 4 : Partial     scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_953832121_16623037[Manim] 86.mp4'[Manim] [01/04/26 15:59:14] INFO     Animation 5 : Partial     scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4071516364_1487119[Manim] 265.mp4'[Manim] Animation 6: Write(Text('� Son of Shahaji Bhonsle and Jijabai, a devout Hindu woman.')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 6: Write(Text('� Son of Shahaji Bhonsle and Jijabai, a devout Hindu woman.')):  60%|######    | 9/15 [00:00<00:00, 78.38it/s][Manim] [01/04/26 15:59:16] INFO     Animation 6 : Partial     scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_1108400318_2141452[Manim] 849.mp4'[Manim] [01/04/26 15:59:17] INFO     Animation 7 : Partial     scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4071516364_1717100[Manim] 587.mp4'[Manim] Animation 8: Write(Text("� Influenced by his mother's strong character and education in martial arts and politics.")):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 8: Write(Text("� Influenced by his mother's strong character and education in martial arts and politics.")):  40%|####      | 6/15 [00:00<00:00, 58.29it/s][Manim] Animation 8: Write(Text("� Influenced by his mother's strong character and education in martial arts and politics.")):  80%|########  | 12/15 [00:00<00:00, 46.97it/s][Manim] [01/04/26 15:59:19] INFO     Animation 8 : Partial     scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_1979429940_1338576[Manim] 387.mp4'[Manim] [01/04/26 15:59:21] INFO     Animation 9 : Partial     scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4247107814_1475778[Manim] 029.mp4'[Manim] [01/04/26 15:59:23] INFO     Animation 10 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_1488546209_3974737[Manim] 178.mp4'[Manim] Animation 11: FadeOut(Text('Who was Shivaji Maharaj?')), etc.:   0%|          | 0/8 [00:00<?, ?it/s][Manim] Animation 11: FadeOut(Text('Who was Shivaji Maharaj?')), etc.:  25%|##5       | 2/8 [00:00<00:00, 11.97it/s][Manim] Animation 11: FadeOut(Text('Who was Shivaji Maharaj?')), etc.:  50%|#####     | 4/8 [00:00<00:00, 11.73it/s][Manim] Animation 11: FadeOut(Text('Who was Shivaji Maharaj?')), etc.:  75%|#######5  | 6/8 [00:00<00:00, 11.85it/s][Manim] Animation 11: FadeOut(Text('Who was Shivaji Maharaj?')), etc.: 100%|##########| 8/8 [00:00<00:00, 11.58it/s][Manim] [01/04/26 15:59:26] INFO     Animation 11 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_42882520_190332294[Manim] 2.mp4'[Manim] Animation 12: Write(Text('Rise to Power')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] [01/04/26 15:59:28] INFO     Animation 12 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2039445792_2231324[Manim] 57.mp4'[Manim] INFO     Animation 13 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2341082278_3273428[Manim] 048.mp4'[Manim] Animation 14: FadeIn(RoundedRectangle), etc.:   0%|          | 0/23 [00:00<?, ?it/s][Manim] Animation 14: FadeIn(RoundedRectangle), etc.:  35%|###4      | 8/23 [00:00<00:00, 69.44it/s][Manim] Animation 14: FadeIn(RoundedRectangle), etc.:  65%|######5   | 15/23 [00:00<00:00, 58.21it/s][Manim] Animation 14: FadeIn(RoundedRectangle), etc.:  91%|#########1| 21/23 [00:00<00:00, 51.72it/s][Manim] [01/04/26 15:59:30] INFO     Animation 14 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_1846064405_9962323[Manim] 70.mp4'[Manim] INFO     Animation 15 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4249682336_1135543[Manim] 510.mp4'[Manim] Animation 16: Write(Text('� Formed alliances with other Maratha leaders to expand his territory.')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 16: Write(Text('� Formed alliances with other Maratha leaders to expand his territory.')):  53%|#####3    | 8/15 [00:00<00:00, 68.98it/s][Manim] Animation 16: Write(Text('� Formed alliances with other Maratha leaders to expand his territory.')): 100%|##########| 15/15 [00:00<00:00, 56.91it/s][Manim] [01/04/26 15:59:32] INFO     Animation 16 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_1488932371_3416663[Manim] 186.mp4'[Manim] INFO     Animation 17 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4071516364_1059176[Manim] 48.mp4'[Manim] Animation 18: Write(Text('� Conquered territories from Mughals and Bijapur through innovative military strategies.')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 18: Write(Text('� Conquered territories from Mughals and Bijapur through innovative military strategies.')):  47%|####6     | 7/15 [00:00<00:00, 58.35it/s][Manim] Animation 18: Write(Text('� Conquered territories from Mughals and Bijapur through innovative military strategies.')):  87%|########6 | 13/15 [00:00<00:00, 47.10it/s][Manim] [01/04/26 15:59:35] INFO     Animation 18 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_3165425783_8813972[Manim] 92.mp4'[Manim] [01/04/26 15:59:36] INFO     Animation 19 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4071516364_2936473[Manim] 693.mp4'[Manim] Animation 20: Write(Text('� Established the Maratha Empire, which became a major power in India.')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 20: Write(Text('� Established the Maratha Empire, which became a major power in India.')):  53%|#####3    | 8/15 [00:00<00:00, 68.79it/s][Manim] Animation 20: Write(Text('� Established the Maratha Empire, which became a major power in India.')): 100%|##########| 15/15 [00:00<00:00, 54.71it/s][Manim] [01/04/26 15:59:38] INFO     Animation 20 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_748493333_29754752[Manim] 31.mp4'[Manim] [01/04/26 15:59:40] INFO     Animation 21 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4247107814_1436673[Manim] 694.mp4'[Manim] [01/04/26 15:59:42] INFO     Animation 22 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4254573842_2909670[Manim] 738.mp4'[Manim] Animation 23: FadeOut(Text('Rise to Power')), etc.:   0%|          | 0/8 [00:00<?, ?it/s][Manim] Animation 23: FadeOut(Text('Rise to Power')), etc.:  25%|##5       | 2/8 [00:00<00:00, 11.36it/s][Manim] Animation 23: FadeOut(Text('Rise to Power')), etc.:  50%|#####     | 4/8 [00:00<00:00, 11.17it/s][Manim] Animation 23: FadeOut(Text('Rise to Power')), etc.:  75%|#######5  | 6/8 [00:00<00:00, 11.16it/s][Manim] Animation 23: FadeOut(Text('Rise to Power')), etc.: 100%|##########| 8/8 [00:00<00:00, 11.09it/s][Manim] [01/04/26 15:59:46] INFO     Animation 23 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2386706441_3630641[Manim] 088.mp4'[Manim] Animation 24: Write(Text('Military Strategies and Tactics')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 24: Write(Text('Military Strategies and Tactics')):  80%|########  | 12/15 [00:00<00:00, 108.33it/s][Manim] [01/04/26 15:59:47] INFO     Animation 24 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_539309471_22313245[Manim] 7.mp4'[Manim] [01/04/26 15:59:48] INFO     Animation 25 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2341082278_2799623[Manim] 747.mp4'[Manim] Animation 26: FadeIn(RoundedRectangle), etc.:   0%|          | 0/23 [00:00<?, ?it/s][Manim] Animation 26: FadeIn(RoundedRectangle), etc.:  35%|###4      | 8/23 [00:00<00:00, 69.60it/s][Manim] Animation 26: FadeIn(RoundedRectangle), etc.:  65%|######5   | 15/23 [00:00<00:00, 58.62it/s][Manim] Animation 26: FadeIn(RoundedRectangle), etc.:  91%|#########1| 21/23 [00:00<00:00, 52.29it/s][Manim] [01/04/26 15:59:49] INFO     Animation 26 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2273922464_3203443[Manim] 465.mp4'[Manim] [01/04/26 15:59:50] INFO     Animation 27 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4249682336_2881374[Manim] 457.mp4'[Manim] Animation 28: Write(Text('� Used guerrilla warfare and hit-and-run tactics to outmaneuver his enemies.')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 28: Write(Text('� Used guerrilla warfare and hit-and-run tactics to outmaneuver his enemies.')):  47%|####6     | 7/15 [00:00<00:00, 66.19it/s][Manim] Animation 28: Write(Text('� Used guerrilla warfare and hit-and-run tactics to outmaneuver his enemies.')):  93%|#########3| 14/15 [00:00<00:00, 53.32it/s][Manim] [01/04/26 15:59:52] INFO     Animation 28 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_893916221_33089857[Manim] 15.mp4'[Manim] INFO     Animation 29 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4071516364_8972702[Manim] 09.mp4'[Manim] Animation 30: Write(Text('� Made effective use of cavalry and infantry in his battles.')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 30: Write(Text('� Made effective use of cavalry and infantry in his battles.')):  60%|######    | 9/15 [00:00<00:00, 79.51it/s][Manim] [01/04/26 15:59:54] INFO     Animation 30 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_982499084_30947031[Manim] 20.mp4'[Manim] [01/04/26 15:59:55] INFO     Animation 31 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4071516364_1065097[Manim] 640.mp4'[Manim] Animation 32: Write(Text('� Developed innovative fortifications to protect his territories.')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 32: Write(Text('� Developed innovative fortifications to protect his territories.')):  53%|#####3    | 8/15 [00:00<00:00, 71.54it/s][Manim] [01/04/26 15:59:58] INFO     Animation 32 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2100510225_2255166[Manim] 798.mp4'[Manim] [01/04/26 15:59:59] INFO     Animation 33 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4247107814_2109515[Manim] 070.mp4'[Manim] [01/04/26 16:00:01] INFO     Animation 34 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_3628873901_3521031[Manim] 091.mp4'[Manim] Animation 35: FadeOut(Text('Military Strategies and Tactics')), etc.:   0%|          | 0/8 [00:00<?, ?it/s][Manim] Animation 35: FadeOut(Text('Military Strategies and Tactics')), etc.:  25%|##5       | 2/8 [00:00<00:00, 11.87it/s][Manim] Animation 35: FadeOut(Text('Military Strategies and Tactics')), etc.:  50%|#####     | 4/8 [00:00<00:00, 11.10it/s][Manim] Animation 35: FadeOut(Text('Military Strategies and Tactics')), etc.:  75%|#######5  | 6/8 [00:00<00:00, 10.29it/s][Manim] Animation 35: FadeOut(Text('Military Strategies and Tactics')), etc.: 100%|##########| 8/8 [00:00<00:00, 10.27it/s][Manim] [01/04/26 16:00:05] INFO     Animation 35 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2684703379_3571735[Manim] 766.mp4'[Manim] Animation 36: Write(Text('Legacy and Impact')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 36: Write(Text('Legacy and Impact')):  93%|#########3| 14/15 [00:00<00:00, 131.42it/s][Manim] [01/04/26 16:00:07] INFO     Animation 36 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_3345284261_2231324[Manim] 57.mp4'[Manim] INFO     Animation 37 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2341082278_2486123[Manim] 690.mp4'[Manim] Animation 38: FadeIn(RoundedRectangle), etc.:   0%|          | 0/23 [00:00<?, ?it/s][Manim] Animation 38: FadeIn(RoundedRectangle), etc.:  30%|###       | 7/23 [00:00<00:00, 61.09it/s][Manim] Animation 38: FadeIn(RoundedRectangle), etc.:  61%|######    | 14/23 [00:00<00:00, 51.29it/s][Manim] Animation 38: FadeIn(RoundedRectangle), etc.:  87%|########6 | 20/23 [00:00<00:00, 44.52it/s][Manim] [01/04/26 16:00:09] INFO     Animation 38 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2941821483_1091615[Manim] 382.mp4'[Manim] INFO     Animation 39 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4249682336_9429380[Manim] 70.mp4'[Manim] Animation 40: Write(Text('� Unified India and resisted Mughal rule.')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 40: Write(Text('� Unified India and resisted Mughal rule.')):  60%|######    | 9/15 [00:00<00:00, 84.37it/s][Manim] [01/04/26 16:00:11] INFO     Animation 40 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2602401861_9900509[Manim] 50.mp4'[Manim] [01/04/26 16:00:12] INFO     Animation 41 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4071516364_2692151[Manim] 021.mp4'[Manim] Animation 42: Write(Text('� Promoted Hinduism and Marathi culture.')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 42: Write(Text('� Promoted Hinduism and Marathi culture.')):  60%|######    | 9/15 [00:00<00:00, 87.95it/s][Manim] [01/04/26 16:00:13] INFO     Animation 42 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_3431598635_2228470[Manim] 601.mp4'[Manim] [01/04/26 16:00:14] INFO     Animation 43 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4071516364_3590577[Manim] 793.mp4'[Manim] Animation 44: Write(Text('� Inspired future Indian leaders, including Chhatrapati Sambhaji.')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 44: Write(Text('� Inspired future Indian leaders, including Chhatrapati Sambhaji.')):  47%|####6     | 7/15 [00:00<00:00, 66.84it/s][Manim] Animation 44: Write(Text('� Inspired future Indian leaders, including Chhatrapati Sambhaji.')):  93%|#########3| 14/15 [00:00<00:00, 52.62it/s][Manim] [01/04/26 16:00:17] INFO     Animation 44 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_1497257336_3021217[Manim] 849.mp4'[Manim] [01/04/26 16:00:18] INFO     Animation 45 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4247107814_1404340[Manim] 148.mp4'[Manim] [01/04/26 16:00:20] INFO     Animation 46 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_3731065665_3897584[Manim] 294.mp4'[Manim] Animation 47: FadeOut(Text('Legacy and Impact')), etc.:   0%|          | 0/8 [00:00<?, ?it/s][Manim] Animation 47: FadeOut(Text('Legacy and Impact')), etc.:  25%|##5       | 2/8 [00:00<00:00, 12.96it/s][Manim] Animation 47: FadeOut(Text('Legacy and Impact')), etc.:  50%|#####     | 4/8 [00:00<00:00, 12.87it/s][Manim] Animation 47: FadeOut(Text('Legacy and Impact')), etc.:  75%|#######5  | 6/8 [00:00<00:00, 12.58it/s][Manim] Animation 47: FadeOut(Text('Legacy and Impact')), etc.: 100%|##########| 8/8 [00:00<00:00, 12.09it/s][Manim] [01/04/26 16:00:23] INFO     Animation 47 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_993531319_34493694[Manim] 73.mp4'[Manim] Animation 48: Write(Text("Real World Applications - Shivaji's Influence on Indian Nationalism")):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 48: Write(Text("Real World Applications - Shivaji's Influence on Indian Nationalism")):  47%|####6     | 7/15 [00:00<00:00, 67.29it/s][Manim] Animation 48: Write(Text("Real World Applications - Shivaji's Influence on Indian Nationalism")):  93%|#########3| 14/15 [00:00<00:00, 53.66it/s][Manim] [01/04/26 16:00:26] INFO     Animation 48 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2765330252_2231324[Manim] 57.mp4'[Manim] INFO     Animation 49 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2341082278_1276068[Manim] 344.mp4'[Manim] Animation 50: FadeIn(RoundedRectangle), etc.:   0%|          | 0/23 [00:00<?, ?it/s][Manim] Animation 50: FadeIn(RoundedRectangle), etc.:  35%|###4      | 8/23 [00:00<00:00, 73.43it/s][Manim] Animation 50: FadeIn(RoundedRectangle), etc.:  70%|######9   | 16/23 [00:00<00:00, 53.98it/s][Manim] Animation 50: FadeIn(RoundedRectangle), etc.:  96%|#########5| 22/23 [00:00<00:00, 47.00it/s][Manim] [01/04/26 16:00:28] INFO     Animation 50 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_3188528188_1902557[Manim] 058.mp4'[Manim] [01/04/26 16:00:29] INFO     Animation 51 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4249682336_2123150[Manim] 138.mp4'[Manim] Animation 52: Write(Text("� Shivaji's resistance to Mughal rule inspired the Indian national movement.")):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 52: Write(Text("� Shivaji's resistance to Mughal rule inspired the Indian national movement.")):  47%|####6     | 7/15 [00:00<00:00, 60.30it/s][Manim] Animation 52: Write(Text("� Shivaji's resistance to Mughal rule inspired the Indian national movement.")):  93%|#########3| 14/15 [00:00<00:00, 48.73it/s][Manim] [01/04/26 16:00:31] INFO     Animation 52 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4199233509_4163416[Manim] 614.mp4'[Manim] [01/04/26 16:00:32] INFO     Animation 53 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4071516364_1707463[Manim] 829.mp4'[Manim] Animation 54: Write(Text('� His promotion of Hinduism and Marathi culture continues to shape Indian identity.')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 54: Write(Text('� His promotion of Hinduism and Marathi culture continues to shape Indian identity.')):  40%|####      | 6/15 [00:00<00:00, 59.43it/s][Manim] Animation 54: Write(Text('� His promotion of Hinduism and Marathi culture continues to shape Indian identity.')):  80%|########  | 12/15 [00:00<00:00, 43.93it/s][Manim] [01/04/26 16:00:35] INFO     Animation 54 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_1660087904_1536044[Manim] 969.mp4'[Manim] [01/04/26 16:00:37] INFO     Animation 55 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4071516364_1438182[Manim] 881.mp4'[Manim] Animation 56: Write(Text("� Shivaji's legacy is still celebrated in India today.")):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 56: Write(Text("� Shivaji's legacy is still celebrated in India today.")):  53%|#####3    | 8/15 [00:00<00:00, 76.34it/s][Manim] [01/04/26 16:00:39] INFO     Animation 56 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_128470692_41061135[Manim] 55.mp4'[Manim] [01/04/26 16:00:41] INFO     Animation 57 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4247107814_4236993[Manim] 913.mp4'[Manim] [01/04/26 16:00:44] INFO     Animation 58 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_1804432897_1347183[Manim] 428.mp4'[Manim] Animation 59: FadeOut(Text("Real World Applications - Shivaji's Influence on Indian Nationalism")), etc.:   0%|          | 0/8 [00:00<?, ?it/s][Manim] Animation 59: FadeOut(Text("Real World Applications - Shivaji's Influence on Indian Nationalism")), etc.:  12%|#2        | 1/8 [00:00<00:00,  9.88it/s][Manim] Animation 59: FadeOut(Text("Real World Applications - Shivaji's Influence on Indian Nationalism")), etc.:  25%|##5       | 2/8 [00:00<00:00,  9.08it/s][Manim] Animation 59: FadeOut(Text("Real World Applications - Shivaji's Influence on Indian Nationalism")), etc.:  38%|###7      | 3/8 [00:00<00:00,  9.09it/s][Manim] Animation 59: FadeOut(Text("Real World Applications - Shivaji's Influence on Indian Nationalism")), etc.:  50%|#####     | 4/8 [00:00<00:00,  8.67it/s][Manim] Animation 59: FadeOut(Text("Real World Applications - Shivaji's Influence on Indian Nationalism")), etc.:  62%|######2   | 5/8 [00:00<00:00,  8.26it/s][Manim] Animation 59: FadeOut(Text("Real World Applications - Shivaji's Influence on Indian Nationalism")), etc.:  75%|#######5  | 6/8 [00:00<00:00,  8.26it/s][Manim] Animation 59: FadeOut(Text("Real World Applications - Shivaji's Influence on Indian Nationalism")), etc.:  88%|########7 | 7/8 [00:00<00:00,  8.24it/s][Manim] Animation 59: FadeOut(Text("Real World Applications - Shivaji's Influence on Indian Nationalism")), etc.: 100%|##########| 8/8 [00:00<00:00,  8.30it/s][Manim] [01/04/26 16:00:48] INFO     Animation 59 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_1586227297_2595418[Manim] 329.mp4'[Manim] INFO     Combining to Movie file.  scene_file_writer.py:740[Manim] [01/04/26 16:00:52] WARNING  Some options were not     scene_file_writer.py:802[Manim] used: {'shortest': '1',[Manim] 'metadata':[Manim] 'comment=Rendered with[Manim] Manim Community v0.19.1'}[Manim] INFO                               scene_file_writer.py:887[Manim] File ready at[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\generated_[Manim] video.mp4'[Manim] INFO     Rendered VideoScene                   scene.py:279[Manim] Played 60 animations
+✅ Rendering successful!
+============================================================VIDEO CONTENT PLAN============================================================
+TOPIC: Introduction to Shivaji Maharaj
+TARGET AUDIENCE: General audience with some knowledge of Indian history
+INTENT: Understand the life and significance of Shivaji Maharaj
+CONTENT OUTLINE:------------------------------------------------------------
+Early Life  > Shivaji's birth, family, and upbringing    - Birth and family background    - Influence of his mother Jijabai    - Early education and training
+Rise to Power  > Shivaji's conquests and establishment of the Maratha Empire    - Initial successes and alliances    - Conquest of territories from Mughals and Bijapur    - Establishment of the Maratha Empire
+Military Strategies and Tactics  > Shivaji's innovative military approaches    - Guerrilla warfare and hit-and-run tactics    - Use of cavalry and infantry    - Innovative use of fortifications
+Legacy and Impact  > Shivaji's lasting influence on Indian history and culture    - Unification of India and resistance to Mughal rule    - Promotion of Hinduism and Marathi culture    - Inspiration to future Indian leaders
+============================================================
+MANIM SCENE PLAN============================================================
+============================================================
+GENERATED MANIM CODE============================================================File: generated_video.pyLines: 133Size: 7462 characters
+To render:  manim -pql --media_dir ./medias -o video generated_video.py============================================================
