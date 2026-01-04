@@ -1,52 +1,32 @@
 # Python
 __pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-*.egg-info/
-.installed.cfg
-*.egg
-
-# Virtual environments
-venv/
-venv311/
-ENV/
-env/
-.venv/
-
-# Environment variables
+*.pyc
+*.pyo
 .env
-.env.local
-
-# Manim output
-media/
-audio/
-
-# IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Project-specific
-llm_outputs.txt
-output.txt
-log.txt
-
+venv/
+.env/
 
 # OS
 .DS_Store
 Thumbs.db
+
+# Media outputs (VERY IMPORTANT)
+medias/
+audio/
+*.mp4
+*.wav
+*.svg
+
+# Video rendering temp files
+partial_movie_files/
+final_video_test.mp4
+
+# Logs / debug
+debug_trace.txt
+
+# Node / frontend
+node_modules/
+
+# IDE
+.vscode/
+.idea/

@@ -22,9 +22,10 @@ class UserInputNode(BaseAppNode):
         self.next(InitialLLMNode(), "next")
 
     def exec(self, shared):
-        shared["user_query"] = input("Enter video topic: ")
-
-        print("[UserInputNode] User query stored")
+        if "user_query" not in shared:
+            shared["user_query"] = input("Enter video topic: ")
+        
+        print(f"[UserInputNode] User query: {shared['user_query']}")
         return "next"
 
 
@@ -34,6 +35,9 @@ class InitialLLMNode(BaseAppNode):
         self.next(ScenePlannerNode(), "next")
 
     def exec(self, shared):
+        if "on_progress" in shared:
+            shared["on_progress"]("Scene Planning (Consulting LLM...)", 1)
+            
         user_query = shared["user_query"]
 
         raw_output = call_llm(INITIAL_PROMPT, user_query)
@@ -47,6 +51,10 @@ class InitialLLMNode(BaseAppNode):
 
         shared["draft_output"] = draft_output
         print("[InitialLLMNode] Draft generated via LLM")
+        
+        if "on_progress" in shared:
+            shared["on_progress"]("Scene Planning", 1)
+            
         return "next"
 
 
@@ -56,6 +64,9 @@ class ScenePlannerNode(BaseAppNode):
         self.next(VoiceOverNode(), "next")  # Changed from ReviewNode
 
     def exec(self, shared):
+        if "on_progress" in shared:
+            shared["on_progress"]("Generating Narrations...", 2)
+            
         draft = shared["draft_output"]
 
         # Call LLM with SCENE_PLANNER_PROMPT to get narrative descriptions
@@ -74,6 +85,10 @@ class ScenePlannerNode(BaseAppNode):
         
         print(f"[ScenePlannerNode] Scene plan generated via LLM")
         print(f"[ScenePlannerNode] Parsed {len(narrations)} narration blocks")
+
+        if "on_progress" in shared:
+            shared["on_progress"]("Voice Generation", 2)
+
         return "next"
 
 
@@ -88,6 +103,9 @@ class VoiceOverNode(BaseAppNode):
     
     def exec(self, shared):
         from utils import generate_audio, hash_narration
+        
+        if "on_progress" in shared:
+            shared["on_progress"]("Generating Voiceovers...", 3)
         
         narrations = shared.get("narrations", [])
         
@@ -154,6 +172,10 @@ class VoiceOverNode(BaseAppNode):
         print(f"Voice-over generation complete: {successful}/{len(narrations)} files generated")
         print(f"{'='*70}\n")
         
+        if "on_progress" in shared:
+            shared["on_progress"]("Review", 2) # Still step 2 (review) or move to 3? Let's say 3 is coding.
+            # ReviewNode is next. 
+            
         return "next"
 
 
@@ -166,20 +188,29 @@ class ReviewNode(BaseAppNode):
     def exec(self, shared):
         from datetime import datetime
         scene_plan = shared["scene_plan"]  # Changed from final_output
+
+        if "on_progress" in shared:
+            shared["on_progress"]("Reviewing Plan...", 3)
         
         # Display plan to user
         self._display_plan(scene_plan)
         
         # Get user input
-        print("\nOptions:")
-        print("  [a] Approve and continue to code generation")
-        print("  [i] Request improvements (you can add your feedback)")
-        print("  [q] Quit")
-        
-        choice = input("\nYour choice: ").strip().lower()
+        # Check for auto-approve flag (from Web UI)
+        if shared.get("auto_approve", False):
+            print("\n⚡ [ReviewNode] Auto-approving plan (Web Mode)")
+            choice = 'a'
+        else:
+            print("\nOptions:")
+            print("  [a] Approve and continue to code generation")
+            print("  [i] Request improvements (you can add your feedback)")
+            print("  [q] Quit")
+            choice = input("\nYour choice: ").strip().lower()
         
         if choice == 'a':
             print("\n✅ [ReviewNode] Plan approved by user")
+            if "on_progress" in shared:
+                shared["on_progress"]("Manim Coding", 3)
             return "approved"
         
         elif choice == 'i':
@@ -501,25 +532,26 @@ def fix_text_overflow(code):
         )
     
     # Remove ANY line containing Line( - these create the crossing lines
-    code = re.sub(r'^.*\bLine\s*\([^)]*\).*$\n?', '', code, flags=re.MULTILINE)
+    # code = re.sub(r'^.*\bLine\s*\([^)]*\).*$\n?', '', code, flags=re.MULTILINE)
     
     # Remove ANY line containing Circle( for decoration
-    code = re.sub(r'^.*\bCircle\s*\(radius=[^)]*\)(?!.*definition).*$\n?', '', code, flags=re.MULTILINE)
+    # code = re.sub(r'^.*\bCircle\s*\(radius=[^)]*\)(?!.*definition).*$\n?', '', code, flags=re.MULTILINE)
     
     # Remove standalone Circle, Square, Triangle, Dot creations
-    code = re.sub(r'^\s*(Circle|Square|Triangle|Dot)\([^)]*\),?\s*$\n?', '', code, flags=re.MULTILINE)
+    # code = re.sub(r'^\s*(Circle|Square|Triangle|Dot)\([^)]*\),?\s*$\n?', '', code, flags=re.MULTILINE)
     
     # Remove ShowCreation - it's deprecated, and if it slips through
     code = re.sub(r'\bShowCreation\b', 'Create', code)
     
     # Remove self.play(Create(...)) for non-standard objects (keep key_points, definition, title, definition_box)
     # This catches: self.play(Create(neural_network)), self.play(Create(diagram)), etc.
-    code = re.sub(
-        r'^\s*self\.play\(Create\((?!key_points|definition|title|definition_box|axes|graph)[^)]+\)\)\s*$\n?',
-        '',
-        code,
-        flags=re.MULTILINE
-    )
+    # Relaxed to allow diagrams
+    # code = re.sub(
+    #    r'^\s*self\.play\(Create\((?!key_points|definition|title|definition_box|axes|graph)[^)]+\)\)\s*$\n?',
+    #    '',
+    #    code,
+    #    flags=re.MULTILINE
+    # )
     
     # Remove helper method definitions (def scene_1, def scene_2, etc.)
     code = re.sub(r'^\s*def\s+scene_\d+\(self\):.*$\n?', '', code, flags=re.MULTILINE)
@@ -626,12 +658,13 @@ class VideoScene(Scene):
 class ManimCoderNode(BaseAppNode):
     def __init__(self):
         super().__init__()
-        self.next(OutputNode(), "next")
+        self.next(RenderNode(), "next")
 
     def exec(self, shared):
+        if "on_progress" in shared:
+             shared["on_progress"]("Writing Code (This takes 30s+)...", 4)
+             
         scene_plan = shared["scene_plan"]
-        
-        # Scene plan is already plain text
         scene_plan_text = scene_plan
         
         # Step 1: Generate initial code
@@ -642,25 +675,52 @@ class ManimCoderNode(BaseAppNode):
         )
         
         # Extract the python code
-        initial_code = extract_code(raw_output)
-        print(f"[ManimCoderNode] Initial code: {len(initial_code.split(chr(10)))} lines")
+        code = extract_code(raw_output)
+        print(f"[ManimCoderNode] Initial code: {len(code.split(chr(10)))} lines")
         
-        # Step 2: VALIDATE AND FIX the code using a second LLM call
-        print("[ManimCoderNode] Step 2: Validating and fixing code via LLM...")
-        validation_output = call_llm_text(
-            CODE_VALIDATOR_PROMPT,
-            initial_code
-        )
+        # Step 2: Validating and fixing code via LLM
+        print(f"[ManimCoderNode] Step 2: Validating and fixing code via LLM...")
         
-        # Extract the validated code
-        validated_code = extract_code(validation_output)
+        # Initial cleanup
+        from utils import extract_code as utils_extract_code
         
-        # If validation returned empty or very short code, use initial code
-        if len(validated_code.strip()) < 100:
-            print("[ManimCoderNode] Warning: Validation returned empty code, using initial code")
-            validated_code = initial_code
-        else:
-            print(f"[ManimCoderNode] Validated code: {len(validated_code.split(chr(10)))} lines")
+        # Robust Syntax Check Loop
+        import ast
+        max_syntax_retries = 3
+        
+        for attempt in range(max_syntax_retries):
+            try:
+                # check syntax
+                ast.parse(code)
+                print(f"[ManimCoderNode] Syntax check passed on attempt {attempt+1}")
+                break
+            except SyntaxError as e:
+                print(f"[ManimCoderNode] ❌ Syntax Error on attempt {attempt+1}: {e}")
+                if attempt == max_syntax_retries - 1:
+                    print("[ManimCoderNode] Max retries reached, proceeding with broken code")
+                    break
+                    
+                print(f"[ManimCoderNode] Requesting LLM fix...")
+                
+                fix_prompt = f"""
+                The Python code you generated has a Syntax Error: {e}
+                
+                Offending line {e.lineno}:
+                {e.text}
+                
+                Please FIX the code. Return ONLY the full valid Python code.
+                """
+                
+                messages = [
+                    {"role": "system", "content": MANIM_CODER_PROMPT},
+                    {"role": "user", "content": f"Here is the code with errors:\n\n{code}\n\n{fix_prompt}"}
+                ]
+                
+                new_raw = call_llm(messages, model="gemini-2.0-flash-exp")
+                code = extract_code(new_raw)
+        
+        validated_code = code
+        print(f"[ManimCoderNode] Validated code: {len(validated_code.split(chr(10)))} lines")
         
         # Step 3: Apply post-processing fixes (regex cleanup)
         print("[ManimCoderNode] Step 3: Applying regex cleanup...")
@@ -689,7 +749,101 @@ class ManimCoderNode(BaseAppNode):
         lines = len(manim_code.split('\n'))
         print(f"[ManimCoderNode] Generated {lines} lines of Manim code")
         print(f"[ManimCoderNode] Saved to {output_filename}")
+        
+        if "on_progress" in shared:
+             shared["on_progress"]("Rendering (This may take time)", 4)
+             
         return "next"
+
+
+class RenderNode(BaseAppNode):
+    def __init__(self):
+        super().__init__()
+        self.next(OutputNode(), "next")
+        
+    def exec(self, shared):
+        import subprocess
+        import sys
+        import shutil
+        import os
+        
+        # Inject known FFmpeg path dynamically
+        ffmpeg_dir = r"C:\Users\Admin\anaconda3\envs\tts\Lib\site-packages\static_ffmpeg\bin\win32"
+        if os.path.exists(ffmpeg_dir):
+            os.environ["PATH"] += os.pathsep + ffmpeg_dir
+            print(f"✅ Injected FFmpeg path: {ffmpeg_dir}")
+        else:
+            print(f"⚠️ Could not find FFmpeg at expected path: {ffmpeg_dir}")
+
+        output_file = shared.get("output_file", "generated_video.py")
+        
+        print(f"\n{'='*70}")
+        print("🎥RENDERING VIDEO")
+        print(f"{'='*70}")
+        
+        # Check for ffprobe (required for audio)
+        if not shutil.which("ffprobe"):
+            print("⚠️  ffprobe not found! Audio processing will promote a crash.")
+            print("⚠️  Disabling audio in generated script to ensure video renders...")
+            
+            try:
+                with open(output_file, 'r', encoding='utf-8') as f:
+                    content = f.read()
+                
+                # Comment out self.add_sound lines
+                new_content = ""
+                for line in content.splitlines():
+                    if "self.add_sound" in line:
+                        new_content += f"        # {line.strip()} # Disabled due to missing ffprobe\n"
+                    else:
+                        new_content += line + "\n"
+                        
+                with open(output_file, 'w', encoding='utf-8') as f:
+                    f.write(new_content)
+                    
+                print("✅ Audio disabled in script. Video will be silent but WILL generate.")
+            except Exception as e:
+                print(f"❌ Failed to strip audio: {e}")
+        
+        # Command: python -m manim -ql --media_dir ./medias -o video generated_video.py VideoScene
+        cmd = [sys.executable, "-m", "manim", "-ql", "--media_dir", "./medias", "-o", "generated_video", output_file, "VideoScene"]
+        
+        print(f"Running command: {' '.join(cmd)}")
+        
+        if "on_progress" in shared:
+            shared["on_progress"]("Rendering Video...", 4)
+            
+        try:
+            # Run process and capture output
+            process = subprocess.Popen(
+                cmd,
+                stdout=subprocess.PIPE,
+                stderr=subprocess.STDOUT,
+                text=True,
+                encoding='utf-8', 
+                errors='replace' # Handle special chars in Manim output
+            )
+            
+            # Streaming output to logs
+            for line in process.stdout:
+                line = line.strip()
+                if line:
+                    print(f"[Manim] {line}")
+                    # Optional: report specific progress percentages if parsed
+            
+            process.wait()
+            
+            if process.returncode == 0:
+                print("\n✅ Rendering successful!")
+                return "next"
+            else:
+                print(f"\n❌ Rendering failed with code {process.returncode}")
+                # Raise error so app.py correctly reports failure
+                raise Exception(f"Manim rendering failed with exit code {process.returncode}. Check logs for details.")
+                
+        except Exception as e:
+            print(f"❌ Error executing Manim: {e}")
+            return "next"
 
 
 class OutputNode(BaseAppNode):

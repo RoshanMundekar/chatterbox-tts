@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YT-Agent | AI Video Generator</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Tailwind Config for Custom Colors -->
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#f5f3ff',
+                            100: '#ede9fe',
+                            200: '#ddd6fe',
+                            300: '#c4b5fd',
+                            400: '#a78bfa',
+                            500: '#8b5cf6',
+                            600: '#7c3aed',
+                            700: '#6d28d9',
+                            800: '#5b21b6',
+                            900: '#4c1d95',
+                            950: '#2e1065',
+                        }
+                    },
+                    animation: {
+                        'pulse-glow': 'pulse-glow 2s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'float': 'float 3s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        'pulse-glow': {
+                            '0%, 100%': { opacity: 1, boxShadow: '0 0 15px rgba(139, 92, 246, 0.5)' },
+                            '50%': { opacity: .7, boxShadow: '0 0 5px rgba(139, 92, 246, 0.2)' },
+                        },
+                        'float': {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .glass-panel {
+                @apply bg-slate-800/50 backdrop-blur-xl border border-white/10 shadow-xl;
+            }
+            .input-field {
+                @apply w-full px-4 py-3 bg-slate-900 border border-slate-700 rounded-xl focus:border-brand-500 focus:ring-2 focus:ring-brand-500/20 outline-none transition-all duration-200 text-white placeholder-slate-500;
+            }
+            .btn-primary {
+                @apply w-full py-4 bg-gradient-to-r from-brand-600 to-indigo-600 hover:from-brand-500 hover:to-indigo-500 text-white font-bold rounded-xl shadow-lg shadow-brand-500/25 transition-all duration-200 transform hover:-translate-y-0.5 active:translate-y-0 border border-white/10;
+            }
+            .btn-secondary {
+                @apply px-4 py-2 bg-slate-700 hover:bg-slate-600 text-white font-medium rounded-lg transition-colors duration-200 border border-slate-600;
+            }
+            .step-line {
+                @apply absolute top-5 left-0 h-0.5 bg-slate-700 -z-10 transition-all duration-500 ease-in-out;
+            }
+        }
+        
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0f172a; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #334155; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #475569; 
+        }
+    </style>
+</head>
+
+<body
+    class="bg-[#0B0F19] text-slate-200 min-h-screen flex flex-col selection:bg-brand-500/30 selection:text-white overflow-x-hidden">
+
+    <!-- Background Decoration -->
+    <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+        <div
+            class="absolute -top-[20%] -left-[10%] w-[50%] h-[50%] bg-brand-600/10 rounded-full blur-[120px] animate-pulse">
+        </div>
+        <div
+            class="absolute top-[20%] -right-[10%] w-[40%] h-[40%] bg-indigo-600/10 rounded-full blur-[100px] animate-pulse delay-700">
+        </div>
+        <div class="absolute -bottom-[20%] left-[20%] w-[60%] h-[40%] bg-blue-600/5 rounded-full blur-[120px]"></div>
+    </div>
+
+    <!-- Header -->
+    <header
+        class="relative z-10 w-full py-6 px-4 sm:px-8 border-b border-white/5 bg-[#0B0F19]/80 backdrop-blur-md sticky top-0">
+        <div class="max-w-7xl mx-auto flex items-center justify-between">
+            <div class="flex items-center gap-3 group cursor-pointer hover:opacity-90 transition-opacity"
+                onclick="location.reload()">
+                <div
+                    class="w-10 h-10 bg-gradient-to-br from-brand-500 to-indigo-600 rounded-lg flex items-center justify-center shadow-lg shadow-brand-500/20 group-hover:shadow-brand-500/40 transition-shadow duration-300">
+                    <i class="fa-solid fa-play text-white text-lg ml-0.5"></i>
+                </div>
+                <div>
+                    <h1 class="text-xl font-bold text-white tracking-tight">YT-Agent</h1>
+                    <p class="text-xs text-brand-300 font-medium tracking-wider uppercase">AI Video Generator</p>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-4">
+                <button
+                    class="w-9 h-9 rounded-full bg-slate-800 hover:bg-slate-700 flex items-center justify-center transition-colors border border-slate-700/50">
+                    <i class="fa-brands fa-github text-slate-400 hover:text-white transition-colors"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="relative z-10 flex-grow flex flex-col items-center justify-center p-4 sm:p-8 w-full max-w-7xl mx-auto">
+
+        <!-- SECTION 1: LANDING / INPUT FORM -->
+        <section id="input-section" class="w-full max-w-2xl transition-all duration-500 ease-out transform">
+            <div class="text-center mb-10">
+                <div
+                    class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-500/10 border border-brand-500/20 text-brand-300 text-xs font-semibold uppercase tracking-wider mb-4 animate-[fade-in-up_0.6s_ease-out]">
+                    <span class="w-2 h-2 rounded-full bg-brand-400 animate-pulse"></span>
+                    Powered by Manim & LLMs
+                </div>
+                <h2 class="text-4xl sm:text-5xl font-bold text-white mb-4 leading-tight">
+                    Turn Ideas into <span
+                        class="bg-gradient-to-r from-brand-400 to-indigo-400 bg-clip-text text-transparent">Educational
+                        Videos</span>
+                </h2>
+                <p class="text-slate-400 text-lg sm:text-xl max-w-xl mx-auto leading-relaxed">
+                    Simply describe your topic, and AI will generate the script, voiceover, and animations for you.
+                </p>
+            </div>
+
+            <div class="glass-panel rounded-2xl p-1 sm:p-2 shadow-2xl shadow-black/50">
+                <div class="bg-[#0F1623] rounded-xl p-6 sm:p-8 space-y-6">
+
+                    <!-- Topic Input -->
+                    <div class="space-y-2">
+                        <label class="block text-sm font-semibold text-slate-300 ml-1">What's your video about?</label>
+                        <textarea id="topic-input" rows="2" class="input-field text-lg resize-none"
+                            placeholder="e.g. Explain Quantum Entanglement maxwell equations..." autofocus></textarea>
+                    </div>
+
+                    <!-- Config Grid -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <!-- Tone -->
+                        <div class="space-y-2">
+                            <label class="block text-sm font-semibold text-slate-300 ml-1">Tone</label>
+                            <div class="relative">
+                                <select id="tone-select" class="input-field appearance-none cursor-pointer">
+                                    <option value="educational" selected>🎓 Educational & Clear</option>
+                                    <option value="casual">😊 Casual & Fun</option>
+                                    <option value="storytelling">📖 Storytelling</option>
+                                    <option value="professional">💼 Professional & Concise</option>
+                                </select>
+                                <div
+                                    class="absolute right-4 top-1/2 -translate-y-1/2 pointer-events-none text-slate-400">
+                                    <i class="fa-solid fa-chevron-down text-xs"></i>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Duration -->
+                        <div class="space-y-2">
+                            <label class="block text-sm font-semibold text-slate-300 ml-1">
+                                Duration: <span id="duration-value" class="text-brand-400">2 min</span>
+                            </label>
+                            <div class="input-field flex items-center px-4">
+                                <span class="text-xs text-slate-500 mr-3">30s</span>
+                                <input type="range" min="0.5" max="5" step="0.5" value="2" id="duration-slider"
+                                    class="w-full h-1.5 bg-slate-700 rounded-lg appearance-none cursor-pointer accent-brand-500 hover:accent-brand-400 transition-all">
+                                <span class="text-xs text-slate-500 ml-3">5m</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pt-4">
+                        <button onclick="startGeneration()" class="btn-primary group relative overflow-hidden"
+                            id="generate-btn">
+                            <span class="relative z-10 flex items-center justify-center gap-2">
+                                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                                Generate Video
+                            </span>
+                            <div
+                                class="absolute inset-0 bg-gradient-to-r from-indigo-600 to-brand-600 opacity-0 group-hover:opacity-100 transition-opacity duration-300 ease-out">
+                            </div>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Error Message -->
+            <div id="error-message"
+                class="hidden mt-4 p-4 bg-red-500/10 border border-red-500/50 rounded-xl text-red-200 text-sm text-center animate-pulse">
+                Something went wrong. Please try again.
+            </div>
+
+            <!-- Pre-filled pills -->
+            <div
+                class="mt-8 flex justify-center gap-4 flex-wrap opacity-60 hover:opacity-100 transition-opacity duration-300">
+                <button
+                    class="px-4 py-1.5 rounded-full bg-slate-800/50 border border-slate-700 hover:border-brand-500/50 hover:bg-slate-800 hover:text-white text-slate-400 text-sm transition-all"
+                    onclick="fillExample('Pythagorean Theorem')">
+                    📐 Pythagorean Theorem
+                </button>
+                <button
+                    class="px-4 py-1.5 rounded-full bg-slate-800/50 border border-slate-700 hover:border-brand-500/50 hover:bg-slate-800 hover:text-white text-slate-400 text-sm transition-all"
+                    onclick="fillExample('How Bitcoin Works')">
+                    ₿ How Bitcoin Works
+                </button>
+                <button
+                    class="px-4 py-1.5 rounded-full bg-slate-800/50 border border-slate-700 hover:border-brand-500/50 hover:bg-slate-800 hover:text-white text-slate-400 text-sm transition-all"
+                    onclick="fillExample('Photosynthesis')">
+                    🌱 Photosynthesis
+                </button>
+            </div>
+        </section>
+
+        <!-- SECTION 2: LOADING STATE -->
+        <section id="loading-section" class="w-full max-w-3xl hidden flex-col items-center justify-center min-h-[60vh]">
+
+            <div class="text-center mb-12 animate-float">
+                <div class="relative w-24 h-24 mx-auto mb-6">
+                    <div class="absolute inset-0 rounded-full border-4 border-slate-800"></div>
+                    <div
+                        class="absolute inset-0 rounded-full border-4 border-transparent border-t-brand-500 border-r-indigo-500 animate-spin">
+                    </div>
+                    <div
+                        class="absolute inset-4 rounded-full bg-slate-800 flex items-center justify-center shadow-inner">
+                        <i class="fa-solid fa-brain text-3xl text-brand-400 animate-pulse"></i>
+                    </div>
+                </div>
+                <h3 id="loading-status" class="text-2xl font-bold text-white mb-2">Analyzing Topic...</h3>
+                <p class="text-slate-400 text-sm max-w-md mx-auto">Our AI is breaking down your topic into bite-sized
+                    educational concepts.</p>
+            </div>
+
+            <!-- Progress Stepper -->
+            <div class="w-full relative">
+                <div class="absolute top-1/2 left-0 w-full h-0.5 bg-slate-800 -z-10 -translate-y-1/2"></div>
+                <!-- Dynamic progress bar line -->
+                <div id="progress-line"
+                    class="absolute top-1/2 left-0 h-0.5 bg-gradient-to-r from-brand-600 to-indigo-500 -z-10 -translate-y-1/2 transition-all duration-700 w-[0%]">
+                </div>
+
+                <div class="flex justify-between w-full px-2" id="stepper-container">
+                    <!-- Steps injected via JS -->
+                </div>
+            </div>
+
+            <!-- Console Log -->
+            <div
+                class="mt-12 w-full max-w-lg glass-panel rounded-lg p-4 font-mono text-xs overflow-hidden h-32 relative flex flex-col">
+                <div
+                    class="absolute inset-x-0 top-0 h-4 bg-gradient-to-b from-slate-900/90 to-transparent pointer-events-none z-10">
+                </div>
+                <div id="console-output" class="text-slate-400 space-y-1 overflow-y-auto flex-1 p-2 custom-scrollbar">
+                    <div class="text-brand-400">> Initializing content agent...</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: RESULTS PAGE -->
+        <section id="results-section"
+            class="w-full hidden flex-col lg:flex-row gap-8 items-start animate-[fade-in_0.8s_ease-out]">
+
+            <!-- Main Video Column -->
+            <div class="w-full lg:w-2/3 space-y-6">
+                <!-- Video Player Placeholder -->
+                <div
+                    class="w-full aspect-video bg-black rounded-2xl overflow-hidden shadow-2xl ring-1 ring-white/10 relative group">
+                    <video id="main-video" class="w-full h-full object-contain bg-black" controls>
+                        <source id="video-source" src="" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+
+                <div class="flex items-center justify-between">
+                    <div>
+                        <h2 id="result-title" class="text-2xl font-bold text-white mb-1">Video Title</h2>
+                        <div class="flex items-center gap-3 text-sm text-slate-400">
+                            <span class="flex items-center gap-1"><i class="fa-regular fa-clock"></i> <span
+                                    id="video-duration">--:--</span></span>
+                            <span class="w-1 h-1 rounded-full bg-slate-600"></span>
+                            <span>1080p 60fps</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sidebar (Script & Assets) -->
+            <div class="w-full lg:w-1/3 space-y-4">
+                <div class="glass-panel rounded-xl p-5 h-[500px] overflow-y-auto custom-scrollbar">
+                    <h3
+                        class="text-sm font-bold text-slate-400 uppercase tracking-wider mb-4 sticky top-0 bg-slate-900/90 backdrop-blur pb-2 border-b border-slate-700/50 w-full z-10">
+                        Generation Logs
+                    </h3>
+
+                    <div id="final-logs" class="space-y-4 text-xs font-mono leading-relaxed text-slate-400">
+                        <!-- Logs will be populated here -->
+                    </div>
+                </div>
+
+                <button onclick="location.reload()" class="btn-primary">
+                    Create Another Video
+                </button>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="w-full py-6 text-center text-slate-600 text-sm relative z-10">
+        <p>&copy; 2026 YT-Agent. Built with Manim & LLMs.</p>
+    </footer>
+
+    <!-- Logic Script -->
+    <script>
+        // DOM Elements
+        const slider = document.getElementById('duration-slider');
+        const durationValue = document.getElementById('duration-value');
+        const inputSection = document.getElementById('input-section');
+        const loadingSection = document.getElementById('loading-section');
+        const resultsSection = document.getElementById('results-section');
+        const topicInput = document.getElementById('topic-input');
+        const toneSelect = document.getElementById('tone-select');
+        const resultTitle = document.getElementById('result-title');
+        const consoleOutput = document.getElementById('console-output');
+        const errorMessage = document.getElementById('error-message');
+        const stepperContainer = document.getElementById('stepper-container');
+        const progressLine = document.getElementById('progress-line');
+
+        // Steps Configuration
+        const steps = [
+            { id: 1, text: "Content Planning", icon: "fa-brain" },
+            { id: 2, text: "Scene Planning", icon: "fa-pen-nib" },
+            { id: 3, text: "Voice Generation", icon: "fa-microphone-lines" },
+            { id: 4, text: "Manim Coding", icon: "fa-code" },
+            { id: 5, text: "Rendering (Slow)", icon: "fa-film" }
+        ];
+
+        // Initialize Stepper
+        function initStepper() {
+            stepperContainer.innerHTML = '';
+            steps.forEach((step, index) => {
+                const isLast = index === steps.length - 1;
+                const html = `
+                    <div class="step-item flex flex-col items-center gap-3 opacity-50 transition-all duration-300" id="step-${index}">
+                        <div class="step-circle w-10 h-10 rounded-full bg-slate-800 border-4 border-[#0B0F19] flex items-center justify-center transition-all duration-300 z-10 relative">
+                            <i class="fa-solid ${step.icon} text-slate-400 text-xs transition-all duration-300"></i>
+                        </div>
+                        <span class="text-xs font-semibold text-slate-500 uppercase tracking-wide hidden sm:block">${step.text}</span>
+                    </div>
+                `;
+                stepperContainer.insertAdjacentHTML('beforeend', html);
+            });
+        }
+        initStepper();
+
+        // Update Slider Value
+        slider.addEventListener('input', (e) => {
+            const val = parseFloat(e.target.value);
+            if (val < 1) durationValue.innerText = "30 sec";
+            else durationValue.innerText = `${val} min`;
+        });
+
+        // Quick Input Fill
+        window.fillExample = function (text) {
+            topicInput.value = text;
+            topicInput.focus();
+        }
+
+        // --- API INTEGRATION ---
+
+        async function startGeneration() {
+            const topic = topicInput.value;
+            if (!topic) {
+                topicInput.classList.add('ring-2', 'ring-red-500');
+                setTimeout(() => topicInput.classList.remove('ring-2', 'ring-red-500'), 500);
+                return;
+            }
+
+            // UI Transition
+            document.getElementById('generate-btn').disabled = true;
+            document.getElementById('generate-btn').classList.add('opacity-50', 'cursor-not-allowed');
+            errorMessage.classList.add('hidden');
+
+            try {
+                // Call API
+                const response = await fetch('/api/generate', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        topic: topic,
+                        tone: toneSelect.value
+                    })
+                });
+
+                if (!response.ok) throw new Error("Server error");
+
+                const data = await response.json();
+
+                // Switch to Loading View
+                inputSection.classList.add('hidden');
+                loadingSection.classList.remove('hidden');
+                loadingSection.classList.add('flex');
+
+                // Start Polling
+                pollStatus();
+
+            } catch (e) {
+                console.error(e);
+                errorMessage.textContent = "Failed to start generation. Check backend.";
+                errorMessage.classList.remove('hidden');
+                document.getElementById('generate-btn').disabled = false;
+                document.getElementById('generate-btn').classList.remove('opacity-50', 'cursor-not-allowed');
+            }
+        }
+
+        async function pollStatus() {
+            try {
+                const response = await fetch('/api/status');
+                const status = await response.json();
+
+                // Update UI based on status
+                updateProgress(status);
+
+                if (status.status === 'completed') {
+                    finishGeneration(status);
+                } else if (status.status === 'error') {
+                    // Handle Error
+                    alert("Generation failed: " + status.error);
+                    location.reload();
+                } else {
+                    // Continue polling
+                    setTimeout(pollStatus, 1000);
+                }
+            } catch (e) {
+                console.error("Polling error", e);
+                setTimeout(pollStatus, 2000);
+            }
+        }
+
+        function updateProgress(status) {
+            // Update Logs
+            if (status.logs && status.logs.length > 0) {
+                // Determine new logs to append
+                // Ideally backend sends diff, but for now we just clear/re-render or track index
+                // Simple approach: show last few logs
+                consoleOutput.innerHTML = '';
+                status.logs.forEach(log => {
+                    const div = document.createElement('div');
+                    div.className = "border-l-2 border-slate-700 pl-2 py-0.5 text-xs font-mono";
+                    div.textContent = `> ${log.msg || log}`;
+                    if (log.level === 'ERROR') div.classList.add('text-red-400');
+                    else if (log.msg && log.msg.includes('Step')) div.classList.add('text-brand-400', 'font-bold');
+                    consoleOutput.appendChild(div);
+                });
+                consoleOutput.scrollTop = consoleOutput.scrollHeight;
+            }
+
+            // Update Stepper
+            if (status.current_step_index !== undefined) {
+                const stepIdx = status.current_step_index; // 0 to 4
+
+                // Enable steps up to current
+                steps.forEach((_, idx) => {
+                    const el = document.getElementById(`step-${idx}`);
+                    const circle = el.querySelector('.step-circle');
+                    const icon = el.querySelector('i');
+
+                    if (idx <= stepIdx) {
+                        el.classList.remove('opacity-50');
+                        circle.classList.remove('bg-slate-800');
+                        circle.classList.add('bg-brand-600');
+                        if (idx === stepIdx) circle.classList.add('scale-110', 'shadow-[0_0_15px_rgba(124,58,237,0.5)]');
+                        else circle.classList.remove('scale-110', 'shadow-[0_0_15px_rgba(124,58,237,0.5)]');
+
+                        icon.classList.remove('text-slate-400');
+                        icon.classList.add('text-white');
+                    }
+                });
+
+                // Update progress bar
+                const pct = Math.min(100, ((stepIdx + 0.5) / steps.length) * 100);
+                progressLine.style.width = `${pct}%`;
+
+                // Update Header text
+                if (status.logs.length > 0) {
+                    const lastLog = status.logs[status.logs.length - 1];
+                    document.getElementById('loading-status').textContent = "Processing...";
+                }
+            }
+        }
+
+        function finishGeneration(status) {
+            loadingSection.classList.add('hidden');
+            resultsSection.classList.remove('hidden');
+            resultsSection.classList.add('flex');
+
+            resultTitle.textContent = status.metadata?.topic || "Generated Video";
+
+            if (status.video_url) {
+                const video = document.getElementById('main-video');
+                const source = document.getElementById('video-source');
+                source.src = status.video_url;
+                video.load();
+                // video.play();
+            }
+
+            // Show final logs in sidebar
+            const finals = document.getElementById('final-logs');
+            finals.innerHTML = status.logs.map(l => `<div>${l}</div>`).join('');
+        }
+
+    </script>
+</body>
+
+</html>

@@ -4,3 +4,4 @@ manim
 chatterbox-tts
 torch
 torchaudio
+flask

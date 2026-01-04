@@ -111,14 +111,13 @@ EQUATIONS:
 - If no equations are needed, write: none
 
 
-VISUAL: Title + Definition Box + Key Points only. NO diagrams unless plotting a math function.
+VISUAL: Title + Definition Box + Key Points. OPTIONAL: Simple diagram (flowchart/process) using Squares and Arrows.
 ---
 ```
 
 
 ## PROHIBITIONS
-❌ Diagrams with circles/lines (neural networks, flowcharts, timelines)
-❌ Decorative shapes (squares, triangles, arrows)
+❌ Complex Neural Networks (too hard to render)
 ❌ Text longer than limits above
 ❌ GENERIC LAST SLIDES: Never use vague titles like "Examples", "Final Thoughts", "Conclusion", "Summary"
 ❌ Empty key points: Every key point must contain specific, concrete information
@@ -165,8 +164,8 @@ class VideoScene(Scene):
         # Add voice-over audio at scene start
         self.add_sound("audio/scene_1.wav")
         
-        title = Text("Title Here", font_size=54, color=BLUE).to_edge(UP, buff=0.5)
-        definition_box = RoundedRectangle(width=13, height=2, color=BLUE).next_to(title, DOWN, buff=0.5)
+        title = Text("Title Here", font_size=54, color="#7c3aed").to_edge(UP, buff=0.5)
+        definition_box = RoundedRectangle(width=13, height=2, color="#7c3aed").next_to(title, DOWN, buff=0.5)
         definition = Text("Definition line 1\\nDefinition line 2", font_size=24).scale_to_fit_width(12).move_to(definition_box)
         key_points = VGroup(
             Text("• Point 1", font_size=22),
@@ -213,12 +212,16 @@ class VideoScene(Scene):
    - Never render more than 2 bullet points
 11. Render equations using MathTex and anchor them to the bottom using to_edge(DOWN, buff=0.8).
 12. **AUDIO TIMING**: Reduce hardcoded wait() times - audio duration controls scene pacing.
+13. **VGROUP SYNTAX**: When creating VGroups, ensure proper comma placement and parentheses.
+    - BAD: `VGroup(Text("A") Text("B"))` (Missing comma)
+    - BAD: `VGroup(Text("A"),).arrange(...)` (Trailing comma issues)
+    - GOOD: `VGroup(Text("A"), Text("B")).arrange(DOWN, aligned_edge=LEFT, buff=0.3)`
 
 
 
 
 ## DO NOT USE
-Line, Circle, Square, Triangle, Dot, Arrow (decorative), neural_network, timeline, diagram, flowchart
+neural_network, timeline (keep it simple using VGroup of Squares and Arrows)
 
 ## CRITICAL: MULTI-SCENE REQUIREMENT
 You MUST generate code for ALL scenes in the scene plan (typically 5-7 scenes).
