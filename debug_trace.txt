@@ -4095,3 +4095,586 @@ MANIM SCENE PLAN============================================================
 ============================================================
 GENERATED MANIM CODE============================================================File: generated_video.pyLines: 133Size: 7462 characters
 To render:  manim -pql --media_dir ./medias -o video generated_video.py============================================================
+
+==================================================
+NEW RUN: what is ai
+
+==================================================
+[UserInputNode] User query: what is ai
+[InitialLLMNode] Draft generated via LLM[ScenePlannerNode] Scene plan generated via LLM[ScenePlannerNode] Parsed 5 narration blocks
+======================================================================🎙️  VOICE-OVER GENERATION======================================================================Generating 5 audio files using Resemble AI TTS...
+🔄 Scene 1: Narration changed, regenerating audio...   Text: "Artificial Intelligence, or AI, is a technology that enables machines to perform..."[TTS] Generating audio for: audio\scene_1.wav[TTS] Using Google TTS (gTTS)...[TTS] Success! Saved to audio\scene_1.wav   ✓ Saved to: audio\scene_1.wav
+🔄 Scene 2: Narration changed, regenerating audio...   Text: "There are two main types of AI: Narrow AI and General AI. Narrow AI is designed ..."[TTS] Generating audio for: audio\scene_2.wav[TTS] Using Google TTS (gTTS)...[TTS] Success! Saved to audio\scene_2.wav   ✓ Saved to: audio\scene_2.wav
+🔄 Scene 3: Narration changed, regenerating audio...   Text: "So, how does AI work? It's based on machine learning, which involves training da..."[TTS] Generating audio for: audio\scene_3.wav[TTS] Using Google TTS (gTTS)...[TTS] Success! Saved to audio\scene_3.wav   ✓ Saved to: audio\scene_3.wav
+🔄 Scene 4: Narration changed, regenerating audio...   Text: "AI is all around us, from virtual assistants to image recognition. But it's not ..."[TTS] Generating audio for: audio\scene_4.wav[TTS] Using Google TTS (gTTS)...[TTS] Success! Saved to audio\scene_4.wav   ✓ Saved to: audio\scene_4.wav
+🔄 Scene 5: Narration changed, regenerating audio...   Text: "In conclusion, AI is a technology that enables machines to perform tasks autonom..."[TTS] Generating audio for: audio\scene_5.wav[TTS] Using Google TTS (gTTS)...[TTS] Success! Saved to audio\scene_5.wav   ✓ Saved to: audio\scene_5.wav
+======================================================================Voice-over generation complete: 5/5 files generated======================================================================
+
+======================================================================📋 SCENE PLAN REVIEW======================================================================Here are the scene-by-scene descriptions based on the provided outline:
+
+---
+Scene 1: What is AI
+
+NARRATION: 
+Artificial Intelligence, or AI, is a technology that enables machines to perform tasks autonomously. Imagine having a smart home device that can learn your preferences and adapt to your routine. This is a simple example of AI in action. AI is not just a buzzword; it's a real technology that's changing the way we live and work.
+
+KEY_CONTENT:
+Definition: AI is a technology that enables machines to perform tasks autonomously.
+Key Facts:
+  - AI is inspired by human intelligence, but it's not conscious.
+  - AI can learn from data and improve its performance over time.
+  - AI is used in various applications, from virtual assistants to image recognition.
+Example: Smart home devices can learn your preferences and adapt to your routine.
+
+EQUATIONS:
+none
+
+VISUAL: Title + Definition Box + Key Points. A simple diagram of a smart home device with a brain-like structure and a lightbulb turning on.
+
+---
+Scene 2: Types of AI
+
+NARRATION: 
+There are two main types of AI: Narrow AI and General AI. Narrow AI is designed to perform a specific task, like virtual assistants or image recognition. General AI, on the other hand, is designed to perform any intellectual task that a human can. While we're still far from achieving General AI, it's an exciting area of research.
+
+KEY_CONTENT:
+Definition: Narrow AI is designed to perform a specific task, while General AI is designed to perform any intellectual task.
+Key Facts:
+  - Narrow AI is used in various applications, from virtual assistants to image recognition.
+  - General AI is still in its infancy, but it has the potential to revolutionize many industries.
+  - AI applications are diverse and continue to grow.
+Example: Virtual assistants like Siri and Alexa are examples of Narrow AI.
+
+EQUATIONS:
+none
+
+VISUAL: Title + Definition Box + Key Points. A flowchart with two branches: Narrow AI and General AI.
+
+---
+Scene 3: How AI Works
+
+NARRATION: 
+So, how does AI work? It's based on machine learning, which involves training data and algorithms. Neural networks are inspired by the human brain and are used to process complex data. And, of course, data is the lifeblood of AI – we need to collect and analyze it to train our models.
+
+KEY_CONTENT:
+Definition: Machine learning involves training data and algorithms, while neural networks are inspired by the human brain.
+Key Facts:
+  - Machine learning is a subset of AI that enables machines to learn from data.
+  - Neural networks are used to process complex data and make predictions.
+  - Data is essential for training AI models.
+Example: Image recognition systems use machine learning to identify objects in images.
+
+EQUATIONS:
+- y = mx + b (linear regression)
+- f(x) = σ(w1x1 + w2x2 + b) (neural network)
+
+VISUAL: Title + Definition Box + Key Points. A simple diagram of a neural network with interconnected nodes.
+
+---
+Scene 4: Real-World Examples
+
+NARRATION: 
+AI is all around us, from virtual assistants to image recognition. But it's not just about technology – AI is also used in various industries, like predictive maintenance. By analyzing data and identifying patterns, AI can help us predict when machines are likely to fail, reducing downtime and increasing efficiency.
+
+KEY_CONTENT:
+Definition: Predictive maintenance uses AI to analyze data and identify patterns.
+Key Facts:
+  - Virtual assistants are examples of Narrow AI.
+  - Image recognition is used in various applications, from security to healthcare.
+  - Predictive maintenance is a real-world example of AI in action.
+Example: Predictive maintenance can help reduce downtime and increase efficiency in manufacturing.
+
+EQUATIONS:
+none
+
+VISUAL: Title + Definition Box + Key Points. A simple diagram of a manufacturing plant with a predictive maintenance system.
+
+---
+Scene 5: Key Takeaway
+
+NARRATION: 
+In conclusion, AI is a technology that enables machines to perform tasks autonomously. From Narrow AI to General AI, and from machine learning to neural networks, AI is a complex and exciting field. By understanding how AI works and its various applications, we can unlock its full potential and create a better future for ourselves and future generations.
+
+KEY_CONTENT:
+Definition: AI is a technology that enables machines to perform tasks autonomously.
+Key Facts:
+  - AI is used in various applications, from virtual assistants to image recognition.
+  - AI has the potential to revolutionize many industries.
+  - Understanding AI is essential for unlocking its full potential.
+Example: AI can help us create a better future by automating tasks and improving efficiency.
+
+EQUATIONS:
+none
+
+VISUAL: Title + Definition Box + Key Points. A simple diagram of a robot with a brain-like structure and a lightbulb turning on.
+======================================================================
+⚡ [ReviewNode] Auto-approving plan (Web Mode)
+✅ [ReviewNode] Plan approved by user[ManimCoderNode] Step 1: Generating Manim code via LLM...[ManimCoderNode] Initial code: 127 lines[ManimCoderNode] Step 2: Validating and fixing code via LLM...[ManimCoderNode] Syntax check passed on attempt 1[ManimCoderNode] Validated code: 127 lines[ManimCoderNode] Step 3: Applying regex cleanup...[ManimCoderNode] Step 4: Syncing audio with video timing...[AudioSync] audio\scene_1.wav: 25.3s[AudioSync] audio\scene_2.wav: 26.3s[AudioSync] audio\scene_3.wav: 23.4s[AudioSync] audio\scene_4.wav: 25.6s[AudioSync] audio\scene_5.wav: 28.1s[AudioSync] Scene 1: +13.8s wait[AudioSync] Scene 2: +16.8s wait[AudioSync] Scene 3: +9.9s wait[AudioSync] Scene 4: +16.1s wait[AudioSync] Scene 5: +18.6s wait
+======================================================================FINAL MANIM CODE======================================================================from manim import *
+
+class VideoScene(Scene):
+    def construct(self):
+        # Scene 1: What is AI
+        self.add_sound("audio/scene_1.wav")
+        
+        title = Text("What is AI", font_size=54, color="#7c3aed").scale_to_fit_width(13).to_edge(UP, buff=0.5)
+        definition_box = RoundedRectangle(width=13, height=2, color="#7c3aed").next_to(title, DOWN, buff=0.5)
+        definition = Text("AI is a technology that enables machines to perform tasks autonomously.", font_size=24).scale_to_fit_width(12).move_to(definition_box)
+        key_points = VGroup(
+            Text("• AI is inspired by human intelligence, but it's not conscious.", font_size=18),
+            Text("• AI can learn from data and improve its performance over time.", font_size=18),
+            Text("• AI is used in various applications, from virtual assistants to image recognition.", font_size=18)
+        ).arrange(DOWN, aligned_edge=LEFT, buff=0.3)
+        key_points.next_to(definition_box, DOWN, buff=0.5)
+        
+        self.play(Write(title), run_time=1)
+        self.wait(0.5)
+        self.play(FadeIn(definition_box), Write(definition), run_time=1.5)
+        self.wait(1.5)  
+        self.play(Write(key_points[0]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[1]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[2]), run_time=1)
+        self.wait(2)  
+        self.wait(13.8)  # Sync: audio=25.3s
+        self.play(*[FadeOut(mob) for mob in self.mobjects], run_time=0.5)
+        
+        # Scene 2: Types of AI
+        self.add_sound("audio/scene_2.wav")
+        
+        title = Text("Types of AI", font_size=54, color="#7c3aed").scale_to_fit_width(13).to_edge(UP, buff=0.5)
+        definition_box = RoundedRectangle(width=13, height=2, color="#7c3aed").next_to(title, DOWN, buff=0.5)
+        definition = Text("Narrow AI is designed to perform a specific task, while General AI is designed to perform any intellectual task.", font_size=24).scale_to_fit_width(12).move_to(definition_box)
+        key_points = VGroup(
+            Text("• Narrow AI is used in various applications, from virtual assistants to image recognition.", font_size=18),
+            Text("• General AI is still in its infancy, but it has the potential to revolutionize many industries.", font_size=18)
+        ).arrange(DOWN, aligned_edge=LEFT, buff=0.3)
+        key_points.next_to(definition_box, DOWN, buff=0.5)
+        
+        self.play(Write(title), run_time=1)
+        self.wait(0.5)
+        self.play(FadeIn(definition_box), Write(definition), run_time=1.5)
+        self.wait(1.5)  
+        self.play(Write(key_points[0]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[1]), run_time=1)
+        self.wait(2)  
+        self.wait(16.8)  # Sync: audio=26.3s
+        self.play(*[FadeOut(mob) for mob in self.mobjects], run_time=0.5)
+        
+        # Scene 3: How AI Works
+        self.add_sound("audio/scene_3.wav")
+        
+        title = Text("How AI Works", font_size=54, color="#7c3aed").scale_to_fit_width(13).to_edge(UP, buff=0.5)
+        definition_box = RoundedRectangle(width=13, height=2, color="#7c3aed").next_to(title, DOWN, buff=0.5)
+        definition = Text("Machine learning involves training data and algorithms, while neural networks are inspired by the human brain.", font_size=24).scale_to_fit_width(12).move_to(definition_box)
+        key_points = VGroup(
+            Text("• Machine learning is a subset of AI that enables machines to learn from data.", font_size=18),
+            Text("• Neural networks are used to process complex data and make predictions.", font_size=18)
+        ).arrange(DOWN, aligned_edge=LEFT, buff=0.3)
+        key_points.next_to(definition_box, DOWN, buff=0.5)
+        
+        equation_box = RoundedRectangle(width=13, height=2, color="#7c3aed").next_to(key_points, DOWN, buff=0.6)
+        equation = VGroup(
+            MathTex(r"y = mx + b", font_size=30).scale(0.8).to_edge(DOWN, buff=0.8),
+            MathTex(r"f(x) = \sigma(w1x1 + w2x2 + b)", font_size=36).scale(0.8).to_edge(DOWN, buff=0.8)
+        ).arrange(DOWN, aligned_edge=LEFT, buff=0.3)
+        equation.next_to(equation_box, DOWN, buff=0.5)
+        
+        self.play(Write(title), run_time=1)
+        self.wait(0.5)
+        self.play(FadeIn(definition_box), Write(definition), run_time=1.5)
+        self.wait(1.5)  
+        self.play(Write(key_points[0]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[1]), run_time=1)
+        self.wait(1)  
+        self.play(FadeIn(equation_box), Write(equation[0]), run_time=1)
+        self.wait(1)  
+        self.play(Write(equation[1]), run_time=1)
+        self.wait(2)  
+        self.wait(9.9)  # Sync: audio=23.4s
+        self.play(*[FadeOut(mob) for mob in self.mobjects], run_time=0.5)
+        
+        # Scene 4: Real-World Examples
+        self.add_sound("audio/scene_4.wav")
+        
+        title = Text("Real-World Examples", font_size=54, color="#7c3aed").scale_to_fit_width(13).to_edge(UP, buff=0.5)
+        definition_box = RoundedRectangle(width=13, height=2, color="#7c3aed").next_to(title, DOWN, buff=0.5)
+        definition = Text("Predictive maintenance uses AI to analyze data and identify patterns.", font_size=24).scale_to_fit_width(12).move_to(definition_box)
+        key_points = VGroup(
+            Text("• Virtual assistants are examples of Narrow AI.", font_size=18),
+            Text("• Image recognition is used in various applications, from security to healthcare.", font_size=18)
+        ).arrange(DOWN, aligned_edge=LEFT, buff=0.3)
+        key_points.next_to(definition_box, DOWN, buff=0.5)
+        
+        self.play(Write(title), run_time=1)
+        self.wait(0.5)
+        self.play(FadeIn(definition_box), Write(definition), run_time=1.5)
+        self.wait(1.5)  
+        self.play(Write(key_points[0]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[1]), run_time=1)
+        self.wait(2)  
+        self.wait(16.1)  # Sync: audio=25.6s
+        self.play(*[FadeOut(mob) for mob in self.mobjects], run_time=0.5)
+        
+        # Scene 5: Key Takeaway
+        self.add_sound("audio/scene_5.wav")
+        
+        title = Text("Key Takeaway", font_size=54, color="#7c3aed").scale_to_fit_width(13).to_edge(UP, buff=0.5)
+        definition_box = RoundedRectangle(width=13, height=2, color="#7c3aed").next_to(title, DOWN, buff=0.5)
+        definition = Text("AI is a technology that enables machines to perform tasks autonomously.", font_size=24).scale_to_fit_width(12).move_to(definition_box)
+        key_points = VGroup(
+            Text("• AI is used in various applications, from virtual assistants to image recognition.", font_size=18),
+            Text("• AI has the potential to revolutionize many industries.", font_size=18)
+        ).arrange(DOWN, aligned_edge=LEFT, buff=0.3)
+        key_points.next_to(definition_box, DOWN, buff=0.5)
+        
+        self.play(Write(title), run_time=1)
+        self.wait(0.5)
+        self.play(FadeIn(definition_box), Write(definition), run_time=1.5)
+        self.wait(1.5)  
+        self.play(Write(key_points[0]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[1]), run_time=1)
+        self.wait(2)  
+        self.wait(18.6)  # Sync: audio=28.1s
+        self.play(*[FadeOut(mob) for mob in self.mobjects], run_time=0.5)======================================================================
+[ManimCoderNode] Generated 132 lines of Manim code[ManimCoderNode] Saved to generated_video.py✅ Injected FFmpeg path: C:\Users\Admin\anaconda3\envs\tts\Lib\site-packages\static_ffmpeg\bin\win32
+======================================================================🎥RENDERING VIDEO======================================================================Running command: C:\Users\Admin\anaconda3\envs\tts\python.exe -m manim -ql --media_dir ./medias -o generated_video generated_video.py VideoScene[Manim] Manim Community v0.19.1[Manim] Animation 0: Write(Text('What is AI')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 0: Write(Text('What is AI')):  67%|######6   | 10/15 [00:00<00:00, 94.09it/s][Manim] [01/10/26 21:39:37] INFO     Animation 0 : Partial     scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\1584[Manim] 795214_1851702065_2231324[Manim] 57.mp4'[Manim] [01/10/26 21:39:38] INFO     Animation 1 : Partial     scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2341082278_1371284[Manim] 194.mp4'[Manim] Animation 2: FadeIn(RoundedRectangle), etc.:   0%|          | 0/23 [00:00<?, ?it/s][Manim] Animation 2: FadeIn(RoundedRectangle), etc.:  30%|###       | 7/23 [00:00<00:00, 65.48it/s][Manim] Animation 2: FadeIn(RoundedRectangle), etc.:  61%|######    | 14/23 [00:00<00:00, 53.93it/s][Manim] Animation 2: FadeIn(RoundedRectangle), etc.:  87%|########6 | 20/23 [00:00<00:00, 47.54it/s][Manim] [01/10/26 21:39:39] INFO     Animation 2 : Partial     scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_14193887_37834150.[Manim] mp4'[Manim] [01/10/26 21:39:40] INFO     Animation 3 : Partial     scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4249682336_7944427[Manim] 29.mp4'[Manim] Animation 4: Write(Text("� AI is inspired by human intelligence, but it's not conscious.")):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 4: Write(Text("� AI is inspired by human intelligence, but it's not conscious.")):  47%|####6     | 7/15 [00:00<00:00, 69.81it/s][Manim] Animation 4: Write(Text("� AI is inspired by human intelligence, but it's not conscious.")):  93%|#########3| 14/15 [00:00<00:00, 52.77it/s][Manim] [01/10/26 21:39:42] INFO     Animation 4 : Partial     scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_3795628395_2758333[Manim] 3.mp4'[Manim] [01/10/26 21:39:43] INFO     Animation 5 : Partial     scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4071516364_4112305[Manim] 187.mp4'[Manim] Animation 6: Write(Text('� AI can learn from data and improve its performance over time.')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 6: Write(Text('� AI can learn from data and improve its performance over time.')):  33%|###3      | 5/15 [00:00<00:00, 38.47it/s][Manim] Animation 6: Write(Text('� AI can learn from data and improve its performance over time.')):  60%|######    | 9/15 [00:00<00:00, 36.68it/s][Manim] Animation 6: Write(Text('� AI can learn from data and improve its performance over time.')):  93%|#########3| 14/15 [00:00<00:00, 40.36it/s][Manim] [01/10/26 21:39:45] INFO     Animation 6 : Partial     scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2224823256_3269305[Manim] 55.mp4'[Manim] [01/10/26 21:39:46] INFO     Animation 7 : Partial     scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4071516364_2475212[Manim] 49.mp4'[Manim] Animation 8: Write(Text('� AI is used in various applications, from virtual assistants to image recognition.')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 8: Write(Text('� AI is used in various applications, from virtual assistants to image recognition.')):  40%|####      | 6/15 [00:00<00:00, 52.11it/s][Manim] Animation 8: Write(Text('� AI is used in various applications, from virtual assistants to image recognition.')):  80%|########  | 12/15 [00:00<00:00, 46.43it/s][Manim] [01/10/26 21:39:49] INFO     Animation 8 : Partial     scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2701597546_3578914[Manim] 367.mp4'[Manim] [01/10/26 21:39:50] INFO     Animation 9 : Partial     scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4247107814_4534017[Manim] 76.mp4'[Manim] [01/10/26 21:39:52] INFO     Animation 10 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_3408453189_1726620[Manim] 601.mp4'[Manim] Animation 11: FadeOut(Text('What is AI')), etc.:   0%|          | 0/8 [00:00<?, ?it/s][Manim] Animation 11: FadeOut(Text('What is AI')), etc.:  25%|##5       | 2/8 [00:00<00:00, 12.06it/s][Manim] Animation 11: FadeOut(Text('What is AI')), etc.:  50%|#####     | 4/8 [00:00<00:00, 11.53it/s][Manim] Animation 11: FadeOut(Text('What is AI')), etc.:  75%|#######5  | 6/8 [00:00<00:00, 11.85it/s][Manim] Animation 11: FadeOut(Text('What is AI')), etc.: 100%|##########| 8/8 [00:00<00:00, 11.84it/s][Manim] [01/10/26 21:39:56] INFO     Animation 11 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_103675222_14477863[Manim] 72.mp4'[Manim] Animation 12: Write(Text('Types of AI')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] [01/10/26 21:39:57] INFO     Animation 12 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_1295967208_2231324[Manim] 57.mp4'[Manim] [01/10/26 21:39:58] INFO     Animation 13 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2341082278_1974228[Manim] 295.mp4'[Manim] Animation 14: FadeIn(RoundedRectangle), etc.:   0%|          | 0/23 [00:00<?, ?it/s][Manim] Animation 14: FadeIn(RoundedRectangle), etc.:  26%|##6       | 6/23 [00:00<00:00, 50.91it/s][Manim] Animation 14: FadeIn(RoundedRectangle), etc.:  52%|#####2    | 12/23 [00:00<00:00, 42.97it/s][Manim] Animation 14: FadeIn(RoundedRectangle), etc.:  74%|#######3  | 17/23 [00:00<00:00, 37.01it/s][Manim] Animation 14: FadeIn(RoundedRectangle), etc.:  91%|#########1| 21/23 [00:00<00:00, 32.05it/s][Manim] [01/10/26 21:40:00] INFO     Animation 14 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_3820818574_4164367[Manim] 732.mp4'[Manim] [01/10/26 21:40:01] INFO     Animation 15 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4249682336_4250020[Manim] 386.mp4'[Manim] Animation 16: Write(Text('� Narrow AI is used in various applications, from virtual assistants to image recognition.')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 16: Write(Text('� Narrow AI is used in various applications, from virtual assistants to image recognition.')):  40%|####      | 6/15 [00:00<00:00, 52.50it/s][Manim] Animation 16: Write(Text('� Narrow AI is used in various applications, from virtual assistants to image recognition.')):  80%|########  | 12/15 [00:00<00:00, 45.13it/s][Manim] [01/10/26 21:40:03] INFO     Animation 16 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_1954000915_2141679[Manim] 047.mp4'[Manim] [01/10/26 21:40:04] INFO     Animation 17 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4071516364_1203474[Manim] 661.mp4'[Manim] Animation 18: Write(Text('� General AI is still in its infancy, but it has the potential to revolutionize many industries.')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 18: Write(Text('� General AI is still in its infancy, but it has the potential to revolutionize many industries.')):  40%|####      | 6/15 [00:00<00:00, 51.86it/s][Manim] Animation 18: Write(Text('� General AI is still in its infancy, but it has the potential to revolutionize many industries.')):  80%|########  | 12/15 [00:00<00:00, 42.20it/s][Manim] [01/10/26 21:40:07] INFO     Animation 18 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2250456651_1090402[Manim] 686.mp4'[Manim] [01/10/26 21:40:09] INFO     Animation 19 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4247107814_2586137[Manim] 510.mp4'[Manim] [01/10/26 21:40:12] INFO     Animation 20 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4107388429_1532321[Manim] 418.mp4'[Manim] Animation 21: FadeOut(Text('Types of AI')), etc.:   0%|          | 0/8 [00:00<?, ?it/s][Manim] Animation 21: FadeOut(Text('Types of AI')), etc.:  25%|##5       | 2/8 [00:00<00:00, 10.81it/s][Manim] Animation 21: FadeOut(Text('Types of AI')), etc.:  50%|#####     | 4/8 [00:00<00:00, 10.55it/s][Manim] Animation 21: FadeOut(Text('Types of AI')), etc.:  75%|#######5  | 6/8 [00:00<00:00, 10.89it/s][Manim] Animation 21: FadeOut(Text('Types of AI')), etc.: 100%|##########| 8/8 [00:00<00:00, 11.17it/s][Manim] [01/10/26 21:40:16] INFO     Animation 21 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2705725706_3291677[Manim] 79.mp4'[Manim] [01/10/26 21:40:17] INFO     Writing f(x) = \sigma(w1x1 tex_file_writing.py:111[Manim] + w2x2 + b) to[Manim] medias\Tex\fbc1a36f2c254f8[Manim] 4.tex[Manim] Animation 22: Write(Text('How AI Works')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] [01/10/26 21:40:19] INFO     Animation 22 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_3439319138_2231324[Manim] 57.mp4'[Manim] INFO     Animation 23 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2341082278_1258618[Manim] 090.mp4'[Manim] Animation 24: FadeIn(RoundedRectangle), etc.:   0%|          | 0/23 [00:00<?, ?it/s][Manim] Animation 24: FadeIn(RoundedRectangle), etc.:  22%|##1       | 5/23 [00:00<00:00, 47.52it/s][Manim] Animation 24: FadeIn(RoundedRectangle), etc.:  43%|####3     | 10/23 [00:00<00:00, 42.35it/s][Manim] Animation 24: FadeIn(RoundedRectangle), etc.:  65%|######5   | 15/23 [00:00<00:00, 37.45it/s][Manim] Animation 24: FadeIn(RoundedRectangle), etc.:  83%|########2 | 19/23 [00:00<00:00, 34.43it/s][Manim] Animation 24: FadeIn(RoundedRectangle), etc.: 100%|##########| 23/23 [00:00<00:00, 32.03it/s][Manim] [01/10/26 21:40:22] INFO     Animation 24 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_1806280868_5153552[Manim] 7.mp4'[Manim] INFO     Animation 25 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4249682336_1006820[Manim] 842.mp4'[Manim] Animation 26: Write(Text('� Machine learning is a subset of AI that enables machines to learn from data.')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 26: Write(Text('� Machine learning is a subset of AI that enables machines to learn from data.')):  47%|####6     | 7/15 [00:00<00:00, 64.88it/s][Manim] Animation 26: Write(Text('� Machine learning is a subset of AI that enables machines to learn from data.')):  93%|#########3| 14/15 [00:00<00:00, 47.03it/s][Manim] [01/10/26 21:40:24] INFO     Animation 26 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_3814793337_3877351[Manim] 25.mp4'[Manim] [01/10/26 21:40:26] INFO     Animation 27 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4071516364_2934658[Manim] 609.mp4'[Manim] Animation 28: Write(Text('� Neural networks are used to process complex data and make predictions.')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 28: Write(Text('� Neural networks are used to process complex data and make predictions.')):  47%|####6     | 7/15 [00:00<00:00, 65.75it/s][Manim] Animation 28: Write(Text('� Neural networks are used to process complex data and make predictions.')):  93%|#########3| 14/15 [00:00<00:00, 52.06it/s][Manim] [01/10/26 21:40:28] INFO     Animation 28 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_1318948737_2594810[Manim] 588.mp4'[Manim] [01/10/26 21:40:29] INFO     Animation 29 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4071516364_3864834[Manim] 418.mp4'[Manim] Animation 30: FadeIn(RoundedRectangle), etc.:   0%|          | 0/15 [00:00<?, ?it/s][Manim] [01/10/26 21:40:31] INFO     Animation 30 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_3234644936_3197726[Manim] 343.mp4'[Manim] [01/10/26 21:40:32] INFO     Animation 31 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4071516364_1038697[Manim] 852.mp4'[Manim] Animation 32: Write(MathTex('f(x) = \\sigma(w1x1 + w2x2 + b)')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] [01/10/26 21:40:34] INFO     Animation 32 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_312406833_17183735[Manim] 29.mp4'[Manim] [01/10/26 21:40:35] INFO     Animation 33 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4247107814_2876754[Manim] 724.mp4'[Manim] [01/10/26 21:40:38] INFO     Animation 34 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_3055591020_2699438[Manim] 320.mp4'[Manim] Animation 35: FadeOut(Text('How AI Works')), etc.:   0%|          | 0/8 [00:00<?, ?it/s][Manim] Animation 35: FadeOut(Text('How AI Works')), etc.:  25%|##5       | 2/8 [00:00<00:00, 11.64it/s][Manim] Animation 35: FadeOut(Text('How AI Works')), etc.:  50%|#####     | 4/8 [00:00<00:00, 10.90it/s][Manim] Animation 35: FadeOut(Text('How AI Works')), etc.:  75%|#######5  | 6/8 [00:00<00:00, 10.09it/s][Manim] Animation 35: FadeOut(Text('How AI Works')), etc.: 100%|##########| 8/8 [00:00<00:00, 10.50it/s][Manim] [01/10/26 21:40:42] INFO     Animation 35 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4240383009_4253439[Manim] 2.mp4'[Manim] Animation 36: Write(Text('Real-World Examples')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 36: Write(Text('Real-World Examples')):  87%|########6 | 13/15 [00:00<00:00, 122.60it/s][Manim] [01/10/26 21:40:43] INFO     Animation 36 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_1615297735_2231324[Manim] 57.mp4'[Manim] INFO     Animation 37 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2341082278_3597049[Manim] 348.mp4'[Manim] Animation 38: FadeIn(RoundedRectangle), etc.:   0%|          | 0/23 [00:00<?, ?it/s][Manim] Animation 38: FadeIn(RoundedRectangle), etc.:  30%|###       | 7/23 [00:00<00:00, 69.94it/s][Manim] Animation 38: FadeIn(RoundedRectangle), etc.:  61%|######    | 14/23 [00:00<00:00, 49.02it/s][Manim] Animation 38: FadeIn(RoundedRectangle), etc.:  87%|########6 | 20/23 [00:00<00:00, 45.82it/s][Manim] [01/10/26 21:40:45] INFO     Animation 38 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2926410284_3477732[Manim] 526.mp4'[Manim] [01/10/26 21:40:46] INFO     Animation 39 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4249682336_2911032[Manim] 666.mp4'[Manim] Animation 40: Write(Text('� Virtual assistants are examples of Narrow AI.')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 40: Write(Text('� Virtual assistants are examples of Narrow AI.')):  53%|#####3    | 8/15 [00:00<00:00, 77.83it/s][Manim] [01/10/26 21:40:47] INFO     Animation 40 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_1636198150_1233608[Manim] 93.mp4'[Manim] [01/10/26 21:40:48] INFO     Animation 41 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4071516364_7337562[Manim] 07.mp4'[Manim] Animation 42: Write(Text('� Image recognition is used in various applications, from security to healthcare.')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 42: Write(Text('� Image recognition is used in various applications, from security to healthcare.')):  40%|####      | 6/15 [00:00<00:00, 50.39it/s][Manim] Animation 42: Write(Text('� Image recognition is used in various applications, from security to healthcare.')):  80%|########  | 12/15 [00:00<00:00, 42.10it/s][Manim] [01/10/26 21:40:50] INFO     Animation 42 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_3316256419_1516819[Manim] 121.mp4'[Manim] [01/10/26 21:40:51] INFO     Animation 43 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4247107814_3785837[Manim] 122.mp4'[Manim] [01/10/26 21:40:53] INFO     Animation 44 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_916889168_37332220[Manim] 70.mp4'[Manim] Animation 45: FadeOut(Text('Real-World Examples')), etc.:   0%|          | 0/8 [00:00<?, ?it/s][Manim] Animation 45: FadeOut(Text('Real-World Examples')), etc.:  25%|##5       | 2/8 [00:00<00:00, 15.83it/s][Manim] Animation 45: FadeOut(Text('Real-World Examples')), etc.:  50%|#####     | 4/8 [00:00<00:00, 15.45it/s][Manim] Animation 45: FadeOut(Text('Real-World Examples')), etc.:  75%|#######5  | 6/8 [00:00<00:00, 13.78it/s][Manim] Animation 45: FadeOut(Text('Real-World Examples')), etc.: 100%|##########| 8/8 [00:00<00:00, 14.01it/s][Manim] [01/10/26 21:40:56] INFO     Animation 45 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_3047809712_1196204[Manim] 951.mp4'[Manim] Animation 46: Write(Text('Key Takeaway')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 46: Write(Text('Key Takeaway')):  93%|#########3| 14/15 [00:00<00:00, 139.67it/s][Manim] [01/10/26 21:40:57] INFO     Animation 46 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_1070507365_2231324[Manim] 57.mp4'[Manim] [01/10/26 21:40:58] INFO     Animation 47 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2341082278_1027560[Manim] 801.mp4'[Manim] Animation 48: FadeIn(RoundedRectangle), etc.:   0%|          | 0/23 [00:00<?, ?it/s][Manim] Animation 48: FadeIn(RoundedRectangle), etc.:  30%|###       | 7/23 [00:00<00:00, 63.76it/s][Manim] Animation 48: FadeIn(RoundedRectangle), etc.:  61%|######    | 14/23 [00:00<00:00, 52.91it/s][Manim] Animation 48: FadeIn(RoundedRectangle), etc.:  87%|########6 | 20/23 [00:00<00:00, 46.11it/s][Manim] [01/10/26 21:40:59] INFO     Animation 48 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4026709135_7581984[Manim] 46.mp4'[Manim] [01/10/26 21:41:00] INFO     Animation 49 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4249682336_1410709[Manim] 017.mp4'[Manim] Animation 50: Write(Text('� AI is used in various applications, from virtual assistants to image recognition.')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 50: Write(Text('� AI is used in various applications, from virtual assistants to image recognition.')):  40%|####      | 6/15 [00:00<00:00, 54.96it/s][Manim] Animation 50: Write(Text('� AI is used in various applications, from virtual assistants to image recognition.')):  80%|########  | 12/15 [00:00<00:00, 41.74it/s][Manim] [01/10/26 21:41:02] INFO     Animation 50 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4275770531_2849535[Manim] 224.mp4'[Manim] [01/10/26 21:41:03] INFO     Animation 51 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4071516364_3116599[Manim] 778.mp4'[Manim] Animation 52: Write(Text('� AI has the potential to revolutionize many industries.')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 52: Write(Text('� AI has the potential to revolutionize many industries.')):  53%|#####3    | 8/15 [00:00<00:00, 74.86it/s][Manim] [01/10/26 21:41:05] INFO     Animation 52 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_3815824730_2027789[Manim] 875.mp4'[Manim] [01/10/26 21:41:06] INFO     Animation 53 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4247107814_1804655[Manim] 980.mp4'[Manim] [01/10/26 21:41:09] INFO     Animation 54 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2372043924_3473916[Manim] 257.mp4'[Manim] Animation 55: FadeOut(Text('Key Takeaway')), etc.:   0%|          | 0/8 [00:00<?, ?it/s][Manim] Animation 55: FadeOut(Text('Key Takeaway')), etc.:  25%|##5       | 2/8 [00:00<00:00, 15.32it/s][Manim] Animation 55: FadeOut(Text('Key Takeaway')), etc.:  50%|#####     | 4/8 [00:00<00:00, 14.82it/s][Manim] Animation 55: FadeOut(Text('Key Takeaway')), etc.:  75%|#######5  | 6/8 [00:00<00:00, 13.70it/s][Manim] Animation 55: FadeOut(Text('Key Takeaway')), etc.: 100%|##########| 8/8 [00:00<00:00, 12.48it/s][Manim] [01/10/26 21:41:12] INFO     Animation 55 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2734030526_8948751[Manim] 86.mp4'[Manim] INFO     Combining to Movie file.  scene_file_writer.py:740[Manim] [01/10/26 21:41:16] WARNING  Some options were not     scene_file_writer.py:802[Manim] used: {'shortest': '1',[Manim] 'metadata':[Manim] 'comment=Rendered with[Manim] Manim Community v0.19.1'}[Manim] INFO                               scene_file_writer.py:887[Manim] File ready at[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\generated_[Manim] video.mp4'[Manim] INFO     Rendered VideoScene                   scene.py:279[Manim] Played 56 animations
+✅ Rendering successful!
+============================================================VIDEO CONTENT PLAN============================================================
+TOPIC: What is AI
+TARGET AUDIENCE: Beginners with somewhat technical background
+INTENT: Understand AI as a technology that enables machines to perform tasks autonomously
+CONTENT OUTLINE:------------------------------------------------------------
+Introduction  > Define AI in simple terms    - AI = Artificial Intelligence    - Real-world analogy: smart home devices
+Types of AI  > Narrow vs. General AI, and AI applications    - Narrow AI: Virtual assistants, image recognition    - General AI: Self-awareness, decision-making
+How AI Works  > Machine learning, neural networks, and data    - Machine learning: Training data, algorithms    - Neural networks: Inspiration from human brain    - Data: Collection, analysis
+Real-World Examples  > AI in daily life    - Virtual assistants    - Image recognition    - Predictive maintenance
+============================================================
+MANIM SCENE PLAN============================================================
+============================================================
+GENERATED MANIM CODE============================================================File: generated_video.pyLines: 132Size: 7363 characters
+To render:  manim -pql --media_dir ./medias -o video generated_video.py============================================================
+
+==================================================
+NEW RUN: what is AI
+==================================================
+[UserInputNode] User query: what is AI[InitialLLMNode] Draft generated via LLM[ScenePlannerNode] Scene plan generated via LLM[ScenePlannerNode] Parsed 6 narration blocks
+======================================================================🎙️  VOICE-OVER GENERATION======================================================================Generating 6 audio files using Resemble AI TTS...
+🔄 Scene 1: Narration changed, regenerating audio...   Text: "Artificial Intelligence, or AI, is a term you've probably heard before. But what..."[TTS] Generating audio for: audio\scene_1.wav[TTS] Using Google TTS (gTTS)...[TTS] Success! Saved to audio\scene_1.wav   ✓ Saved to: audio\scene_1.wav
+🔄 Scene 2: Narration changed, regenerating audio...   Text: "Imagine you have a smart home device that can learn your preferences and adapt t..."[TTS] Generating audio for: audio\scene_2.wav[TTS] Using Google TTS (gTTS)...[TTS] Success! Saved to audio\scene_2.wav   ✓ Saved to: audio\scene_2.wav
+🔄 Scene 3: Narration changed, regenerating audio...   Text: "So, what can AI do? There are many types of AI tasks and applications. Some exam..."[TTS] Generating audio for: audio\scene_3.wav[TTS] Using Google TTS (gTTS)...[TTS] Success! Saved to audio\scene_3.wav   ✓ Saved to: audio\scene_3.wav
+🔄 Scene 4: Narration changed, regenerating audio...   Text: "But how does AI work? AI systems use algorithms to make decisions based on data...."[TTS] Generating audio for: audio\scene_4.wav[TTS] Using Google TTS (gTTS)...[TTS] Success! Saved to audio\scene_4.wav   ✓ Saved to: audio\scene_4.wav
+🔄 Scene 5: Narration changed, regenerating audio...   Text: "AI is all around us, and it's used in many industries and daily life. Some examp..."[TTS] Generating audio for: audio\scene_5.wav[TTS] Using Google TTS (gTTS)...[TTS] Success! Saved to audio\scene_5.wav   ✓ Saved to: audio\scene_5.wav
+🔄 Scene 6: Narration changed, regenerating audio...   Text: "In conclusion, AI is a powerful technology that can learn from data and make dec..."[TTS] Generating audio for: audio\scene_6.wav[TTS] Using Google TTS (gTTS)...[TTS] Success! Saved to audio\scene_6.wav   ✓ Saved to: audio\scene_6.wav
+======================================================================Voice-over generation complete: 6/6 files generated======================================================================
+
+======================================================================📋 SCENE PLAN REVIEW======================================================================Here are the scene-by-scene descriptions for the given educational outline:
+
+---
+
+## Scene 1: What is AI
+
+NARRATION: 
+Artificial Intelligence, or AI, is a term you've probably heard before. But what does it really mean? AI refers to the development of computer systems that can perform tasks that would typically require human intelligence. Think of it like a smart home device that can learn your preferences and adapt to your needs.
+
+KEY_CONTENT:
+Definition: AI = Artificial Intelligence that learns from data patterns.
+Key Facts:
+  - Uses algorithms to make decisions
+  - Can perform tasks that typically require human intelligence
+  - Examples include virtual assistants and image recognition
+Example: Your smart home device can learn your schedule and adjust the temperature accordingly.
+
+EQUATIONS: none
+
+VISUAL: Title "What is AI" + Definition Box + Key Points (uses algorithms, performs tasks that require human intelligence, examples include virtual assistants and image recognition)
+
+---
+
+## Scene 2: Real-World Analogy
+
+NARRATION: 
+Imagine you have a smart home device that can learn your preferences and adapt to your needs. This is a great example of how AI works in real life. Just like how your device can learn your schedule and adjust the temperature, AI systems can learn from data and make decisions on their own.
+
+KEY_CONTENT:
+Definition: AI is like a smart home device that learns from data patterns.
+Key Facts:
+  - Can learn from data and make decisions
+  - Can adapt to new situations and preferences
+  - Examples include virtual assistants and image recognition
+Example: Your smart home device can learn your favorite music and play it when you're in a good mood.
+
+EQUATIONS: none
+
+VISUAL: Title "Real-World Analogy" + Definition Box + Key Points (learns from data, adapts to new situations, examples include virtual assistants and image recognition)
+
+---
+
+## Scene 3: What AI Can Do
+
+NARRATION: 
+So, what can AI do? There are many types of AI tasks and applications. Some examples include Machine Learning, Natural Language Processing, and Computer Vision. These tasks allow AI systems to learn from data, understand human language, and recognize images.
+
+KEY_CONTENT:
+Definition: AI can perform tasks like Machine Learning, Natural Language Processing, and Computer Vision.
+Key Facts:
+  - Machine Learning: learns from data to make predictions
+  - Natural Language Processing: understands human language
+  - Computer Vision: recognizes images
+Example: Virtual assistants like Siri and Alexa use Natural Language Processing to understand your voice commands.
+
+EQUATIONS: none
+
+VISUAL: Title "What AI Can Do" + Definition Box + Key Points (Machine Learning, Natural Language Processing, Computer Vision)
+
+---
+
+## Scene 4: How AI Works
+
+NARRATION: 
+But how does AI work? AI systems use algorithms to make decisions based on data. These algorithms can be simple or complex, and they allow AI systems to learn from data and make predictions. Data is also a crucial part of AI, as it's used to train and test AI models.
+
+KEY_CONTENT:
+Definition: AI uses algorithms to make decisions based on data.
+Key Facts:
+  - Algorithms: decision trees, neural networks
+  - Data: training, testing, validation
+  - AI systems learn from data to make predictions
+Example: Image recognition systems use neural networks to recognize images and make predictions.
+
+EQUATIONS:
+- y = mx + b (linear regression)
+- f(x) = sin(x) (sine function)
+
+VISUAL: Title "How AI Works" + Definition Box + Key Points (algorithms, data, AI systems learn from data) + Simple diagram (flowchart/process) using Squares and Arrows
+
+---
+
+## Scene 5: Real-World Examples
+
+NARRATION: 
+AI is all around us, and it's used in many industries and daily life. Some examples include virtual assistants, image recognition, and predictive maintenance. These applications show how AI can be used to improve our lives and make tasks easier.
+
+KEY_CONTENT:
+Definition: AI is used in many industries and daily life.
+Key Facts:
+  - Virtual assistants: Siri, Alexa, Google Assistant
+  - Image recognition: self-driving cars, facial recognition
+  - Predictive maintenance: reduces downtime and increases efficiency
+Example: Self-driving cars use image recognition to navigate roads and avoid obstacles.
+
+EQUATIONS: none
+
+VISUAL: Title "Real-World Examples" + Definition Box + Key Points (virtual assistants, image recognition, predictive maintenance)
+
+---
+
+## Scene 6: Key Takeaway
+
+NARRATION: 
+In conclusion, AI is a powerful technology that can learn from data and make decisions on its own. It's used in many industries and daily life, and it has the potential to improve our lives and make tasks easier. Remember, AI is like a smart home device that can learn your preferences and adapt to your needs.
+
+KEY_CONTENT:
+Definition: AI is a powerful technology that learns from data and makes decisions.
+Key Facts:
+  - Can learn from data and make decisions
+  - Used in many industries and daily life
+  - Has the potential to improve our lives and make tasks easier
+Example: AI can help doctors diagnose diseases more accurately and quickly.
+
+EQUATIONS: none
+
+VISUAL: Title "Key Takeaway" + Definition Box + Key Points (AI learns from data, used in many industries, has potential to improve lives)
+======================================================================
+⚡ [ReviewNode] Auto-approving plan (Web Mode)
+✅ [ReviewNode] Plan approved by user[ManimCoderNode] Step 1: Generating Manim code via LLM...[ManimCoderNode] Initial code: 162 lines[ManimCoderNode] Step 2: Validating and fixing code via LLM...[ManimCoderNode] Syntax check passed on attempt 1[ManimCoderNode] Validated code: 162 lines[ManimCoderNode] Step 3: Applying regex cleanup...[ManimCoderNode] Step 4: Syncing audio with video timing...[AudioSync] audio\scene_1.wav: 23.6s[AudioSync] audio\scene_2.wav: 21.2s[AudioSync] audio\scene_3.wav: 21.5s[AudioSync] audio\scene_4.wav: 22.1s[AudioSync] audio\scene_5.wav: 19.7s[AudioSync] audio\scene_6.wav: 23.4s[AudioSync] Scene 1: +12.1s wait[AudioSync] Scene 2: +9.7s wait[AudioSync] Scene 3: +10.0s wait[AudioSync] Scene 4: +6.6s wait[AudioSync] Scene 5: +8.2s wait[AudioSync] Scene 6: +11.9s wait
+======================================================================FINAL MANIM CODE======================================================================from manim import *
+
+class VideoScene(Scene):
+    def construct(self):
+        # Scene 1: What is AI
+        self.add_sound("audio/scene_1.wav")
+        
+        title = Text("What is AI", font_size=54, color="#7c3aed").scale_to_fit_width(13).to_edge(UP, buff=0.5)
+        definition_box = RoundedRectangle(width=13, height=2, color="#7c3aed").next_to(title, DOWN, buff=0.5)
+        definition = Text("AI = Artificial Intelligence that learns from data patterns.", font_size=24).scale_to_fit_width(12).move_to(definition_box)
+        key_points = VGroup(
+            Text("• Uses algorithms to make decisions", font_size=18),
+            Text("• Can perform tasks that typically require human intelligence", font_size=18),
+            Text("• Examples include virtual assistants and image recognition", font_size=18)
+        ).arrange(DOWN, aligned_edge=LEFT, buff=0.3)
+        key_points.next_to(definition_box, DOWN, buff=0.5)
+        
+        self.play(Write(title), run_time=1)
+        self.wait(0.5)
+        self.play(FadeIn(definition_box), Write(definition), run_time=1.5)
+        self.wait(1.5)  
+        self.play(Write(key_points[0]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[1]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[2]), run_time=1)
+        self.wait(2)  
+        self.wait(12.1)  # Sync: audio=23.6s
+        self.play(*[FadeOut(mob) for mob in self.mobjects], run_time=0.5)
+        
+        # Scene 2: Real-World Analogy
+        self.add_sound("audio/scene_2.wav")
+        
+        title = Text("Real-World Analogy", font_size=54, color="#7c3aed").scale_to_fit_width(13).to_edge(UP, buff=0.5)
+        definition_box = RoundedRectangle(width=13, height=2, color="#7c3aed").next_to(title, DOWN, buff=0.5)
+        definition = Text("AI is like a smart home device that learns from data patterns.", font_size=24).scale_to_fit_width(12).move_to(definition_box)
+        key_points = VGroup(
+            Text("• Can learn from data and make decisions", font_size=18),
+            Text("• Can adapt to new situations and preferences", font_size=18),
+            Text("• Examples include virtual assistants and image recognition", font_size=18)
+        ).arrange(DOWN, aligned_edge=LEFT, buff=0.3)
+        key_points.next_to(definition_box, DOWN, buff=0.5)
+        
+        self.play(Write(title), run_time=1)
+        self.wait(0.5)
+        self.play(FadeIn(definition_box), Write(definition), run_time=1.5)
+        self.wait(1.5)  
+        self.play(Write(key_points[0]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[1]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[2]), run_time=1)
+        self.wait(2)  
+        self.wait(9.7)  # Sync: audio=21.2s
+        self.play(*[FadeOut(mob) for mob in self.mobjects], run_time=0.5)
+        
+        # Scene 3: What AI Can Do
+        self.add_sound("audio/scene_3.wav")
+        
+        title = Text("What AI Can Do", font_size=54, color="#7c3aed").scale_to_fit_width(13).to_edge(UP, buff=0.5)
+        definition_box = RoundedRectangle(width=13, height=2, color="#7c3aed").next_to(title, DOWN, buff=0.5)
+        definition = Text("AI can perform tasks like Machine Learning, Natural Language Processing, and Computer Vision.", font_size=24).scale_to_fit_width(12).move_to(definition_box)
+        key_points = VGroup(
+            Text("• Machine Learning: learns from data to make predictions", font_size=18),
+            Text("• Natural Language Processing: understands human language", font_size=18),
+            Text("• Computer Vision: recognizes images", font_size=18)
+        ).arrange(DOWN, aligned_edge=LEFT, buff=0.3)
+        key_points.next_to(definition_box, DOWN, buff=0.5)
+        
+        self.play(Write(title), run_time=1)
+        self.wait(0.5)
+        self.play(FadeIn(definition_box), Write(definition), run_time=1.5)
+        self.wait(1.5)  
+        self.play(Write(key_points[0]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[1]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[2]), run_time=1)
+        self.wait(2)  
+        self.wait(10.0)  # Sync: audio=21.5s
+        self.play(*[FadeOut(mob) for mob in self.mobjects], run_time=0.5)
+        
+        # Scene 4: How AI Works
+        self.add_sound("audio/scene_4.wav")
+        
+        title = Text("How AI Works", font_size=54, color="#7c3aed").scale_to_fit_width(13).to_edge(UP, buff=0.5)
+        definition_box = RoundedRectangle(width=13, height=2, color="#7c3aed").next_to(title, DOWN, buff=0.5)
+        definition = Text("AI uses algorithms to make decisions based on data.", font_size=24).scale_to_fit_width(12).move_to(definition_box)
+        key_points = VGroup(
+            Text("• Algorithms: decision trees, neural networks", font_size=18),
+            Text("• Data: training, testing, validation", font_size=18),
+            Text("• AI systems learn from data to make predictions", font_size=18)
+        ).arrange(DOWN, aligned_edge=LEFT, buff=0.3)
+        key_points.next_to(definition_box, DOWN, buff=0.5)
+        
+        equations = VGroup(
+            MathTex(r"y = mx + b", font_size=30).scale_to_fit_width(12).to_edge(DOWN, buff=0.8),
+            MathTex(r"f(x) = sin(x)", font_size=36)
+        )
+        
+        self.play(Write(title), run_time=1)
+        self.wait(0.5)
+        self.play(FadeIn(definition_box), Write(definition), run_time=1.5)
+        self.wait(1.5)  
+        self.play(Write(key_points[0]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[1]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[2]), run_time=1)
+        self.wait(1)  
+        self.play(Write(equations[0]), run_time=1)
+        self.wait(1)  
+        self.play(Write(equations[1]), run_time=1)
+        self.wait(2)  
+        self.wait(6.6)  # Sync: audio=22.1s
+        self.play(*[FadeOut(mob) for mob in self.mobjects], run_time=0.5)
+        
+        # Scene 5: Real-World Examples
+        self.add_sound("audio/scene_5.wav")
+        
+        title = Text("Real-World Examples", font_size=54, color="#7c3aed").scale_to_fit_width(13).to_edge(UP, buff=0.5)
+        definition_box = RoundedRectangle(width=13, height=2, color="#7c3aed").next_to(title, DOWN, buff=0.5)
+        definition = Text("AI is used in many industries and daily life.", font_size=24).scale_to_fit_width(12).move_to(definition_box)
+        key_points = VGroup(
+            Text("• Virtual assistants: Siri, Alexa, Google Assistant", font_size=18),
+            Text("• Image recognition: self-driving cars, facial recognition", font_size=18),
+            Text("• Predictive maintenance: reduces downtime and increases efficiency", font_size=18)
+        ).arrange(DOWN, aligned_edge=LEFT, buff=0.3)
+        key_points.next_to(definition_box, DOWN, buff=0.5)
+        
+        self.play(Write(title), run_time=1)
+        self.wait(0.5)
+        self.play(FadeIn(definition_box), Write(definition), run_time=1.5)
+        self.wait(1.5)  
+        self.play(Write(key_points[0]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[1]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[2]), run_time=1)
+        self.wait(2)  
+        self.wait(8.2)  # Sync: audio=19.7s
+        self.play(*[FadeOut(mob) for mob in self.mobjects], run_time=0.5)
+        
+        # Scene 6: Key Takeaway
+        self.add_sound("audio/scene_6.wav")
+        
+        title = Text("Key Takeaway", font_size=54, color="#7c3aed").scale_to_fit_width(13).to_edge(UP, buff=0.5)
+        definition_box = RoundedRectangle(width=13, height=2, color="#7c3aed").next_to(title, DOWN, buff=0.5)
+        definition = Text("AI is a powerful technology that learns from data and makes decisions.", font_size=24).scale_to_fit_width(12).move_to(definition_box)
+        key_points = VGroup(
+            Text("• Can learn from data and make decisions", font_size=18),
+            Text("• Used in many industries and daily life", font_size=18),
+            Text("• Has the potential to improve our lives and make tasks easier", font_size=18)
+        ).arrange(DOWN, aligned_edge=LEFT, buff=0.3)
+        key_points.next_to(definition_box, DOWN, buff=0.5)
+        
+        self.play(Write(title), run_time=1)
+        self.wait(0.5)
+        self.play(FadeIn(definition_box), Write(definition), run_time=1.5)
+        self.wait(1.5)  
+        self.play(Write(key_points[0]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[1]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[2]), run_time=1)
+        self.wait(2)  
+        self.wait(11.9)  # Sync: audio=23.4s
+        self.play(*[FadeOut(mob) for mob in self.mobjects], run_time=0.5)======================================================================
+[ManimCoderNode] Generated 168 lines of Manim code[ManimCoderNode] Saved to generated_video.py✅ Injected FFmpeg path: C:\Users\Admin\anaconda3\envs\tts\Lib\site-packages\static_ffmpeg\bin\win32
+======================================================================🎥RENDERING VIDEO======================================================================Running command: C:\Users\Admin\anaconda3\envs\tts\python.exe -m manim -ql --media_dir ./medias -o generated_video generated_video.py VideoScene[Manim] Manim Community v0.19.1[Manim] Animation 0: Write(Text('What is AI')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 0: Write(Text('What is AI')):  80%|########  | 12/15 [00:00<00:00, 114.72it/s][Manim] [01/10/26 21:44:23] INFO     Animation 0 : Partial     scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\1584[Manim] 795214_1851702065_2231324[Manim] 57.mp4'[Manim] INFO     Animation 1 : Partial     scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2341082278_1371284[Manim] 194.mp4'[Manim] Animation 2: FadeIn(RoundedRectangle), etc.:   0%|          | 0/23 [00:00<?, ?it/s][Manim] Animation 2: FadeIn(RoundedRectangle), etc.:  26%|##6       | 6/23 [00:00<00:00, 54.73it/s][Manim] Animation 2: FadeIn(RoundedRectangle), etc.:  52%|#####2    | 12/23 [00:00<00:00, 50.04it/s][Manim] Animation 2: FadeIn(RoundedRectangle), etc.:  78%|#######8  | 18/23 [00:00<00:00, 46.02it/s][Manim] Animation 2: FadeIn(RoundedRectangle), etc.: 100%|##########| 23/23 [00:00<00:00, 45.63it/s][Manim] [01/10/26 21:44:25] INFO     Animation 2 : Partial     scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2061170144_3783415[Manim] 0.mp4'[Manim] INFO     Animation 3 : Partial     scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4249682336_2665459[Manim] 933.mp4'[Manim] Animation 4: Write(Text('� Uses algorithms to make decisions')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 4: Write(Text('� Uses algorithms to make decisions')):  60%|######    | 9/15 [00:00<00:00, 81.77it/s][Manim] [01/10/26 21:44:27] INFO     Animation 4 : Partial     scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_3638529491_9946828[Manim] 09.mp4'[Manim] INFO     Animation 5 : Partial     scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4071516364_2857225[Manim] 117.mp4'[Manim] Animation 6: Write(Text('� Can perform tasks that typically require human intelligence')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 6: Write(Text('� Can perform tasks that typically require human intelligence')):  40%|####      | 6/15 [00:00<00:00, 54.91it/s][Manim] Animation 6: Write(Text('� Can perform tasks that typically require human intelligence')):  80%|########  | 12/15 [00:00<00:00, 43.29it/s][Manim] [01/10/26 21:44:30] INFO     Animation 6 : Partial     scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_1662871630_4041872[Manim] 636.mp4'[Manim] [01/10/26 21:44:31] INFO     Animation 7 : Partial     scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4071516364_5956185[Manim] 3.mp4'[Manim] Animation 8: Write(Text('� Examples include virtual assistants and image recognition')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 8: Write(Text('� Examples include virtual assistants and image recognition')):  47%|####6     | 7/15 [00:00<00:00, 63.70it/s][Manim] Animation 8: Write(Text('� Examples include virtual assistants and image recognition')):  93%|#########3| 14/15 [00:00<00:00, 46.73it/s][Manim] [01/10/26 21:44:33] INFO     Animation 8 : Partial     scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_94779466_158761071[Manim] 1.mp4'[Manim] [01/10/26 21:44:35] INFO     Animation 9 : Partial     scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4247107814_1873757[Manim] 459.mp4'[Manim] [01/10/26 21:44:37] INFO     Animation 10 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_93487600_428527743[Manim] 0.mp4'[Manim] Animation 11: FadeOut(Text('What is AI')), etc.:   0%|          | 0/8 [00:00<?, ?it/s][Manim] Animation 11: FadeOut(Text('What is AI')), etc.:  25%|##5       | 2/8 [00:00<00:00, 10.48it/s][Manim] Animation 11: FadeOut(Text('What is AI')), etc.:  50%|#####     | 4/8 [00:00<00:00,  9.91it/s][Manim] Animation 11: FadeOut(Text('What is AI')), etc.:  62%|######2   | 5/8 [00:00<00:00,  9.88it/s][Manim] Animation 11: FadeOut(Text('What is AI')), etc.:  75%|#######5  | 6/8 [00:00<00:00,  9.84it/s][Manim] Animation 11: FadeOut(Text('What is AI')), etc.:  88%|########7 | 7/8 [00:00<00:00,  9.84it/s][Manim] Animation 11: FadeOut(Text('What is AI')), etc.: 100%|##########| 8/8 [00:00<00:00,  9.86it/s][Manim] [01/10/26 21:44:42] INFO     Animation 11 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4206552315_1239629[Manim] 439.mp4'[Manim] Animation 12: Write(Text('Real-World Analogy')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 12: Write(Text('Real-World Analogy')):  73%|#######3  | 11/15 [00:00<00:00, 103.81it/s][Manim] [01/10/26 21:44:44] INFO     Animation 12 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_658720651_22313245[Manim] 7.mp4'[Manim] INFO     Animation 13 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2341082278_3059758[Manim] 444.mp4'[Manim] Animation 14: FadeIn(RoundedRectangle), etc.:   0%|          | 0/23 [00:00<?, ?it/s][Manim] Animation 14: FadeIn(RoundedRectangle), etc.:  26%|##6       | 6/23 [00:00<00:00, 55.66it/s][Manim] Animation 14: FadeIn(RoundedRectangle), etc.:  52%|#####2    | 12/23 [00:00<00:00, 47.45it/s][Manim] Animation 14: FadeIn(RoundedRectangle), etc.:  74%|#######3  | 17/23 [00:00<00:00, 43.26it/s][Manim] Animation 14: FadeIn(RoundedRectangle), etc.:  96%|#########5| 22/23 [00:00<00:00, 39.69it/s][Manim] [01/10/26 21:44:46] INFO     Animation 14 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_293060035_37146710[Manim] 18.mp4'[Manim] [01/10/26 21:44:47] INFO     Animation 15 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4249682336_1739421[Manim] 526.mp4'[Manim] Animation 16: Write(Text('� Can learn from data and make decisions')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 16: Write(Text('� Can learn from data and make decisions')):  47%|####6     | 7/15 [00:00<00:00, 69.64it/s][Manim] Animation 16: Write(Text('� Can learn from data and make decisions')):  93%|#########3| 14/15 [00:00<00:00, 55.62it/s][Manim] [01/10/26 21:44:49] INFO     Animation 16 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2934197593_3738544[Manim] 395.mp4'[Manim] [01/10/26 21:44:50] INFO     Animation 17 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4071516364_2500124[Manim] 778.mp4'[Manim] Animation 18: Write(Text('� Can adapt to new situations and preferences')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 18: Write(Text('� Can adapt to new situations and preferences')):  40%|####      | 6/15 [00:00<00:00, 59.77it/s][Manim] Animation 18: Write(Text('� Can adapt to new situations and preferences')):  80%|########  | 12/15 [00:00<00:00, 52.84it/s][Manim] [01/10/26 21:44:52] INFO     Animation 18 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_1732908320_9623651[Manim] 72.mp4'[Manim] [01/10/26 21:44:53] INFO     Animation 19 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4071516364_1253850[Manim] 79.mp4'[Manim] Animation 20: Write(Text('� Examples include virtual assistants and image recognition')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 20: Write(Text('� Examples include virtual assistants and image recognition')):  40%|####      | 6/15 [00:00<00:00, 51.21it/s][Manim] Animation 20: Write(Text('� Examples include virtual assistants and image recognition')):  80%|########  | 12/15 [00:00<00:00, 44.41it/s][Manim] [01/10/26 21:44:56] INFO     Animation 20 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_771786125_12367410[Manim] 40.mp4'[Manim] [01/10/26 21:44:58] INFO     Animation 21 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4247107814_2864298[Manim] 045.mp4'[Manim] [01/10/26 21:45:00] INFO     Animation 22 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_1475466168_3342302[Manim] 294.mp4'[Manim] Animation 23: FadeOut(Text('Real-World Analogy')), etc.:   0%|          | 0/8 [00:00<?, ?it/s][Manim] Animation 23: FadeOut(Text('Real-World Analogy')), etc.:  25%|##5       | 2/8 [00:00<00:00,  9.62it/s][Manim] Animation 23: FadeOut(Text('Real-World Analogy')), etc.:  38%|###7      | 3/8 [00:00<00:00,  9.62it/s][Manim] Animation 23: FadeOut(Text('Real-World Analogy')), etc.:  62%|######2   | 5/8 [00:00<00:00, 10.97it/s][Manim] Animation 23: FadeOut(Text('Real-World Analogy')), etc.:  88%|########7 | 7/8 [00:00<00:00, 11.96it/s][Manim] [01/10/26 21:45:04] INFO     Animation 23 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_1513525907_2616227[Manim] 736.mp4'[Manim] Animation 24: Write(Text('What AI Can Do')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 24: Write(Text('What AI Can Do')):  93%|#########3| 14/15 [00:00<00:00, 134.43it/s][Manim] [01/10/26 21:45:06] INFO     Animation 24 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2822581200_2231324[Manim] 57.mp4'[Manim] INFO     Animation 25 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2341082278_3604377[Manim] 176.mp4'[Manim] Animation 26: FadeIn(RoundedRectangle), etc.:   0%|          | 0/23 [00:00<?, ?it/s][Manim] Animation 26: FadeIn(RoundedRectangle), etc.:  26%|##6       | 6/23 [00:00<00:00, 48.61it/s][Manim] Animation 26: FadeIn(RoundedRectangle), etc.:  48%|####7     | 11/23 [00:00<00:00, 40.11it/s][Manim] Animation 26: FadeIn(RoundedRectangle), etc.:  70%|######9   | 16/23 [00:00<00:00, 35.62it/s][Manim] Animation 26: FadeIn(RoundedRectangle), etc.:  87%|########6 | 20/23 [00:00<00:00, 32.71it/s][Manim] [01/10/26 21:45:08] INFO     Animation 26 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_1828003964_1927403[Manim] 460.mp4'[Manim] [01/10/26 21:45:09] INFO     Animation 27 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4249682336_2271025[Manim] 099.mp4'[Manim] Animation 28: Write(Text('� Machine Learning: learns from data to make predictions')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 28: Write(Text('� Machine Learning: learns from data to make predictions')):  53%|#####3    | 8/15 [00:00<00:00, 67.73it/s][Manim] Animation 28: Write(Text('� Machine Learning: learns from data to make predictions')): 100%|##########| 15/15 [00:00<00:00, 50.49it/s][Manim] [01/10/26 21:45:11] INFO     Animation 28 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2040706819_1605768[Manim] 237.mp4'[Manim] [01/10/26 21:45:12] INFO     Animation 29 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4071516364_1010316[Manim] 851.mp4'[Manim] Animation 30: Write(Text('� Natural Language Processing: understands human language')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 30: Write(Text('� Natural Language Processing: understands human language')):  47%|####6     | 7/15 [00:00<00:00, 68.60it/s][Manim] Animation 30: Write(Text('� Natural Language Processing: understands human language')):  93%|#########3| 14/15 [00:00<00:00, 50.31it/s][Manim] [01/10/26 21:45:14] INFO     Animation 30 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_3501937578_4264712[Manim] 731.mp4'[Manim] [01/10/26 21:45:16] INFO     Animation 31 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4071516364_2823672[Manim] 603.mp4'[Manim] Animation 32: Write(Text('� Computer Vision: recognizes images')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 32: Write(Text('� Computer Vision: recognizes images')):  67%|######6   | 10/15 [00:00<00:00, 85.37it/s][Manim] [01/10/26 21:45:18] INFO     Animation 32 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_306610838_38112481[Manim] 24.mp4'[Manim] [01/10/26 21:45:20] INFO     Animation 33 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4247107814_2214793[Manim] 309.mp4'[Manim] [01/10/26 21:45:22] INFO     Animation 34 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2985552874_2064124[Manim] 337.mp4'[Manim] Animation 35: FadeOut(Text('What AI Can Do')), etc.:   0%|          | 0/8 [00:00<?, ?it/s][Manim] Animation 35: FadeOut(Text('What AI Can Do')), etc.:  25%|##5       | 2/8 [00:00<00:00, 10.27it/s][Manim] Animation 35: FadeOut(Text('What AI Can Do')), etc.:  50%|#####     | 4/8 [00:00<00:00,  9.39it/s][Manim] Animation 35: FadeOut(Text('What AI Can Do')), etc.:  62%|######2   | 5/8 [00:00<00:00,  9.39it/s][Manim] Animation 35: FadeOut(Text('What AI Can Do')), etc.:  75%|#######5  | 6/8 [00:00<00:00,  9.12it/s][Manim] Animation 35: FadeOut(Text('What AI Can Do')), etc.: 100%|##########| 8/8 [00:00<00:00, 10.08it/s][Manim] [01/10/26 21:45:27] INFO     Animation 35 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_1920257680_4124620[Manim] 906.mp4'[Manim] INFO     Writing f(x) = sin(x) to   tex_file_writing.py:111[Manim] medias\Tex\73daff604170a99[Manim] 8.tex[Manim] Animation 36: Write(Text('How AI Works')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] [01/10/26 21:45:29] INFO     Animation 36 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_3439319138_2231324[Manim] 57.mp4'[Manim] INFO     Animation 37 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2341082278_1258618[Manim] 090.mp4'[Manim] Animation 38: FadeIn(RoundedRectangle), etc.:   0%|          | 0/23 [00:00<?, ?it/s][Manim] Animation 38: FadeIn(RoundedRectangle), etc.:  35%|###4      | 8/23 [00:00<00:00, 79.61it/s][Manim] Animation 38: FadeIn(RoundedRectangle), etc.:  70%|######9   | 16/23 [00:00<00:00, 63.03it/s][Manim] Animation 38: FadeIn(RoundedRectangle), etc.: 100%|##########| 23/23 [00:00<00:00, 55.30it/s][Manim] [01/10/26 21:45:31] INFO     Animation 38 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4159240680_5153552[Manim] 7.mp4'[Manim] INFO     Animation 39 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4249682336_3733730[Manim] 087.mp4'[Manim] Animation 40: Write(Text('� Algorithms: decision trees, neural networks')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 40: Write(Text('� Algorithms: decision trees, neural networks')):  60%|######    | 9/15 [00:00<00:00, 80.34it/s][Manim] [01/10/26 21:45:32] INFO     Animation 40 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_951300572_20541964[Manim] 88.mp4'[Manim] [01/10/26 21:45:33] INFO     Animation 41 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4071516364_7361786[Manim] .mp4'[Manim] Animation 42: Write(Text('� Data: training, testing, validation')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 42: Write(Text('� Data: training, testing, validation')):  60%|######    | 9/15 [00:00<00:00, 86.50it/s][Manim] [01/10/26 21:45:35] INFO     Animation 42 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_964064414_10222333[Manim] 81.mp4'[Manim] [01/10/26 21:45:36] INFO     Animation 43 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4071516364_1265120[Manim] 972.mp4'[Manim] Animation 44: Write(Text('� AI systems learn from data to make predictions')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 44: Write(Text('� AI systems learn from data to make predictions')):  53%|#####3    | 8/15 [00:00<00:00, 68.87it/s][Manim] Animation 44: Write(Text('� AI systems learn from data to make predictions')): 100%|##########| 15/15 [00:00<00:00, 57.86it/s][Manim] [01/10/26 21:45:38] INFO     Animation 44 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2379622948_1717400[Manim] 488.mp4'[Manim] [01/10/26 21:45:39] INFO     Animation 45 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4071516364_1591208[Manim] 315.mp4'[Manim] Animation 46: Write(MathTex('y = mx + b')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] [01/10/26 21:45:40] INFO     Animation 46 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_3772213287_1149970[Manim] 104.mp4'[Manim] [01/10/26 21:45:42] INFO     Animation 47 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4071516364_2436637[Manim] 893.mp4'[Manim] Animation 48: Write(MathTex('f(x) = sin(x)')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 48: Write(MathTex('f(x) = sin(x)')): 100%|##########| 15/15 [00:00<00:00, 141.77it/s][Manim] [01/10/26 21:45:43] INFO     Animation 48 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_397102906_23153790[Manim] 69.mp4'[Manim] [01/10/26 21:45:45] INFO     Animation 49 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4247107814_2341186[Manim] 68.mp4'[Manim] [01/10/26 21:45:47] INFO     Animation 50 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2570854668_2431857[Manim] 287.mp4'[Manim] Animation 51: FadeOut(Text('How AI Works')), etc.:   0%|          | 0/8 [00:00<?, ?it/s][Manim] Animation 51: FadeOut(Text('How AI Works')), etc.:  25%|##5       | 2/8 [00:00<00:00, 13.28it/s][Manim] Animation 51: FadeOut(Text('How AI Works')), etc.:  50%|#####     | 4/8 [00:00<00:00, 12.82it/s][Manim] Animation 51: FadeOut(Text('How AI Works')), etc.:  75%|#######5  | 6/8 [00:00<00:00, 12.87it/s][Manim] Animation 51: FadeOut(Text('How AI Works')), etc.: 100%|##########| 8/8 [00:00<00:00, 12.46it/s][Manim] [01/10/26 21:45:50] INFO     Animation 51 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4156099156_4048423[Manim] 284.mp4'[Manim] Animation 52: Write(Text('Real-World Examples')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 52: Write(Text('Real-World Examples')):  73%|#######3  | 11/15 [00:00<00:00, 109.10it/s][Manim] [01/10/26 21:45:52] INFO     Animation 52 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_1615297735_2231324[Manim] 57.mp4'[Manim] INFO     Animation 53 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2341082278_3597049[Manim] 348.mp4'[Manim] Animation 54: FadeIn(RoundedRectangle), etc.:   0%|          | 0/23 [00:00<?, ?it/s][Manim] Animation 54: FadeIn(RoundedRectangle), etc.:  35%|###4      | 8/23 [00:00<00:00, 72.58it/s][Manim] Animation 54: FadeIn(RoundedRectangle), etc.:  70%|######9   | 16/23 [00:00<00:00, 60.55it/s][Manim] Animation 54: FadeIn(RoundedRectangle), etc.: 100%|##########| 23/23 [00:00<00:00, 56.95it/s][Manim] [01/10/26 21:45:53] INFO     Animation 54 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_1254064409_3477732[Manim] 526.mp4'[Manim] [01/10/26 21:45:54] INFO     Animation 55 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4249682336_2163712[Manim] 830.mp4'[Manim] Animation 56: Write(Text('� Virtual assistants: Siri, Alexa, Google Assistant')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 56: Write(Text('� Virtual assistants: Siri, Alexa, Google Assistant')):  47%|####6     | 7/15 [00:00<00:00, 60.29it/s][Manim] Animation 56: Write(Text('� Virtual assistants: Siri, Alexa, Google Assistant')):  93%|#########3| 14/15 [00:00<00:00, 53.13it/s][Manim] [01/10/26 21:45:56] INFO     Animation 56 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_3827392105_3861050[Manim] 272.mp4'[Manim] INFO     Animation 57 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4071516364_2286215[Manim] 095.mp4'[Manim] Animation 58: Write(Text('� Image recognition: self-driving cars, facial recognition')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 58: Write(Text('� Image recognition: self-driving cars, facial recognition')):  47%|####6     | 7/15 [00:00<00:00, 59.02it/s][Manim] Animation 58: Write(Text('� Image recognition: self-driving cars, facial recognition')):  87%|########6 | 13/15 [00:00<00:00, 48.81it/s][Manim] [01/10/26 21:45:58] INFO     Animation 58 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_623032305_36221166[Manim] 98.mp4'[Manim] [01/10/26 21:46:00] INFO     Animation 59 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4071516364_1370332[Manim] 694.mp4'[Manim] Animation 60: Write(Text('� Predictive maintenance: reduces downtime and increases efficiency')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 60: Write(Text('� Predictive maintenance: reduces downtime and increases efficiency')):  47%|####6     | 7/15 [00:00<00:00, 61.05it/s][Manim] Animation 60: Write(Text('� Predictive maintenance: reduces downtime and increases efficiency')):  93%|#########3| 14/15 [00:00<00:00, 46.61it/s][Manim] [01/10/26 21:46:02] INFO     Animation 60 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2735835016_1296098[Manim] 645.mp4'[Manim] [01/10/26 21:46:04] INFO     Animation 61 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4247107814_3754485[Manim] 473.mp4'[Manim] [01/10/26 21:46:06] INFO     Animation 62 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4223145726_3026571[Manim] 819.mp4'[Manim] Animation 63: FadeOut(Text('Real-World Examples')), etc.:   0%|          | 0/8 [00:00<?, ?it/s][Manim] Animation 63: FadeOut(Text('Real-World Examples')), etc.:  25%|##5       | 2/8 [00:00<00:00, 11.16it/s][Manim] Animation 63: FadeOut(Text('Real-World Examples')), etc.:  50%|#####     | 4/8 [00:00<00:00, 11.43it/s][Manim] Animation 63: FadeOut(Text('Real-World Examples')), etc.:  75%|#######5  | 6/8 [00:00<00:00, 11.50it/s][Manim] Animation 63: FadeOut(Text('Real-World Examples')), etc.: 100%|##########| 8/8 [00:00<00:00, 11.64it/s][Manim] [01/10/26 21:46:10] INFO     Animation 63 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4104842369_1489940[Manim] 813.mp4'[Manim] Animation 64: Write(Text('Key Takeaway')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 64: Write(Text('Key Takeaway')):  87%|########6 | 13/15 [00:00<00:00, 125.56it/s][Manim] [01/10/26 21:46:12] INFO     Animation 64 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_1070507365_2231324[Manim] 57.mp4'[Manim] INFO     Animation 65 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2341082278_1027560[Manim] 801.mp4'[Manim] Animation 66: FadeIn(RoundedRectangle), etc.:   0%|          | 0/23 [00:00<?, ?it/s][Manim] Animation 66: FadeIn(RoundedRectangle), etc.:  26%|##6       | 6/23 [00:00<00:00, 55.61it/s][Manim] Animation 66: FadeIn(RoundedRectangle), etc.:  52%|#####2    | 12/23 [00:00<00:00, 47.01it/s][Manim] Animation 66: FadeIn(RoundedRectangle), etc.:  74%|#######3  | 17/23 [00:00<00:00, 40.10it/s][Manim] Animation 66: FadeIn(RoundedRectangle), etc.:  96%|#########5| 22/23 [00:00<00:00, 39.01it/s][Manim] [01/10/26 21:46:14] INFO     Animation 66 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2619622638_7581984[Manim] 46.mp4'[Manim] [01/10/26 21:46:15] INFO     Animation 67 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4249682336_2923939[Manim] 811.mp4'[Manim] Animation 68: Write(Text('� Can learn from data and make decisions')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 68: Write(Text('� Can learn from data and make decisions')):  60%|######    | 9/15 [00:00<00:00, 80.35it/s][Manim] [01/10/26 21:46:16] INFO     Animation 68 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_884387211_39656898[Manim] 44.mp4'[Manim] [01/10/26 21:46:17] INFO     Animation 69 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4071516364_9497708[Manim] 50.mp4'[Manim] Animation 70: Write(Text('� Used in many industries and daily life')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 70: Write(Text('� Used in many industries and daily life')):  53%|#####3    | 8/15 [00:00<00:00, 71.91it/s][Manim] [01/10/26 21:46:19] INFO     Animation 70 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_1781547912_2735532[Manim] 914.mp4'[Manim] [01/10/26 21:46:20] INFO     Animation 71 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4071516364_1325851[Manim] 212.mp4'[Manim] Animation 72: Write(Text('� Has the potential to improve our lives and make tasks easier')):   0%|          | 0/15 [00:00<?, ?it/s][Manim] Animation 72: Write(Text('� Has the potential to improve our lives and make tasks easier')):  47%|####6     | 7/15 [00:00<00:00, 62.33it/s][Manim] Animation 72: Write(Text('� Has the potential to improve our lives and make tasks easier')):  93%|#########3| 14/15 [00:00<00:00, 52.21it/s][Manim] [01/10/26 21:46:22] INFO     Animation 72 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2491456930_1417065[Manim] 873.mp4'[Manim] [01/10/26 21:46:24] INFO     Animation 73 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_4247107814_1451100[Manim] 918.mp4'[Manim] [01/10/26 21:46:26] INFO     Animation 74 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_2135536735_4236420[Manim] 939.mp4'[Manim] Animation 75: FadeOut(Text('Key Takeaway')), etc.:   0%|          | 0/8 [00:00<?, ?it/s][Manim] Animation 75: FadeOut(Text('Key Takeaway')), etc.:  25%|##5       | 2/8 [00:00<00:00, 12.03it/s][Manim] Animation 75: FadeOut(Text('Key Takeaway')), etc.:  50%|#####     | 4/8 [00:00<00:00, 12.25it/s][Manim] Animation 75: FadeOut(Text('Key Takeaway')), etc.:  75%|#######5  | 6/8 [00:00<00:00, 12.89it/s][Manim] Animation 75: FadeOut(Text('Key Takeaway')), etc.: 100%|##########| 8/8 [00:00<00:00, 13.01it/s][Manim] [01/10/26 21:46:29] INFO     Animation 75 : Partial    scene_file_writer.py:590[Manim] movie file written in[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\partial_mo[Manim] vie_files\VideoScene\4072[Manim] 820271_983688236_40031292[Manim] 84.mp4'[Manim] INFO     Combining to Movie file.  scene_file_writer.py:740[Manim] [01/10/26 21:46:34] WARNING  Some options were not     scene_file_writer.py:802[Manim] used: {'shortest': '1',[Manim] 'metadata':[Manim] 'comment=Rendered with[Manim] Manim Community v0.19.1'}[Manim] INFO                               scene_file_writer.py:887[Manim] File ready at[Manim] 'D:\VIDEO\yt-agent\yt-age[Manim] nt\medias\videos\generate[Manim] d_video\480p15\generated_[Manim] video.mp4'[Manim] INFO     Rendered VideoScene                   scene.py:279[Manim] Played 76 animations
+✅ Rendering successful!
+============================================================VIDEO CONTENT PLAN============================================================
+TOPIC: What is AI
+TARGET AUDIENCE: General audience with basic technical background
+INTENT: Understand the concept and basic principles of Artificial Intelligence
+CONTENT OUTLINE:------------------------------------------------------------
+Introduction  > Define AI in simple terms    - AI = Artificial Intelligence    - Real-world analogy: smart home devices
+What AI Can Do  > Types of AI tasks and applications    - Machine Learning    - Natural Language Processing    - Computer Vision
+How AI Works  > Basic AI concepts and algorithms    - Algorithms: decision trees, neural networks    - Data: training, testing, validation
+Real-World Examples  > AI in daily life and industries    - Virtual assistants    - Image recognition    - Predictive maintenance
+============================================================
+MANIM SCENE PLAN============================================================
+============================================================
+GENERATED MANIM CODE============================================================File: generated_video.pyLines: 168Size: 8761 characters
+To render:  manim -pql --media_dir ./medias -o video generated_video.py============================================================

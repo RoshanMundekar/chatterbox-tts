@@ -14410,3 +14410,973 @@ class ShivajiMaharaj(Scene):
 
 ================================================================================
 
+
+================================================================================
+TIMESTAMP: 2026-01-10 21:39:07
+FUNCTION: call_llm
+================================================================================
+
+SYSTEM PROMPT (first 200 chars):
+
+You are an expert educational video content strategist with 10+ years experience designing curricula for visual learners.
+
+**Your expertise**: Breaking complex topics into digestible 3-minute animate...
+
+USER INPUT:
+what is ai
+
+
+LLM OUTPUT:
+```json
+{
+  "topic": "What is AI",
+  "audience": "Beginners with somewhat technical background",
+  "intent": "Understand AI as a technology that enables machines to perform tasks autonomously",
+  "outline": {
+    "Introduction": {
+      "description": "Define AI in simple terms",
+      "subtopics": ["AI = Artificial Intelligence", "Real-world analogy: smart home devices"]
+    },
+    "Types of AI": {
+      "description": "Narrow vs. General AI, and AI applications",
+      "subtopics": ["Narrow AI: Virtual assistants, image recognition", "General AI: Self-awareness, decision-making"]
+    },
+    "How AI Works": {
+      "description": "Machine learning, neural networks, and data",
+      "subtopics": ["Machine learning: Training data, algorithms", "Neural networks: Inspiration from human brain", "Data: Collection, analysis"]
+    },
+    "Real-World Examples": {
+      "description": "AI in daily life",
+      "subtopics": ["Virtual assistants", "Image recognition", "Predictive maintenance"]
+    }
+  }
+}
+```
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2026-01-10 21:39:08
+FUNCTION: call_llm
+================================================================================
+
+SYSTEM PROMPT (first 200 chars):
+
+You are a Manim animation scene planner. Convert the educational outline into scene-by-scene descriptions.
+
+**Your role**: Bridge between content outline and Manim code generation include diagrams if...
+
+USER INPUT:
+{
+  "topic": "What is AI",
+  "audience": "Beginners with somewhat technical background",
+  "intent": "Understand AI as a technology that enables machines to perform tasks autonomously",
+  "outline": {
+    "Introduction": {
+      "description": "Define AI in simple terms",
+      "subtopics": [
+        "AI = Artificial Intelligence",
+        "Real-world analogy: smart home devices"
+      ]
+    },
+    "Types of AI": {
+      "description": "Narrow vs. General AI, and AI applications",
+      "subtopics": [
+        "Narrow AI: Virtual assistants, image recognition",
+        "General AI: Self-awareness, decision-making"
+      ]
+    },
+    "How AI Works": {
+      "description": "Machine learning, neural networks, and data",
+      "subtopics": [
+        "Machine learning: Training data, algorithms",
+        "Neural networks: Inspiration from human brain",
+        "Data: Collection, analysis"
+      ]
+    },
+    "Real-World Examples": {
+      "description": "AI in daily life",
+      "subtopics": [
+        "Virtual assistants",
+        "Image recognition",
+        "Predictive maintenance"
+      ]
+    }
+  }
+}
+
+LLM OUTPUT:
+Here are the scene-by-scene descriptions based on the provided outline:
+
+---
+Scene 1: What is AI
+
+NARRATION: 
+Artificial Intelligence, or AI, is a technology that enables machines to perform tasks autonomously. Imagine having a smart home device that can learn your preferences and adapt to your routine. This is a simple example of AI in action. AI is not just a buzzword; it's a real technology that's changing the way we live and work.
+
+KEY_CONTENT:
+Definition: AI is a technology that enables machines to perform tasks autonomously.
+Key Facts:
+  - AI is inspired by human intelligence, but it's not conscious.
+  - AI can learn from data and improve its performance over time.
+  - AI is used in various applications, from virtual assistants to image recognition.
+Example: Smart home devices can learn your preferences and adapt to your routine.
+
+EQUATIONS:
+none
+
+VISUAL: Title + Definition Box + Key Points. A simple diagram of a smart home device with a brain-like structure and a lightbulb turning on.
+
+---
+Scene 2: Types of AI
+
+NARRATION: 
+There are two main types of AI: Narrow AI and General AI. Narrow AI is designed to perform a specific task, like virtual assistants or image recognition. General AI, on the other hand, is designed to perform any intellectual task that a human can. While we're still far from achieving General AI, it's an exciting area of research.
+
+KEY_CONTENT:
+Definition: Narrow AI is designed to perform a specific task, while General AI is designed to perform any intellectual task.
+Key Facts:
+  - Narrow AI is used in various applications, from virtual assistants to image recognition.
+  - General AI is still in its infancy, but it has the potential to revolutionize many industries.
+  - AI applications are diverse and continue to grow.
+Example: Virtual assistants like Siri and Alexa are examples of Narrow AI.
+
+EQUATIONS:
+none
+
+VISUAL: Title + Definition Box + Key Points. A flowchart with two branches: Narrow AI and General AI.
+
+---
+Scene 3: How AI Works
+
+NARRATION: 
+So, how does AI work? It's based on machine learning, which involves training data and algorithms. Neural networks are inspired by the human brain and are used to process complex data. And, of course, data is the lifeblood of AI – we need to collect and analyze it to train our models.
+
+KEY_CONTENT:
+Definition: Machine learning involves training data and algorithms, while neural networks are inspired by the human brain.
+Key Facts:
+  - Machine learning is a subset of AI that enables machines to learn from data.
+  - Neural networks are used to process complex data and make predictions.
+  - Data is essential for training AI models.
+Example: Image recognition systems use machine learning to identify objects in images.
+
+EQUATIONS:
+- y = mx + b (linear regression)
+- f(x) = σ(w1x1 + w2x2 + b) (neural network)
+
+VISUAL: Title + Definition Box + Key Points. A simple diagram of a neural network with interconnected nodes.
+
+---
+Scene 4: Real-World Examples
+
+NARRATION: 
+AI is all around us, from virtual assistants to image recognition. But it's not just about technology – AI is also used in various industries, like predictive maintenance. By analyzing data and identifying patterns, AI can help us predict when machines are likely to fail, reducing downtime and increasing efficiency.
+
+KEY_CONTENT:
+Definition: Predictive maintenance uses AI to analyze data and identify patterns.
+Key Facts:
+  - Virtual assistants are examples of Narrow AI.
+  - Image recognition is used in various applications, from security to healthcare.
+  - Predictive maintenance is a real-world example of AI in action.
+Example: Predictive maintenance can help reduce downtime and increase efficiency in manufacturing.
+
+EQUATIONS:
+none
+
+VISUAL: Title + Definition Box + Key Points. A simple diagram of a manufacturing plant with a predictive maintenance system.
+
+---
+Scene 5: Key Takeaway
+
+NARRATION: 
+In conclusion, AI is a technology that enables machines to perform tasks autonomously. From Narrow AI to General AI, and from machine learning to neural networks, AI is a complex and exciting field. By understanding how AI works and its various applications, we can unlock its full potential and create a better future for ourselves and future generations.
+
+KEY_CONTENT:
+Definition: AI is a technology that enables machines to perform tasks autonomously.
+Key Facts:
+  - AI is used in various applications, from virtual assistants to image recognition.
+  - AI has the potential to revolutionize many industries.
+  - Understanding AI is essential for unlocking its full potential.
+Example: AI can help us create a better future by automating tasks and improving efficiency.
+
+EQUATIONS:
+none
+
+VISUAL: Title + Definition Box + Key Points. A simple diagram of a robot with a brain-like structure and a lightbulb turning on.
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2026-01-10 21:39:27
+FUNCTION: call_llm_text
+================================================================================
+
+SYSTEM PROMPT (first 200 chars):
+
+You are a Manim code generator. Convert scene descriptions into working Python code.
+
+**Success Definition**: Generate code that renders a clean educational video with readable text.
+
+## EXACT TEMPLA...
+
+USER INPUT:
+Scene Plan:
+Here are the scene-by-scene descriptions based on the provided outline:
+
+---
+Scene 1: What is AI
+
+NARRATION: 
+Artificial Intelligence, or AI, is a technology that enables machines to perform tasks autonomously. Imagine having a smart home device that can learn your preferences and adapt to your routine. This is a simple example of AI in action. AI is not just a buzzword; it's a real technology that's changing the way we live and work.
+
+KEY_CONTENT:
+Definition: AI is a technology that enables machines to perform tasks autonomously.
+Key Facts:
+  - AI is inspired by human intelligence, but it's not conscious.
+  - AI can learn from data and improve its performance over time.
+  - AI is used in various applications, from virtual assistants to image recognition.
+Example: Smart home devices can learn your preferences and adapt to your routine.
+
+EQUATIONS:
+none
+
+VISUAL: Title + Definition Box + Key Points. A simple diagram of a smart home device with a brain-like structure and a lightbulb turning on.
+
+---
+Scene 2: Types of AI
+
+NARRATION: 
+There are two main types of AI: Narrow AI and General AI. Narrow AI is designed to perform a specific task, like virtual assistants or image recognition. General AI, on the other hand, is designed to perform any intellectual task that a human can. While we're still far from achieving General AI, it's an exciting area of research.
+
+KEY_CONTENT:
+Definition: Narrow AI is designed to perform a specific task, while General AI is designed to perform any intellectual task.
+Key Facts:
+  - Narrow AI is used in various applications, from virtual assistants to image recognition.
+  - General AI is still in its infancy, but it has the potential to revolutionize many industries.
+  - AI applications are diverse and continue to grow.
+Example: Virtual assistants like Siri and Alexa are examples of Narrow AI.
+
+EQUATIONS:
+none
+
+VISUAL: Title + Definition Box + Key Points. A flowchart with two branches: Narrow AI and General AI.
+
+---
+Scene 3: How AI Works
+
+NARRATION: 
+So, how does AI work? It's based on machine learning, which involves training data and algorithms. Neural networks are inspired by the human brain and are used to process complex data. And, of course, data is the lifeblood of AI – we need to collect and analyze it to train our models.
+
+KEY_CONTENT:
+Definition: Machine learning involves training data and algorithms, while neural networks are inspired by the human brain.
+Key Facts:
+  - Machine learning is a subset of AI that enables machines to learn from data.
+  - Neural networks are used to process complex data and make predictions.
+  - Data is essential for training AI models.
+Example: Image recognition systems use machine learning to identify objects in images.
+
+EQUATIONS:
+- y = mx + b (linear regression)
+- f(x) = σ(w1x1 + w2x2 + b) (neural network)
+
+VISUAL: Title + Definition Box + Key Points. A simple diagram of a neural network with interconnected nodes.
+
+---
+Scene 4: Real-World Examples
+
+NARRATION: 
+AI is all around us, from virtual assistants to image recognition. But it's not just about technology – AI is also used in various industries, like predictive maintenance. By analyzing data and identifying patterns, AI can help us predict when machines are likely to fail, reducing downtime and increasing efficiency.
+
+KEY_CONTENT:
+Definition: Predictive maintenance uses AI to analyze data and identify patterns.
+Key Facts:
+  - Virtual assistants are examples of Narrow AI.
+  - Image recognition is used in various applications, from security to healthcare.
+  - Predictive maintenance is a real-world example of AI in action.
+Example: Predictive maintenance can help reduce downtime and increase efficiency in manufacturing.
+
+EQUATIONS:
+none
+
+VISUAL: Title + Definition Box + Key Points. A simple diagram of a manufacturing plant with a predictive maintenance system.
+
+---
+Scene 5: Key Takeaway
+
+NARRATION: 
+In conclusion, AI is a technology that enables machines to perform tasks autonomously. From Narrow AI to General AI, and from machine learning to neural networks, AI is a complex and exciting field. By understanding how AI works and its various applications, we can unlock its full potential and create a better future for ourselves and future generations.
+
+KEY_CONTENT:
+Definition: AI is a technology that enables machines to perform tasks autonomously.
+Key Facts:
+  - AI is used in various applications, from virtual assistants to image recognition.
+  - AI has the potential to revolutionize many industries.
+  - Understanding AI is essential for unlocking its full potential.
+Example: AI can help us create a better future by automating tasks and improving efficiency.
+
+EQUATIONS:
+none
+
+VISUAL: Title + Definition Box + Key Points. A simple diagram of a robot with a brain-like structure and a lightbulb turning on.
+
+LLM OUTPUT:
+Here is the complete code for the 5-scene video:
+
+```python
+from manim import *
+
+class VideoScene(Scene):
+    def construct(self):
+        # Scene 1: What is AI
+        self.add_sound("audio/scene_1.wav")
+        
+        title = Text("What is AI", font_size=54, color="#7c3aed").to_edge(UP, buff=0.5)
+        definition_box = RoundedRectangle(width=13, height=2, color="#7c3aed").next_to(title, DOWN, buff=0.5)
+        definition = Text("AI is a technology that enables machines to perform tasks autonomously.", font_size=24).scale_to_fit_width(12).move_to(definition_box)
+        key_points = VGroup(
+            Text("• AI is inspired by human intelligence, but it's not conscious.", font_size=22),
+            Text("• AI can learn from data and improve its performance over time.", font_size=22),
+            Text("• AI is used in various applications, from virtual assistants to image recognition.", font_size=22)
+        ).arrange(DOWN, aligned_edge=LEFT, buff=0.3)
+        key_points.next_to(definition_box, DOWN, buff=0.5)
+        
+        self.play(Write(title), run_time=1)
+        self.wait(0.5)
+        self.play(FadeIn(definition_box), Write(definition), run_time=1.5)
+        self.wait(1.5)  
+        self.play(Write(key_points[0]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[1]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[2]), run_time=1)
+        self.wait(2)  
+        self.play(*[FadeOut(mob) for mob in self.mobjects], run_time=0.5)
+        
+        # Scene 2: Types of AI
+        self.add_sound("audio/scene_2.wav")
+        
+        title = Text("Types of AI", font_size=54, color="#7c3aed").to_edge(UP, buff=0.5)
+        definition_box = RoundedRectangle(width=13, height=2, color="#7c3aed").next_to(title, DOWN, buff=0.5)
+        definition = Text("Narrow AI is designed to perform a specific task, while General AI is designed to perform any intellectual task.", font_size=24).scale_to_fit_width(12).move_to(definition_box)
+        key_points = VGroup(
+            Text("• Narrow AI is used in various applications, from virtual assistants to image recognition.", font_size=22),
+            Text("• General AI is still in its infancy, but it has the potential to revolutionize many industries.", font_size=22)
+        ).arrange(DOWN, aligned_edge=LEFT, buff=0.3)
+        key_points.next_to(definition_box, DOWN, buff=0.5)
+        
+        self.play(Write(title), run_time=1)
+        self.wait(0.5)
+        self.play(FadeIn(definition_box), Write(definition), run_time=1.5)
+        self.wait(1.5)  
+        self.play(Write(key_points[0]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[1]), run_time=1)
+        self.wait(2)  
+        self.play(*[FadeOut(mob) for mob in self.mobjects], run_time=0.5)
+        
+        # Scene 3: How AI Works
+        self.add_sound("audio/scene_3.wav")
+        
+        title = Text("How AI Works", font_size=54, color="#7c3aed").to_edge(UP, buff=0.5)
+        definition_box = RoundedRectangle(width=13, height=2, color="#7c3aed").next_to(title, DOWN, buff=0.5)
+        definition = Text("Machine learning involves training data and algorithms, while neural networks are inspired by the human brain.", font_size=24).scale_to_fit_width(12).move_to(definition_box)
+        key_points = VGroup(
+            Text("• Machine learning is a subset of AI that enables machines to learn from data.", font_size=22),
+            Text("• Neural networks are used to process complex data and make predictions.", font_size=22)
+        ).arrange(DOWN, aligned_edge=LEFT, buff=0.3)
+        key_points.next_to(definition_box, DOWN, buff=0.5)
+        
+        equation_box = RoundedRectangle(width=10, height=2, color="#7c3aed").next_to(key_points, DOWN, buff=0.6)
+        equation = VGroup(
+            MathTex("y = mx + b", font_size=36).scale(0.8).to_edge(DOWN, buff=0.8),
+            MathTex("f(x) = σ(w1x1 + w2x2 + b)", font_size=36).scale(0.8).to_edge(DOWN, buff=0.8)
+        ).arrange(DOWN, aligned_edge=LEFT, buff=0.3)
+        equation.next_to(equation_box, DOWN, buff=0.5)
+        
+        self.play(Write(title), run_time=1)
+        self.wait(0.5)
+        self.play(FadeIn(definition_box), Write(definition), run_time=1.5)
+        self.wait(1.5)  
+        self.play(Write(key_points[0]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[1]), run_time=1)
+        self.wait(1)  
+        self.play(FadeIn(equation_box), Write(equation[0]), run_time=1)
+        self.wait(1)  
+        self.play(Write(equation[1]), run_time=1)
+        self.wait(2)  
+        self.play(*[FadeOut(mob) for mob in self.mobjects], run_time=0.5)
+        
+        # Scene 4: Real-World Examples
+        self.add_sound("audio/scene_4.wav")
+        
+        title = Text("Real-World Examples", font_size=54, color="#7c3aed").to_edge(UP, buff=0.5)
+        definition_box = RoundedRectangle(width=13, height=2, color="#7c3aed").next_to(title, DOWN, buff=0.5)
+        definition = Text("Predictive maintenance uses AI to analyze data and identify patterns.", font_size=24).scale_to_fit_width(12).move_to(definition_box)
+        key_points = VGroup(
+            Text("• Virtual assistants are examples of Narrow AI.", font_size=22),
+            Text("• Image recognition is used in various applications, from security to healthcare.", font_size=22)
+        ).arrange(DOWN, aligned_edge=LEFT, buff=0.3)
+        key_points.next_to(definition_box, DOWN, buff=0.5)
+        
+        self.play(Write(title), run_time=1)
+        self.wait(0.5)
+        self.play(FadeIn(definition_box), Write(definition), run_time=1.5)
+        self.wait(1.5)  
+        self.play(Write(key_points[0]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[1]), run_time=1)
+        self.wait(2)  
+        self.play(*[FadeOut(mob) for mob in self.mobjects], run_time=0.5)
+        
+        # Scene 5: Key Takeaway
+        self.add_sound("audio/scene_5.wav")
+        
+        title = Text("Key Takeaway", font_size=54, color="#7c3aed").to_edge(UP, buff=0.5)
+        definition_box = RoundedRectangle(width=13, height=2, color="#7c3aed").next_to(title, DOWN, buff=0.5)
+        definition = Text("AI is a technology that enables machines to perform tasks autonomously.", font_size=24).scale_to_fit_width(12).move_to(definition_box)
+        key_points = VGroup(
+            Text("• AI is used in various applications, from virtual assistants to image recognition.", font_size=22),
+            Text("• AI has the potential to revolutionize many industries.", font_size=22)
+        ).arrange(DOWN, aligned_edge=LEFT, buff=0.3)
+        key_points.next_to(definition_box, DOWN, buff=0.5)
+        
+        self.play(Write(title), run_time=1)
+        self.wait(0.5)
+        self.play(FadeIn(definition_box), Write(definition), run_time=1.5)
+        self.wait(1.5)  
+        self.play(Write(key_points[0]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[1]), run_time=1)
+        self.wait(2)  
+        self.play(*[FadeOut(mob) for mob in self.mobjects], run_time=0.5)
+```
+
+This code generates a 5-scene video based on the provided scene plan. Each scene includes a title, definition box, key points, and a visual representation of the concept being discussed. The code uses the Manim library to create the animations and visual effects.
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2026-01-10 21:43:56
+FUNCTION: call_llm
+================================================================================
+
+SYSTEM PROMPT (first 200 chars):
+
+You are an expert educational video content strategist with 10+ years experience designing curricula for visual learners.
+
+**Your expertise**: Breaking complex topics into digestible 3-minute animate...
+
+USER INPUT:
+what is AI
+
+LLM OUTPUT:
+```json
+{
+  "topic": "What is AI",
+  "audience": "General audience with basic technical background",
+  "intent": "Understand the concept and basic principles of Artificial Intelligence",
+  "outline": {
+    "Introduction": {
+      "description": "Define AI in simple terms",
+      "subtopics": ["AI = Artificial Intelligence", "Real-world analogy: smart home devices"]
+    },
+    "What AI Can Do": {
+      "description": "Types of AI tasks and applications",
+      "subtopics": ["Machine Learning", "Natural Language Processing", "Computer Vision"]
+    },
+    "How AI Works": {
+      "description": "Basic AI concepts and algorithms",
+      "subtopics": ["Algorithms: decision trees, neural networks", "Data: training, testing, validation"]
+    },
+    "Real-World Examples": {
+      "description": "AI in daily life and industries",
+      "subtopics": ["Virtual assistants", "Image recognition", "Predictive maintenance"]
+    }
+  }
+}
+```
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2026-01-10 21:43:58
+FUNCTION: call_llm
+================================================================================
+
+SYSTEM PROMPT (first 200 chars):
+
+You are a Manim animation scene planner. Convert the educational outline into scene-by-scene descriptions.
+
+**Your role**: Bridge between content outline and Manim code generation include diagrams if...
+
+USER INPUT:
+{
+  "topic": "What is AI",
+  "audience": "General audience with basic technical background",
+  "intent": "Understand the concept and basic principles of Artificial Intelligence",
+  "outline": {
+    "Introduction": {
+      "description": "Define AI in simple terms",
+      "subtopics": [
+        "AI = Artificial Intelligence",
+        "Real-world analogy: smart home devices"
+      ]
+    },
+    "What AI Can Do": {
+      "description": "Types of AI tasks and applications",
+      "subtopics": [
+        "Machine Learning",
+        "Natural Language Processing",
+        "Computer Vision"
+      ]
+    },
+    "How AI Works": {
+      "description": "Basic AI concepts and algorithms",
+      "subtopics": [
+        "Algorithms: decision trees, neural networks",
+        "Data: training, testing, validation"
+      ]
+    },
+    "Real-World Examples": {
+      "description": "AI in daily life and industries",
+      "subtopics": [
+        "Virtual assistants",
+        "Image recognition",
+        "Predictive maintenance"
+      ]
+    }
+  }
+}
+
+LLM OUTPUT:
+Here are the scene-by-scene descriptions for the given educational outline:
+
+---
+
+## Scene 1: What is AI
+
+NARRATION: 
+Artificial Intelligence, or AI, is a term you've probably heard before. But what does it really mean? AI refers to the development of computer systems that can perform tasks that would typically require human intelligence. Think of it like a smart home device that can learn your preferences and adapt to your needs.
+
+KEY_CONTENT:
+Definition: AI = Artificial Intelligence that learns from data patterns.
+Key Facts:
+  - Uses algorithms to make decisions
+  - Can perform tasks that typically require human intelligence
+  - Examples include virtual assistants and image recognition
+Example: Your smart home device can learn your schedule and adjust the temperature accordingly.
+
+EQUATIONS: none
+
+VISUAL: Title "What is AI" + Definition Box + Key Points (uses algorithms, performs tasks that require human intelligence, examples include virtual assistants and image recognition)
+
+---
+
+## Scene 2: Real-World Analogy
+
+NARRATION: 
+Imagine you have a smart home device that can learn your preferences and adapt to your needs. This is a great example of how AI works in real life. Just like how your device can learn your schedule and adjust the temperature, AI systems can learn from data and make decisions on their own.
+
+KEY_CONTENT:
+Definition: AI is like a smart home device that learns from data patterns.
+Key Facts:
+  - Can learn from data and make decisions
+  - Can adapt to new situations and preferences
+  - Examples include virtual assistants and image recognition
+Example: Your smart home device can learn your favorite music and play it when you're in a good mood.
+
+EQUATIONS: none
+
+VISUAL: Title "Real-World Analogy" + Definition Box + Key Points (learns from data, adapts to new situations, examples include virtual assistants and image recognition)
+
+---
+
+## Scene 3: What AI Can Do
+
+NARRATION: 
+So, what can AI do? There are many types of AI tasks and applications. Some examples include Machine Learning, Natural Language Processing, and Computer Vision. These tasks allow AI systems to learn from data, understand human language, and recognize images.
+
+KEY_CONTENT:
+Definition: AI can perform tasks like Machine Learning, Natural Language Processing, and Computer Vision.
+Key Facts:
+  - Machine Learning: learns from data to make predictions
+  - Natural Language Processing: understands human language
+  - Computer Vision: recognizes images
+Example: Virtual assistants like Siri and Alexa use Natural Language Processing to understand your voice commands.
+
+EQUATIONS: none
+
+VISUAL: Title "What AI Can Do" + Definition Box + Key Points (Machine Learning, Natural Language Processing, Computer Vision)
+
+---
+
+## Scene 4: How AI Works
+
+NARRATION: 
+But how does AI work? AI systems use algorithms to make decisions based on data. These algorithms can be simple or complex, and they allow AI systems to learn from data and make predictions. Data is also a crucial part of AI, as it's used to train and test AI models.
+
+KEY_CONTENT:
+Definition: AI uses algorithms to make decisions based on data.
+Key Facts:
+  - Algorithms: decision trees, neural networks
+  - Data: training, testing, validation
+  - AI systems learn from data to make predictions
+Example: Image recognition systems use neural networks to recognize images and make predictions.
+
+EQUATIONS:
+- y = mx + b (linear regression)
+- f(x) = sin(x) (sine function)
+
+VISUAL: Title "How AI Works" + Definition Box + Key Points (algorithms, data, AI systems learn from data) + Simple diagram (flowchart/process) using Squares and Arrows
+
+---
+
+## Scene 5: Real-World Examples
+
+NARRATION: 
+AI is all around us, and it's used in many industries and daily life. Some examples include virtual assistants, image recognition, and predictive maintenance. These applications show how AI can be used to improve our lives and make tasks easier.
+
+KEY_CONTENT:
+Definition: AI is used in many industries and daily life.
+Key Facts:
+  - Virtual assistants: Siri, Alexa, Google Assistant
+  - Image recognition: self-driving cars, facial recognition
+  - Predictive maintenance: reduces downtime and increases efficiency
+Example: Self-driving cars use image recognition to navigate roads and avoid obstacles.
+
+EQUATIONS: none
+
+VISUAL: Title "Real-World Examples" + Definition Box + Key Points (virtual assistants, image recognition, predictive maintenance)
+
+---
+
+## Scene 6: Key Takeaway
+
+NARRATION: 
+In conclusion, AI is a powerful technology that can learn from data and make decisions on its own. It's used in many industries and daily life, and it has the potential to improve our lives and make tasks easier. Remember, AI is like a smart home device that can learn your preferences and adapt to your needs.
+
+KEY_CONTENT:
+Definition: AI is a powerful technology that learns from data and makes decisions.
+Key Facts:
+  - Can learn from data and make decisions
+  - Used in many industries and daily life
+  - Has the potential to improve our lives and make tasks easier
+Example: AI can help doctors diagnose diseases more accurately and quickly.
+
+EQUATIONS: none
+
+VISUAL: Title "Key Takeaway" + Definition Box + Key Points (AI learns from data, used in many industries, has potential to improve lives)
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2026-01-10 21:44:17
+FUNCTION: call_llm_text
+================================================================================
+
+SYSTEM PROMPT (first 200 chars):
+
+You are a Manim code generator. Convert scene descriptions into working Python code.
+
+**Success Definition**: Generate code that renders a clean educational video with readable text.
+
+## EXACT TEMPLA...
+
+USER INPUT:
+Scene Plan:
+Here are the scene-by-scene descriptions for the given educational outline:
+
+---
+
+## Scene 1: What is AI
+
+NARRATION: 
+Artificial Intelligence, or AI, is a term you've probably heard before. But what does it really mean? AI refers to the development of computer systems that can perform tasks that would typically require human intelligence. Think of it like a smart home device that can learn your preferences and adapt to your needs.
+
+KEY_CONTENT:
+Definition: AI = Artificial Intelligence that learns from data patterns.
+Key Facts:
+  - Uses algorithms to make decisions
+  - Can perform tasks that typically require human intelligence
+  - Examples include virtual assistants and image recognition
+Example: Your smart home device can learn your schedule and adjust the temperature accordingly.
+
+EQUATIONS: none
+
+VISUAL: Title "What is AI" + Definition Box + Key Points (uses algorithms, performs tasks that require human intelligence, examples include virtual assistants and image recognition)
+
+---
+
+## Scene 2: Real-World Analogy
+
+NARRATION: 
+Imagine you have a smart home device that can learn your preferences and adapt to your needs. This is a great example of how AI works in real life. Just like how your device can learn your schedule and adjust the temperature, AI systems can learn from data and make decisions on their own.
+
+KEY_CONTENT:
+Definition: AI is like a smart home device that learns from data patterns.
+Key Facts:
+  - Can learn from data and make decisions
+  - Can adapt to new situations and preferences
+  - Examples include virtual assistants and image recognition
+Example: Your smart home device can learn your favorite music and play it when you're in a good mood.
+
+EQUATIONS: none
+
+VISUAL: Title "Real-World Analogy" + Definition Box + Key Points (learns from data, adapts to new situations, examples include virtual assistants and image recognition)
+
+---
+
+## Scene 3: What AI Can Do
+
+NARRATION: 
+So, what can AI do? There are many types of AI tasks and applications. Some examples include Machine Learning, Natural Language Processing, and Computer Vision. These tasks allow AI systems to learn from data, understand human language, and recognize images.
+
+KEY_CONTENT:
+Definition: AI can perform tasks like Machine Learning, Natural Language Processing, and Computer Vision.
+Key Facts:
+  - Machine Learning: learns from data to make predictions
+  - Natural Language Processing: understands human language
+  - Computer Vision: recognizes images
+Example: Virtual assistants like Siri and Alexa use Natural Language Processing to understand your voice commands.
+
+EQUATIONS: none
+
+VISUAL: Title "What AI Can Do" + Definition Box + Key Points (Machine Learning, Natural Language Processing, Computer Vision)
+
+---
+
+## Scene 4: How AI Works
+
+NARRATION: 
+But how does AI work? AI systems use algorithms to make decisions based on data. These algorithms can be simple or complex, and they allow AI systems to learn from data and make predictions. Data is also a crucial part of AI, as it's used to train and test AI models.
+
+KEY_CONTENT:
+Definition: AI uses algorithms to make decisions based on data.
+Key Facts:
+  - Algorithms: decision trees, neural networks
+  - Data: training, testing, validation
+  - AI systems learn from data to make predictions
+Example: Image recognition systems use neural networks to recognize images and make predictions.
+
+EQUATIONS:
+- y = mx + b (linear regression)
+- f(x) = sin(x) (sine function)
+
+VISUAL: Title "How AI Works" + Definition Box + Key Points (algorithms, data, AI systems learn from data) + Simple diagram (flowchart/process) using Squares and Arrows
+
+---
+
+## Scene 5: Real-World Examples
+
+NARRATION: 
+AI is all around us, and it's used in many industries and daily life. Some examples include virtual assistants, image recognition, and predictive maintenance. These applications show how AI can be used to improve our lives and make tasks easier.
+
+KEY_CONTENT:
+Definition: AI is used in many industries and daily life.
+Key Facts:
+  - Virtual assistants: Siri, Alexa, Google Assistant
+  - Image recognition: self-driving cars, facial recognition
+  - Predictive maintenance: reduces downtime and increases efficiency
+Example: Self-driving cars use image recognition to navigate roads and avoid obstacles.
+
+EQUATIONS: none
+
+VISUAL: Title "Real-World Examples" + Definition Box + Key Points (virtual assistants, image recognition, predictive maintenance)
+
+---
+
+## Scene 6: Key Takeaway
+
+NARRATION: 
+In conclusion, AI is a powerful technology that can learn from data and make decisions on its own. It's used in many industries and daily life, and it has the potential to improve our lives and make tasks easier. Remember, AI is like a smart home device that can learn your preferences and adapt to your needs.
+
+KEY_CONTENT:
+Definition: AI is a powerful technology that learns from data and makes decisions.
+Key Facts:
+  - Can learn from data and make decisions
+  - Used in many industries and daily life
+  - Has the potential to improve our lives and make tasks easier
+Example: AI can help doctors diagnose diseases more accurately and quickly.
+
+EQUATIONS: none
+
+VISUAL: Title "Key Takeaway" + Definition Box + Key Points (AI learns from data, used in many industries, has potential to improve lives)
+
+LLM OUTPUT:
+Here is the Manim code for the given scene plan:
+
+```python
+from manim import *
+
+class VideoScene(Scene):
+    def construct(self):
+        # Scene 1: What is AI
+        self.add_sound("audio/scene_1.wav")
+        
+        title = Text("What is AI", font_size=54, color="#7c3aed").to_edge(UP, buff=0.5)
+        definition_box = RoundedRectangle(width=13, height=2, color="#7c3aed").next_to(title, DOWN, buff=0.5)
+        definition = Text("AI = Artificial Intelligence that learns from data patterns.", font_size=24).scale_to_fit_width(12).move_to(definition_box)
+        key_points = VGroup(
+            Text("• Uses algorithms to make decisions", font_size=22),
+            Text("• Can perform tasks that typically require human intelligence", font_size=22),
+            Text("• Examples include virtual assistants and image recognition", font_size=22)
+        ).arrange(DOWN, aligned_edge=LEFT, buff=0.3)
+        key_points.next_to(definition_box, DOWN, buff=0.5)
+        
+        self.play(Write(title), run_time=1)
+        self.wait(0.5)
+        self.play(FadeIn(definition_box), Write(definition), run_time=1.5)
+        self.wait(1.5)  
+        self.play(Write(key_points[0]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[1]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[2]), run_time=1)
+        self.wait(2)  
+        self.play(*[FadeOut(mob) for mob in self.mobjects], run_time=0.5)
+        
+        # Scene 2: Real-World Analogy
+        self.add_sound("audio/scene_2.wav")
+        
+        title = Text("Real-World Analogy", font_size=54, color="#7c3aed").to_edge(UP, buff=0.5)
+        definition_box = RoundedRectangle(width=13, height=2, color="#7c3aed").next_to(title, DOWN, buff=0.5)
+        definition = Text("AI is like a smart home device that learns from data patterns.", font_size=24).scale_to_fit_width(12).move_to(definition_box)
+        key_points = VGroup(
+            Text("• Can learn from data and make decisions", font_size=22),
+            Text("• Can adapt to new situations and preferences", font_size=22),
+            Text("• Examples include virtual assistants and image recognition", font_size=22)
+        ).arrange(DOWN, aligned_edge=LEFT, buff=0.3)
+        key_points.next_to(definition_box, DOWN, buff=0.5)
+        
+        self.play(Write(title), run_time=1)
+        self.wait(0.5)
+        self.play(FadeIn(definition_box), Write(definition), run_time=1.5)
+        self.wait(1.5)  
+        self.play(Write(key_points[0]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[1]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[2]), run_time=1)
+        self.wait(2)  
+        self.play(*[FadeOut(mob) for mob in self.mobjects], run_time=0.5)
+        
+        # Scene 3: What AI Can Do
+        self.add_sound("audio/scene_3.wav")
+        
+        title = Text("What AI Can Do", font_size=54, color="#7c3aed").to_edge(UP, buff=0.5)
+        definition_box = RoundedRectangle(width=13, height=2, color="#7c3aed").next_to(title, DOWN, buff=0.5)
+        definition = Text("AI can perform tasks like Machine Learning, Natural Language Processing, and Computer Vision.", font_size=24).scale_to_fit_width(12).move_to(definition_box)
+        key_points = VGroup(
+            Text("• Machine Learning: learns from data to make predictions", font_size=22),
+            Text("• Natural Language Processing: understands human language", font_size=22),
+            Text("• Computer Vision: recognizes images", font_size=22)
+        ).arrange(DOWN, aligned_edge=LEFT, buff=0.3)
+        key_points.next_to(definition_box, DOWN, buff=0.5)
+        
+        self.play(Write(title), run_time=1)
+        self.wait(0.5)
+        self.play(FadeIn(definition_box), Write(definition), run_time=1.5)
+        self.wait(1.5)  
+        self.play(Write(key_points[0]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[1]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[2]), run_time=1)
+        self.wait(2)  
+        self.play(*[FadeOut(mob) for mob in self.mobjects], run_time=0.5)
+        
+        # Scene 4: How AI Works
+        self.add_sound("audio/scene_4.wav")
+        
+        title = Text("How AI Works", font_size=54, color="#7c3aed").to_edge(UP, buff=0.5)
+        definition_box = RoundedRectangle(width=13, height=2, color="#7c3aed").next_to(title, DOWN, buff=0.5)
+        definition = Text("AI uses algorithms to make decisions based on data.", font_size=24).scale_to_fit_width(12).move_to(definition_box)
+        key_points = VGroup(
+            Text("• Algorithms: decision trees, neural networks", font_size=22),
+            Text("• Data: training, testing, validation", font_size=22),
+            Text("• AI systems learn from data to make predictions", font_size=22)
+        ).arrange(DOWN, aligned_edge=LEFT, buff=0.3)
+        key_points.next_to(definition_box, DOWN, buff=0.5)
+        
+        equations = VGroup(
+            MathTex("y = mx + b", font_size=36).to_edge(DOWN, buff=0.8),
+            MathTex("f(x) = sin(x)", font_size=36).next_to(equations[0], DOWN, buff=0.3)
+        )
+        
+        self.play(Write(title), run_time=1)
+        self.wait(0.5)
+        self.play(FadeIn(definition_box), Write(definition), run_time=1.5)
+        self.wait(1.5)  
+        self.play(Write(key_points[0]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[1]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[2]), run_time=1)
+        self.wait(1)  
+        self.play(Write(equations[0]), run_time=1)
+        self.wait(1)  
+        self.play(Write(equations[1]), run_time=1)
+        self.wait(2)  
+        self.play(*[FadeOut(mob) for mob in self.mobjects], run_time=0.5)
+        
+        # Scene 5: Real-World Examples
+        self.add_sound("audio/scene_5.wav")
+        
+        title = Text("Real-World Examples", font_size=54, color="#7c3aed").to_edge(UP, buff=0.5)
+        definition_box = RoundedRectangle(width=13, height=2, color="#7c3aed").next_to(title, DOWN, buff=0.5)
+        definition = Text("AI is used in many industries and daily life.", font_size=24).scale_to_fit_width(12).move_to(definition_box)
+        key_points = VGroup(
+            Text("• Virtual assistants: Siri, Alexa, Google Assistant", font_size=22),
+            Text("• Image recognition: self-driving cars, facial recognition", font_size=22),
+            Text("• Predictive maintenance: reduces downtime and increases efficiency", font_size=22)
+        ).arrange(DOWN, aligned_edge=LEFT, buff=0.3)
+        key_points.next_to(definition_box, DOWN, buff=0.5)
+        
+        self.play(Write(title), run_time=1)
+        self.wait(0.5)
+        self.play(FadeIn(definition_box), Write(definition), run_time=1.5)
+        self.wait(1.5)  
+        self.play(Write(key_points[0]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[1]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[2]), run_time=1)
+        self.wait(2)  
+        self.play(*[FadeOut(mob) for mob in self.mobjects], run_time=0.5)
+        
+        # Scene 6: Key Takeaway
+        self.add_sound("audio/scene_6.wav")
+        
+        title = Text("Key Takeaway", font_size=54, color="#7c3aed").to_edge(UP, buff=0.5)
+        definition_box = RoundedRectangle(width=13, height=2, color="#7c3aed").next_to(title, DOWN, buff=0.5)
+        definition = Text("AI is a powerful technology that learns from data and makes decisions.", font_size=24).scale_to_fit_width(12).move_to(definition_box)
+        key_points = VGroup(
+            Text("• Can learn from data and make decisions", font_size=22),
+            Text("• Used in many industries and daily life", font_size=22),
+            Text("• Has the potential to improve our lives and make tasks easier", font_size=22)
+        ).arrange(DOWN, aligned_edge=LEFT, buff=0.3)
+        key_points.next_to(definition_box, DOWN, buff=0.5)
+        
+        self.play(Write(title), run_time=1)
+        self.wait(0.5)
+        self.play(FadeIn(definition_box), Write(definition), run_time=1.5)
+        self.wait(1.5)  
+        self.play(Write(key_points[0]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[1]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[2]), run_time=1)
+        self.wait(2)  
+        self.play(*[FadeOut(mob) for mob in self.mobjects], run_time=0.5)
+```
+
+This code generates a video with 6 scenes, each with a title, definition box, key points, and equations (in Scene 4). The audio is added at the start of each scene. The code follows the rules and guidelines provided.
+
+================================================================================
+

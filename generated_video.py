@@ -2,16 +2,16 @@ from manim import *
 
 class VideoScene(Scene):
     def construct(self):
-        # Scene 1: Who was Shivaji Maharaj
+        # Scene 1: What is AI
         self.add_sound("audio/scene_1.wav")
         
-        title = Text("Who was Shivaji Maharaj?", font_size=54, color="#7c3aed").scale_to_fit_width(13).to_edge(UP, buff=0.5)
+        title = Text("What is AI", font_size=54, color="#7c3aed").scale_to_fit_width(13).to_edge(UP, buff=0.5)
         definition_box = RoundedRectangle(width=13, height=2, color="#7c3aed").next_to(title, DOWN, buff=0.5)
-        definition = Text("Shivaji Maharaj was a Maratha king who united India and resisted Mughal rule.", font_size=24).scale_to_fit_width(12).move_to(definition_box)
+        definition = Text("AI = Artificial Intelligence that learns from data patterns.", font_size=24).scale_to_fit_width(12).move_to(definition_box)
         key_points = VGroup(
-            Text("• Born in 1630 in Shivneri Fort, Maharashtra.", font_size=18),
-            Text("• Son of Shahaji Bhonsle and Jijabai, a devout Hindu woman.", font_size=18),
-            Text("• Influenced by his mother's strong character and education in martial arts and politics.", font_size=18)
+            Text("• Uses algorithms to make decisions", font_size=18),
+            Text("• Can perform tasks that typically require human intelligence", font_size=18),
+            Text("• Examples include virtual assistants and image recognition", font_size=18)
         ).arrange(DOWN, aligned_edge=LEFT, buff=0.3)
         key_points.next_to(definition_box, DOWN, buff=0.5)
         
@@ -25,19 +25,19 @@ class VideoScene(Scene):
         self.wait(1)  
         self.play(Write(key_points[2]), run_time=1)
         self.wait(2)  
-        self.wait(14.4)  # Sync: audio=25.9s
+        self.wait(12.1)  # Sync: audio=23.6s
         self.play(*[FadeOut(mob) for mob in self.mobjects], run_time=0.5)
         
-        # Scene 2: Rise to Power
+        # Scene 2: Real-World Analogy
         self.add_sound("audio/scene_2.wav")
         
-        title = Text("Rise to Power", font_size=54, color="#7c3aed").scale_to_fit_width(13).to_edge(UP, buff=0.5)
+        title = Text("Real-World Analogy", font_size=54, color="#7c3aed").scale_to_fit_width(13).to_edge(UP, buff=0.5)
         definition_box = RoundedRectangle(width=13, height=2, color="#7c3aed").next_to(title, DOWN, buff=0.5)
-        definition = Text("Shivaji's rise to power was marked by his initial successes and alliances.", font_size=24).scale_to_fit_width(12).move_to(definition_box)
+        definition = Text("AI is like a smart home device that learns from data patterns.", font_size=24).scale_to_fit_width(12).move_to(definition_box)
         key_points = VGroup(
-            Text("• Formed alliances with other Maratha leaders to expand his territory.", font_size=18),
-            Text("• Conquered territories from Mughals and Bijapur through innovative military strategies.", font_size=18),
-            Text("• Established the Maratha Empire, which became a major power in India.", font_size=18)
+            Text("• Can learn from data and make decisions", font_size=18),
+            Text("• Can adapt to new situations and preferences", font_size=18),
+            Text("• Examples include virtual assistants and image recognition", font_size=18)
         ).arrange(DOWN, aligned_edge=LEFT, buff=0.3)
         key_points.next_to(definition_box, DOWN, buff=0.5)
         
@@ -51,19 +51,19 @@ class VideoScene(Scene):
         self.wait(1)  
         self.play(Write(key_points[2]), run_time=1)
         self.wait(2)  
-        self.wait(9.5)  # Sync: audio=21.0s
+        self.wait(9.7)  # Sync: audio=21.2s
         self.play(*[FadeOut(mob) for mob in self.mobjects], run_time=0.5)
         
-        # Scene 3: Military Strategies and Tactics
+        # Scene 3: What AI Can Do
         self.add_sound("audio/scene_3.wav")
         
-        title = Text("Military Strategies and Tactics", font_size=54, color="#7c3aed").scale_to_fit_width(13).to_edge(UP, buff=0.5)
+        title = Text("What AI Can Do", font_size=54, color="#7c3aed").scale_to_fit_width(13).to_edge(UP, buff=0.5)
         definition_box = RoundedRectangle(width=13, height=2, color="#7c3aed").next_to(title, DOWN, buff=0.5)
-        definition = Text("Shivaji's military strategies and tactics were innovative and effective.", font_size=24).scale_to_fit_width(12).move_to(definition_box)
+        definition = Text("AI can perform tasks like Machine Learning, Natural Language Processing, and Computer Vision.", font_size=24).scale_to_fit_width(12).move_to(definition_box)
         key_points = VGroup(
-            Text("• Used guerrilla warfare and hit-and-run tactics to outmaneuver his enemies.", font_size=18),
-            Text("• Made effective use of cavalry and infantry in his battles.", font_size=18),
-            Text("• Developed innovative fortifications to protect his territories.", font_size=18)
+            Text("• Machine Learning: learns from data to make predictions", font_size=18),
+            Text("• Natural Language Processing: understands human language", font_size=18),
+            Text("• Computer Vision: recognizes images", font_size=18)
         ).arrange(DOWN, aligned_edge=LEFT, buff=0.3)
         key_points.next_to(definition_box, DOWN, buff=0.5)
         
@@ -77,21 +77,26 @@ class VideoScene(Scene):
         self.wait(1)  
         self.play(Write(key_points[2]), run_time=1)
         self.wait(2)  
-        self.wait(9.3)  # Sync: audio=20.8s
+        self.wait(10.0)  # Sync: audio=21.5s
         self.play(*[FadeOut(mob) for mob in self.mobjects], run_time=0.5)
         
-        # Scene 4: Legacy and Impact
+        # Scene 4: How AI Works
         self.add_sound("audio/scene_4.wav")
         
-        title = Text("Legacy and Impact", font_size=54, color="#7c3aed").scale_to_fit_width(13).to_edge(UP, buff=0.5)
+        title = Text("How AI Works", font_size=54, color="#7c3aed").scale_to_fit_width(13).to_edge(UP, buff=0.5)
         definition_box = RoundedRectangle(width=13, height=2, color="#7c3aed").next_to(title, DOWN, buff=0.5)
-        definition = Text("Shivaji's legacy and impact on Indian history and culture are significant.", font_size=24).scale_to_fit_width(12).move_to(definition_box)
+        definition = Text("AI uses algorithms to make decisions based on data.", font_size=24).scale_to_fit_width(12).move_to(definition_box)
         key_points = VGroup(
-            Text("• Unified India and resisted Mughal rule.", font_size=18),
-            Text("• Promoted Hinduism and Marathi culture.", font_size=18),
-            Text("• Inspired future Indian leaders, including Chhatrapati Sambhaji.", font_size=18)
+            Text("• Algorithms: decision trees, neural networks", font_size=18),
+            Text("• Data: training, testing, validation", font_size=18),
+            Text("• AI systems learn from data to make predictions", font_size=18)
         ).arrange(DOWN, aligned_edge=LEFT, buff=0.3)
         key_points.next_to(definition_box, DOWN, buff=0.5)
+        
+        equations = VGroup(
+            MathTex(r"y = mx + b", font_size=30).scale_to_fit_width(12).to_edge(DOWN, buff=0.8),
+            MathTex(r"f(x) = sin(x)", font_size=36)
+        )
         
         self.play(Write(title), run_time=1)
         self.wait(0.5)
@@ -102,20 +107,24 @@ class VideoScene(Scene):
         self.play(Write(key_points[1]), run_time=1)
         self.wait(1)  
         self.play(Write(key_points[2]), run_time=1)
+        self.wait(1)  
+        self.play(Write(equations[0]), run_time=1)
+        self.wait(1)  
+        self.play(Write(equations[1]), run_time=1)
         self.wait(2)  
-        self.wait(8.4)  # Sync: audio=19.9s
+        self.wait(6.6)  # Sync: audio=22.1s
         self.play(*[FadeOut(mob) for mob in self.mobjects], run_time=0.5)
         
-        # Scene 5: Real World Applications - Shivaji's Influence on Indian Nationalism
+        # Scene 5: Real-World Examples
         self.add_sound("audio/scene_5.wav")
         
-        title = Text("Real World Applications - Shivaji's Influence on Indian Nationalism", font_size=54, color="#7c3aed").scale_to_fit_width(13).to_edge(UP, buff=0.5)
+        title = Text("Real-World Examples", font_size=54, color="#7c3aed").scale_to_fit_width(13).to_edge(UP, buff=0.5)
         definition_box = RoundedRectangle(width=13, height=2, color="#7c3aed").next_to(title, DOWN, buff=0.5)
-        definition = Text("Shivaji's legacy continues to inspire Indian nationalism today.", font_size=24).scale_to_fit_width(12).move_to(definition_box)
+        definition = Text("AI is used in many industries and daily life.", font_size=24).scale_to_fit_width(12).move_to(definition_box)
         key_points = VGroup(
-            Text("• Shivaji's resistance to Mughal rule inspired the Indian national movement.", font_size=18),
-            Text("• His promotion of Hinduism and Marathi culture continues to shape Indian identity.", font_size=18),
-            Text("• Shivaji's legacy is still celebrated in India today.", font_size=18)
+            Text("• Virtual assistants: Siri, Alexa, Google Assistant", font_size=18),
+            Text("• Image recognition: self-driving cars, facial recognition", font_size=18),
+            Text("• Predictive maintenance: reduces downtime and increases efficiency", font_size=18)
         ).arrange(DOWN, aligned_edge=LEFT, buff=0.3)
         key_points.next_to(definition_box, DOWN, buff=0.5)
         
@@ -129,5 +138,31 @@ class VideoScene(Scene):
         self.wait(1)  
         self.play(Write(key_points[2]), run_time=1)
         self.wait(2)  
-        self.wait(10.4)  # Sync: audio=21.9s
+        self.wait(8.2)  # Sync: audio=19.7s
+        self.play(*[FadeOut(mob) for mob in self.mobjects], run_time=0.5)
+        
+        # Scene 6: Key Takeaway
+        self.add_sound("audio/scene_6.wav")
+        
+        title = Text("Key Takeaway", font_size=54, color="#7c3aed").scale_to_fit_width(13).to_edge(UP, buff=0.5)
+        definition_box = RoundedRectangle(width=13, height=2, color="#7c3aed").next_to(title, DOWN, buff=0.5)
+        definition = Text("AI is a powerful technology that learns from data and makes decisions.", font_size=24).scale_to_fit_width(12).move_to(definition_box)
+        key_points = VGroup(
+            Text("• Can learn from data and make decisions", font_size=18),
+            Text("• Used in many industries and daily life", font_size=18),
+            Text("• Has the potential to improve our lives and make tasks easier", font_size=18)
+        ).arrange(DOWN, aligned_edge=LEFT, buff=0.3)
+        key_points.next_to(definition_box, DOWN, buff=0.5)
+        
+        self.play(Write(title), run_time=1)
+        self.wait(0.5)
+        self.play(FadeIn(definition_box), Write(definition), run_time=1.5)
+        self.wait(1.5)  
+        self.play(Write(key_points[0]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[1]), run_time=1)
+        self.wait(1)  
+        self.play(Write(key_points[2]), run_time=1)
+        self.wait(2)  
+        self.wait(11.9)  # Sync: audio=23.4s
         self.play(*[FadeOut(mob) for mob in self.mobjects], run_time=0.5)
